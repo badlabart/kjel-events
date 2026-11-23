@@ -2137,6 +2137,122 @@
    "kind": "unknown",
    "host": "not named",
    "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/live_entertainment/the-encore---live-music-by-zach-simpson/event_11bfb060-85b4-4092-bdcf-6ad15b02ef11.html": {
+   "kind": "commercial",
+   "host": "The Encore",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/live_entertainment/the-encore---live-music-by-piano-nights-with-krista-meadows/event_737f7f80-d55d-4205-9af8-16d5dc30e82f.html": {
+   "kind": "commercial",
+   "host": "The Encore",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17821&custom_date_start=1795852800&custom_date_end=1795867200": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1795852800&custom_date_end=1795910340": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1795939200&custom_date_end=1795996740": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796025600&custom_date_end=1796083140": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17799&custom_date_start=1795885200&custom_date_end=1795906800": {
+   "kind": "commercial",
+   "host": "BK Games",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/family_friendly/vinta-lit-ious-books-handmades-christmas-open-house/event_eb420a8d-8fc4-4a4e-a659-189b3c26b909.html": {
+   "kind": "commercial",
+   "host": "Vinta-lit-ious",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/kttk-radio-dave-hutton-memorial-christmas-sing/200031099749732": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://allevents.in/osage-beach/crushed-glass-christmas-tree-class/200031084985532": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://allevents.in/buffalo/between-the-pages/200031100579001": {
+   "kind": "commercial",
+   "host": "Orb of Night Tea",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/friday-storytime22222(2)": {
+   "kind": "gov",
+   "host": "Lebanon-Laclede County Library",
+   "chance": false,
+   "what": "Library storytime: songs, books, a craft and a snack",
+   "line": "Little ones get songs, books and a craft. Easy morning out."
+  },
+  "https://www.lakeexpo.com/calendar/upcoming_events/end-of-prohibition-party-the-encore/event_e07f784f-7602-4485-82e0-8ef0950f01f5.html": {
+   "kind": "commercial",
+   "host": "The Encore",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/live_entertainment/the-encore---live-music-by-lancaster-station/event_fd79ccd5-08ef-4c82-a873-0396f4541abd.html": {
+   "kind": "commercial",
+   "host": "The Encore",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/christmas-wreath-workshop/200031090140842": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://allevents.in/camdenton/photos-with-santa/200031104147926": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/charity/toys-for-tox-holiday-open-house-ciao-bella/event_936e4b08-dc22-4d1f-a045-b7d6bc031c1a.html": {
+   "kind": "commercial",
+   "host": "Ciao Bella",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/bible-trivia-night/200031085239900": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/lhs-winter-choir-concert/200031099749933": {
+   "kind": "gov",
+   "host": "Lebanon High School",
+   "chance": false,
+   "what": "Lebanon High School winter choir concert",
+   "line": "Hear the high schoolers sing for the holidays."
+  },
+  "https://www.lakeexpo.com/calendar/live_entertainment/the-encore---live-music-by-zach-simpson/event_2c73daca-7c69-462d-a74b-d46a8140d273.html": {
+   "kind": "commercial",
+   "host": "The Encore",
+   "chance": false
+  },
+  "https://allevents.in/camdenton/bmw-live-w-brandon-ward-leprechauns-corner/200031091730316": {
+   "kind": "commercial",
+   "host": "Leprechaun's Corner",
+   "chance": false
+  },
+  "https://allevents.in/buffalo/winter-carnival/200031095807354": {
+   "kind": "gov",
+   "host": "Buffalo High School",
+   "chance": false,
+   "what": "Winter Carnival at Buffalo High School",
+   "line": "A school carnival night the whole family can swing by."
   }
  }
 }
