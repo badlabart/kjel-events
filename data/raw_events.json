@@ -1,153 +1,7 @@
 {
- "collected": "2026-11-23T05:24",
+ "collected": "2026-11-24T05:12",
  "errors": {},
  "events": [
-  {
-   "source": "City of Lebanon",
-   "title": "Lebanon City Council Meeting",
-   "date": "2026-11-23",
-   "time": "6:30 PM",
-   "place": "Stanley H. Allen Council Chambers",
-   "town": "Lebanon",
-   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=4411",
-   "desc": "",
-   "verified": false,
-   "id": "city-2026-11-23-lebanon-city-council-meeting",
-   "why_held": "not a public event (meeting/closure/business)"
-  },
-  {
-   "source": "City of Lebanon",
-   "title": "Lebanon City Council Work Session",
-   "date": "2026-11-23",
-   "time": "6:00 PM",
-   "place": "Stanley H. Allen Council Chambers",
-   "town": "Lebanon",
-   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=4154",
-   "desc": "",
-   "verified": false,
-   "id": "city-2026-11-23-lebanon-city-council-work-session",
-   "why_held": "not a public event (meeting/closure/business)"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "Toys for Tots!",
-   "date": "2026-11-23",
-   "time": "8:00 am \u2013 4:00 pm",
-   "place": "",
-   "town": "Lake Area",
-   "url": "https://www.lakeexpo.com/calendar/charity/toys-for-tots/event_911dbdd9-f6e2-4e08-87d4-2f0ae1592b48.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-11-23-toys-for-tots"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "Spa Kyoto Fitness @ The Lodge of Four Seasons: PiYo",
-   "date": "2026-11-23",
-   "time": "6:45 am \u2013 7:45 am",
-   "place": "Lodge of Four Seasons",
-   "town": "Lake Ozark",
-   "url": "https://www.lakeexpo.com/calendar/upcoming_events/spa-kyoto-fitness-the-lodge-of-four-seasons-piyo/event_c678fe52-9c27-4b30-8623-c7d9ee77951c.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-11-23-spa-kyoto-fitness-the-lodge-of-four-se"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "The Encore - Live Music by Zach Simpson",
-   "date": "2026-11-23",
-   "time": "6:30 pm \u2013 9:30 pm",
-   "place": "The Encore Lakeside Grill & Sky Bar",
-   "town": "Lake Ozark",
-   "url": "https://www.lakeexpo.com/calendar/live_entertainment/the-encore---live-music-by-zach-simpson/event_11bfb060-85b4-4092-bdcf-6ad15b02ef11.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-11-23-the-encore-live-music-by-zach-simpson"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Mary Kay Bingo Night\ud83d\udc84\ud83d\udc93",
-   "date": "2026-11-23",
-   "time": "",
-   "place": "Jefferson ave, Lebanon, MO",
-   "town": "Lebanon",
-   "url": "https://allevents.in/lebanon/mary-kay-bingo-night/200031054753403",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-23-mary-kay-bingo-night"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Feast for the Fort",
-   "date": "2026-11-23",
-   "time": "",
-   "place": "805 Iowa Ave, Fort Leonard Wood",
-   "town": "Fort Leonard Wood",
-   "url": "https://allevents.in/fort-leonard-wood/feast-for-the-fort/200031009584648",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-23-feast-for-the-fort"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Magic the Gathering - Modern Monday",
-   "date": "2026-11-23",
-   "time": "",
-   "place": "173 South Business 5, Camdenton, MO, United States, Missouri 65020",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/magic-the-gathering-modern-monday/200030771647721",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-23-magic-the-gathering-modern-monday"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Ladies Run Group",
-   "date": "2026-11-23",
-   "time": "",
-   "place": "1018 Main St, Osage Beach, MO, United States, Missouri 65065",
-   "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/ladies-run-group/200030987752908",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-23-ladies-run-group"
-  },
-  {
-   "source": "AllEvents",
-   "title": "REFORMAT: 6-WEEK REFORMER DUPE PILATES at Bloom Event House",
-   "date": "2026-11-23",
-   "time": "",
-   "place": "Bloom Event House",
-   "town": "Eldon",
-   "url": "https://allevents.in/eldon/reformat-6-week-reformer-dupe-pilates-at-bloom-event-house/200031044674607",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-23-reformat-6-week-reformer-dupe-pilates-a"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Fall Break Camp at Tumbles",
-   "date": "2026-11-23",
-   "time": "",
-   "place": "Tumbles Athletic Center LLC",
-   "town": "Bolivar",
-   "url": "https://allevents.in/bolivar/fall-break-camp-at-tumbles/200030979191537",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-23-fall-break-camp-at-tumbles"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Deck The Halls: Church Decorating Night",
-   "date": "2026-11-23",
-   "time": "",
-   "place": "2103 S Springfield Ave, Bolivar, MO",
-   "town": "Bolivar",
-   "url": "https://allevents.in/bolivar/deck-the-halls-church-decorating-night/200031026902157",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-23-deck-the-halls-church-decorating-night"
-  },
   {
    "source": "Visit Lebanon",
    "title": "Home School Art Classes",
@@ -173,18 +27,6 @@
    "id": "visi-2026-11-24-thanksgiving-dinner-basket-event"
   },
   {
-   "source": "Visit Pulaski County",
-   "title": "Season of Savings Passport",
-   "date": "2026-11-24",
-   "time": "8:00am - 11:59pm",
-   "place": "Waynesville-St. Robert Area Chamber of Commerce",
-   "town": "Saint Robert",
-   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1795507200&custom_date_end=1795564740",
-   "desc": "",
-   "verified": true,
-   "id": "visi-2026-11-24-season-of-savings-passport"
-  },
-  {
    "source": "AllEvents",
    "title": "Thanksgiving Dinner Baskets",
    "date": "2026-11-24",
@@ -207,6 +49,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-11-24-wild-soul-wisdom-circle-unbecoming"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Camdenton vs Waynesville | BASKETBALL",
+   "date": "2026-11-24",
+   "time": "",
+   "place": "Waynesville High School",
+   "town": "Waynesville",
+   "url": "https://allevents.in/waynesville/camdenton-vs-waynesville-basketball/200031115001428",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-11-24-camdenton-vs-waynesville-basketball"
   },
   {
    "source": "AllEvents",
@@ -257,6 +111,31 @@
    "id": "alle-2026-11-24-10-wash-day"
   },
   {
+   "source": "AllEvents",
+   "title": "Lighthouse Christian vs Buffalo | BASKETBALL",
+   "date": "2026-11-24",
+   "time": "",
+   "place": "Buffalo High School",
+   "town": "Buffalo",
+   "url": "https://allevents.in/buffalo/lighthouse-christian-vs-buffalo-basketball/200031115832543",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-11-24-lighthouse-christian-vs-buffalo-basket"
+  },
+  {
+   "source": "MaxPreps",
+   "title": "Whitfield vs. Fair Grove boys soccer",
+   "date": "2026-11-24",
+   "time": "",
+   "place": "Fair Grove High School",
+   "town": "Fair Grove",
+   "url": "https://www.maxpreps.com/mo/soccer/match/fair-grove-vs-whitfield-st-louis/11-21-2026/?c=64b96ff7-52bb-4c13-8054-d3b9f1ab6e41",
+   "desc": "",
+   "why": "High school boys soccer. .",
+   "verified": true,
+   "id": "maxp-2026-11-24-whitfield-vs-fair-grove-boys-soccer"
+  },
+  {
    "source": "Visit Pulaski County",
    "title": "Season of Savings Passport",
    "date": "2026-11-25",
@@ -279,6 +158,18 @@
    "desc": "",
    "verified": true,
    "id": "visi-2026-11-25-magic-the-gathering-casual-commander-nig"
+  },
+  {
+   "source": "Lake Expo",
+   "title": "Spa Kyoto Fitness @ The Lodge of Four Seasons: PiYo",
+   "date": "2026-11-25",
+   "time": "6:45 am \u2013 7:45 am",
+   "place": "Lodge of Four Seasons",
+   "town": "Lake Ozark",
+   "url": "https://www.lakeexpo.com/calendar/upcoming_events/spa-kyoto-fitness-the-lodge-of-four-seasons-piyo/event_c678fe52-9c27-4b30-8623-c7d9ee77951c.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-11-25-spa-kyoto-fitness-the-lodge-of-four-se"
   },
   {
    "source": "Lake Expo",
@@ -354,6 +245,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Marshfield Means Business",
+   "date": "2026-11-25",
+   "time": "",
+   "place": "Young Insurance Associates",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/marshfield-means-business/200030857160941",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-11-25-marshfield-means-business"
+  },
+  {
+   "source": "AllEvents",
    "title": "November DIVAS Meeting",
    "date": "2026-11-25",
    "time": "",
@@ -404,18 +307,6 @@
   },
   {
    "source": "Visit Pulaski County",
-   "title": "Season of Savings Passport",
-   "date": "2026-11-26",
-   "time": "8:00am - 11:59pm",
-   "place": "Waynesville-St. Robert Area Chamber of Commerce",
-   "town": "Saint Robert",
-   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1795680000&custom_date_end=1795737540",
-   "desc": "",
-   "verified": true,
-   "id": "visi-2026-11-26-season-of-savings-passport"
-  },
-  {
-   "source": "Visit Pulaski County",
    "title": "Galloping Gobbler",
    "date": "2026-11-26",
    "time": "8:00am - 2:00pm",
@@ -425,6 +316,18 @@
    "desc": "",
    "verified": true,
    "id": "visi-2026-11-26-galloping-gobbler"
+  },
+  {
+   "source": "Visit Pulaski County",
+   "title": "Season of Savings Passport",
+   "date": "2026-11-26",
+   "time": "8:00am - 11:59pm",
+   "place": "Waynesville-St. Robert Area Chamber of Commerce",
+   "town": "Saint Robert",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1795680000&custom_date_end=1795737540",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2026-11-26-season-of-savings-passport"
   },
   {
    "source": "Visit Pulaski County",
@@ -512,6 +415,18 @@
   },
   {
    "source": "Lake Expo",
+   "title": "The Encore - Live Music by Zach Simpson",
+   "date": "2026-11-26",
+   "time": "6:30 pm \u2013 9:30 pm",
+   "place": "The Encore Lakeside Grill & Sky Bar",
+   "town": "Lake Ozark",
+   "url": "https://www.lakeexpo.com/calendar/live_entertainment/the-encore---live-music-by-zach-simpson/event_11bfb060-85b4-4092-bdcf-6ad15b02ef11.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-11-26-the-encore-live-music-by-zach-simpson"
+  },
+  {
+   "source": "Lake Expo",
    "title": "Spools & Needles Group",
    "date": "2026-11-26",
    "time": "10:00 am \u2013 2:00 pm",
@@ -548,18 +463,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "Gundam TCG Learn & Play",
-   "date": "2026-11-26",
-   "time": "",
-   "place": "173 South Business 5, Camdenton, MO, United States, Missouri 65020",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/gundam-tcg-learn-and-play/200031036249254",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-26-gundam-tcg-learn-play"
-  },
-  {
-   "source": "AllEvents",
    "title": "GROUNDED IN GRATITUDE: FREE THANKSGIVING YOGA at Infinity Float Spa",
    "date": "2026-11-26",
    "time": "",
@@ -584,18 +487,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "The Encore Lakeside Grill & Sky Bar's Chiefs Watch Party",
-   "date": "2026-11-26",
-   "time": "",
-   "place": "3076 Bagnell Dam Blvd, 65049",
-   "town": "Lake Ozark",
-   "url": "https://allevents.in/lake-ozark/the-encore-lakeside-grill-and-sky-bars-chiefs-watch-party/200031057896511",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-26-the-encore-lakeside-grill-sky-bar-s-ch"
-  },
-  {
-   "source": "AllEvents",
    "title": "The Encore Lakeside Grill & Sky Bar's Thanksgiving Buffet",
    "date": "2026-11-26",
    "time": "",
@@ -608,15 +499,27 @@
   },
   {
    "source": "AllEvents",
-   "title": "\u2694\ufe0f Iron Sharpens Iron \u2014 Men\u2019s Bible Fellowship",
+   "title": "Black Friday Shopping Weekend",
    "date": "2026-11-26",
    "time": "",
-   "place": "1300 East 466th Road, Bolivar, MO, United States, Missouri 65613",
-   "town": "Bolivar",
-   "url": "https://allevents.in/bolivar/iron-sharpens-iron-mens-bible-fellowship/200031044814003",
+   "place": "1329 Spur Dr Suite 170, Marshfield, MO, United States, Missouri 65706",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/black-friday-shopping-weekend/200030992047712",
    "desc": "",
    "verified": true,
-   "id": "alle-2026-11-26-iron-sharpens-iron-men-s-bible-fell"
+   "id": "alle-2026-11-26-black-friday-shopping-weekend"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Black Friday Weekend at Alter Ego Mercantile",
+   "date": "2026-11-26",
+   "time": "",
+   "place": "900 w Washington suite 410, Marshfield, MO",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/black-friday-weekend-at-alter-ego-mercantile/200031024928817",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-11-26-black-friday-weekend-at-alter-ego-mercan"
   },
   {
    "source": "AllEvents",
@@ -704,6 +607,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "2026 BLACK FRIDAY",
+   "date": "2026-11-27",
+   "time": "",
+   "place": "1747 South Jefferson Ave, Lebanon, MO",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/2026-black-friday/200031114602110",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-11-27-2026-black-friday"
+  },
+  {
+   "source": "AllEvents",
    "title": "Miss Pearl's Black Friday sale... for a MONTH!!!",
    "date": "2026-11-27",
    "time": "",
@@ -752,18 +667,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "The Encore Lakeside Grill & Sky Bar Presents: Piano Nights with Krista Meadows",
-   "date": "2026-11-27",
-   "time": "",
-   "place": "3076 Bagnell Dam Blvd, 65049",
-   "town": "Lake Ozark",
-   "url": "https://allevents.in/lake-ozark/the-encore-lakeside-grill-and-sky-bar-presents-piano-nights-with-krista-meadows/200031057895407",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-27-the-encore-lakeside-grill-sky-bar-pres"
-  },
-  {
-   "source": "AllEvents",
    "title": "Cove Open House",
    "date": "2026-11-27",
    "time": "",
@@ -797,6 +700,30 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-11-27-black-friday"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Black Friday Sale",
+   "date": "2026-11-27",
+   "time": "",
+   "place": "841 A Second Street, Marshfield, MO",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/black-friday-sale/200031093947342",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-11-27-black-friday-sale"
+  },
+  {
+   "source": "AllEvents",
+   "title": "\ud83d\uded2 \ud83d\udecd\ufe0fBLACK FriYAY\ud83d\udecd\ufe0f\ud83d\uded2",
+   "date": "2026-11-27",
+   "time": "",
+   "place": "219 S Crittenden, Marshfield, MO",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/black-friyay/200031115723212",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-11-27-black-friyay"
   },
   {
    "source": "Visit Lebanon",
@@ -836,18 +763,6 @@
   },
   {
    "source": "Visit Pulaski County",
-   "title": "Pulaski County Farmers Market",
-   "date": "2026-11-28",
-   "time": "8:00am - 12:00pm",
-   "place": "Pulaski County Farmers Market Farmers Market Pavilion",
-   "town": "Pulaski County",
-   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17821&custom_date_start=1795852800&custom_date_end=1795867200",
-   "desc": "",
-   "verified": true,
-   "id": "visi-2026-11-28-pulaski-county-farmers-market"
-  },
-  {
-   "source": "Visit Pulaski County",
    "title": "Season of Savings Passport",
    "date": "2026-11-28",
    "time": "8:00am - 11:59pm",
@@ -857,6 +772,18 @@
    "desc": "",
    "verified": true,
    "id": "visi-2026-11-28-season-of-savings-passport"
+  },
+  {
+   "source": "Visit Pulaski County",
+   "title": "Pulaski County Farmers Market",
+   "date": "2026-11-28",
+   "time": "8:00am - 12:00pm",
+   "place": "Pulaski County Farmers Market Farmers Market Pavilion",
+   "town": "Pulaski County",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17821&custom_date_start=1795852800&custom_date_end=1795867200",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2026-11-28-pulaski-county-farmers-market"
   },
   {
    "source": "Visit Pulaski County",
@@ -893,6 +820,18 @@
    "desc": "",
    "verified": true,
    "id": "lake-2026-11-28-vinta-lit-ious-books-handmades-christm"
+  },
+  {
+   "source": "Lake Expo",
+   "title": "Come and See the Carolers at Luby's Plaza!",
+   "date": "2026-11-28",
+   "time": "10:00 am",
+   "place": "",
+   "town": "Lake Area",
+   "url": "https://www.lakeexpo.com/calendar/family_friendly/come-and-see-the-carolers-at-lubys-plaza/event_e23c28c3-3cc3-41ac-9db2-d19e4f598b05.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-11-28-come-and-see-the-carolers-at-luby-s-plaz"
   },
   {
    "source": "Lake Expo",
@@ -968,18 +907,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "Chief Deputy Purrlock\u2019s Donation Drive",
-   "date": "2026-11-28",
-   "time": "",
-   "place": "Camdenton, Missouri",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/chief-deputy-purrlocks-donation-drive/200030994659335",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-28-chief-deputy-purrlock-s-donation-drive"
-  },
-  {
-   "source": "AllEvents",
    "title": "Poke Saturdays!! - Casual Play and LEARNING!!",
    "date": "2026-11-28",
    "time": "",
@@ -989,6 +916,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-11-28-poke-saturdays-casual-play-and-learn"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Chief Deputy Purrlock\u2019s Donation Drive",
+   "date": "2026-11-28",
+   "time": "",
+   "place": "Camdenton, Missouri",
+   "town": "Camdenton",
+   "url": "https://allevents.in/camdenton/chief-deputy-purrlocks-donation-drive/200030994659335",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-11-28-chief-deputy-purrlock-s-donation-drive"
   },
   {
    "source": "AllEvents",
@@ -1013,18 +952,6 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-11-28-november-pokemon-tcg-league-challenge"
-  },
-  {
-   "source": "AllEvents",
-   "title": "\ud83c\udf85\u2728 Santa Saturdays at Evergreen! \u2728\ud83c\udf85",
-   "date": "2026-11-28",
-   "time": "",
-   "place": "6711 U.S. 54 Expressway, Osage Beach, MO, United States, Missouri 65065",
-   "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/santa-saturdays-at-evergreen/200030576435043",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-28-santa-saturdays-at-evergreen"
   },
   {
    "source": "AllEvents",
@@ -1099,6 +1026,42 @@
    "id": "alle-2026-11-28-paint-your-own-doormat"
   },
   {
+   "source": "AllEvents",
+   "title": "RC Sports Cards and More Pok\u00e9mon Play",
+   "date": "2026-11-28",
+   "time": "",
+   "place": "302 W. Jackson Suite B, Bolivar, MO",
+   "town": "Bolivar",
+   "url": "https://allevents.in/bolivar/rc-sports-cards-and-more-pok\u00e9mon-play/200031100455342",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-11-28-rc-sports-cards-and-more-pok\u00e9mon-play"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Marshfield Area Community Foundation's 2026 Gobble Wobble",
+   "date": "2026-11-28",
+   "time": "",
+   "place": "Marshfield Football Stadium",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/marshfield-area-community-foundations-2026-gobble-wobble/200030803202524",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-11-28-marshfield-area-community-foundation-s-2"
+  },
+  {
+   "source": "AllEvents",
+   "title": "\ud83d\udc11 \ud83d\udecd\ufe0fSmall business Sat!\ud83d\udecd\ufe0f \ud83d\udc11",
+   "date": "2026-11-28",
+   "time": "",
+   "place": "219 S Crittenden, Marshfield, MO",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/small-business-sat/200031115724218",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-11-28-small-business-sat"
+  },
+  {
    "source": "Visit Lebanon",
    "title": "RK Gun Show",
    "date": "2026-11-29",
@@ -1121,18 +1084,6 @@
    "desc": "",
    "verified": true,
    "id": "visi-2026-11-29-season-of-savings-passport"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Alpha",
-   "date": "2026-11-29",
-   "time": "",
-   "place": "Eldon Community Center",
-   "town": "Eldon",
-   "url": "https://allevents.in/eldon/alpha/200031044674406",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-29-alpha"
   },
   {
    "source": "AllEvents",
@@ -1172,6 +1123,18 @@
   },
   {
    "source": "Lake Expo",
+   "title": "Toys for Tots!",
+   "date": "2026-11-30",
+   "time": "8:00 am \u2013 4:00 pm",
+   "place": "",
+   "town": "Lake Area",
+   "url": "https://www.lakeexpo.com/calendar/charity/toys-for-tots/event_911dbdd9-f6e2-4e08-87d4-2f0ae1592b48.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-11-30-toys-for-tots"
+  },
+  {
+   "source": "Lake Expo",
    "title": "Events Calendar \u2013 Lake of the Ozarks K5 to 6th Boys and Girls Basketball and Cheerleading Registration Open",
    "date": "2026-11-30",
    "time": "4:00 pm \u2013 6:00 pm",
@@ -1195,6 +1158,18 @@
    "id": "alle-2026-11-30-adult-book-club-history-for-the-books"
   },
   {
+   "source": "AllEvents",
+   "title": "Holiday Pet Photo Studio Sessions {Round 2}",
+   "date": "2026-11-30",
+   "time": "",
+   "place": "320 Hill Haven Rd, Marshfield, MO, United States, Missouri 65706",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/holiday-pet-photo-studio-sessions-round-2/200030992046500",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-11-30-holiday-pet-photo-studio-sessions-round"
+  },
+  {
    "source": "Visit Lebanon",
    "title": "Dawson Hollow Christmas",
    "date": "2026-12-01",
@@ -1205,6 +1180,18 @@
    "desc": "Join us for a free show featuring performances from Dawson Hollow,. Doors open at 5:00 PM, All are welcome!",
    "verified": true,
    "id": "visi-2026-12-01-dawson-hollow-christmas"
+  },
+  {
+   "source": "Visit Pulaski County",
+   "title": "Season of Savings Passport",
+   "date": "2026-12-01",
+   "time": "8:00am - 11:59pm",
+   "place": "Waynesville-St. Robert Area Chamber of Commerce",
+   "town": "Saint Robert",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796112000&custom_date_end=1796169540",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2026-12-01-season-of-savings-passport"
   },
   {
    "source": "Visit Pulaski County",
@@ -1232,15 +1219,15 @@
   },
   {
    "source": "AllEvents",
-   "title": "Advent Painting & Art by Lynnsey",
+   "title": "A Very Merry Dawson Hollow Christmas- FREE EVENT",
    "date": "2026-12-01",
    "time": "",
-   "place": "14402 Highway 64, Lebanon, MO 65536-6642, United States",
+   "place": "Cowan Civic Center",
    "town": "Lebanon",
-   "url": "https://allevents.in/lebanon/advent-painting-and-art-by-lynnsey/200031085238956",
+   "url": "https://allevents.in/lebanon/a-very-merry-dawson-hollow-christmas-free-event/200031105908934",
    "desc": "",
    "verified": true,
-   "id": "alle-2026-12-01-advent-painting-art-by-lynnsey"
+   "id": "alle-2026-12-01-a-very-merry-dawson-hollow-christmas-fr"
   },
   {
    "source": "AllEvents",
@@ -1253,6 +1240,30 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-01-2026-kiwanis-kids-christmas-shopping"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Advent Painting & Art by Lynnsey",
+   "date": "2026-12-01",
+   "time": "",
+   "place": "14402 Highway 64, Lebanon, MO 65536-6642, United States",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/advent-painting-and-art-by-lynnsey/200031085238956",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-01-advent-painting-art-by-lynnsey"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Craft Class- Christmas Gift Card Holders",
+   "date": "2026-12-01",
+   "time": "",
+   "place": "301 W. Commercial, Lebanon, MO",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/craft-class-christmas-gift-card-holders/200031105908631",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-01-craft-class-christmas-gift-card-holders"
   },
   {
    "source": "AllEvents",
@@ -1291,6 +1302,18 @@
    "id": "alle-2026-12-01-our-father-s-table-christmas-party"
   },
   {
+   "source": "AllEvents",
+   "title": "Marshfield Timeless Christmas Tree",
+   "date": "2026-12-01",
+   "time": "",
+   "place": "Marshfield, Missouri",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/marshfield-timeless-christmas-tree/200030992046400",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-01-marshfield-timeless-christmas-tree"
+  },
+  {
    "source": "Visit Lebanon",
    "title": "Storytime",
    "date": "2026-12-02",
@@ -1313,6 +1336,19 @@
    "desc": "",
    "verified": false,
    "id": "city-2026-12-02-board-of-public-works",
+   "why_held": "not a public event (meeting/closure/business)"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Business Builders Luncheon",
+   "date": "2026-12-02",
+   "time": "",
+   "place": "Kenneth E. Cowan Civic Center",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/business-builders-luncheon/200031114601909",
+   "desc": "",
+   "verified": false,
+   "id": "alle-2026-12-02-business-builders-luncheon",
    "why_held": "not a public event (meeting/closure/business)"
   },
   {
@@ -1691,6 +1727,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "First Friday Coffee",
+   "date": "2026-12-04",
+   "time": "",
+   "place": "The Laclede County Record",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/first-friday-coffee/200031105908531",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-04-first-friday-coffee"
+  },
+  {
+   "source": "AllEvents",
    "title": "Ali & Eli at Piney River Taproom",
    "date": "2026-12-04",
    "time": "",
@@ -1883,18 +1931,6 @@
   },
   {
    "source": "Visit Pulaski County",
-   "title": "Holiday Santa Pictures",
-   "date": "2026-12-05",
-   "time": "1:00pm - 5:00pm",
-   "place": "Wayensville Animal Shelter",
-   "town": "Waynesville",
-   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=18032",
-   "desc": "",
-   "verified": true,
-   "id": "visi-2026-12-05-holiday-santa-pictures"
-  },
-  {
-   "source": "Visit Pulaski County",
    "title": "Cookies with Santa",
    "date": "2026-12-05",
    "time": "1:00pm - 3:00pm",
@@ -1904,6 +1940,18 @@
    "desc": "",
    "verified": true,
    "id": "visi-2026-12-05-cookies-with-santa"
+  },
+  {
+   "source": "Visit Pulaski County",
+   "title": "Holiday Santa Pictures",
+   "date": "2026-12-05",
+   "time": "1:00pm - 5:00pm",
+   "place": "Wayensville Animal Shelter",
+   "town": "Waynesville",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=18032",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2026-12-05-holiday-santa-pictures"
   },
   {
    "source": "Lake Expo",
@@ -1962,21 +2010,8 @@
    "town": "Fort Leonard Wood",
    "url": "https://allevents.in/fort-leonard-wood/ugly-sweater-volleyball/200031044674707",
    "desc": "",
-   "verified": false,
-   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
-   "id": "alle-2026-12-05-ugly-sweater-volleyball"
-  },
-  {
-   "source": "AllEvents",
-   "title": "December Pokemon TCG League Challenge",
-   "date": "2026-12-05",
-   "time": "",
-   "place": "173 South Business 5, Camdenton, MO, United States, Missouri 65020",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/december-pokemon-tcg-league-challenge/200031085106319",
-   "desc": "",
    "verified": true,
-   "id": "alle-2026-12-05-december-pokemon-tcg-league-challenge"
+   "id": "alle-2026-12-05-ugly-sweater-volleyball"
   },
   {
    "source": "AllEvents",
@@ -2001,6 +2036,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-05-andy-s-pizza-in-camdenton-for-the-90-s-t"
+  },
+  {
+   "source": "AllEvents",
+   "title": "December Pokemon TCG League Challenge",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "173 South Business 5, Camdenton, MO, United States, Missouri 65020",
+   "town": "Camdenton",
+   "url": "https://allevents.in/camdenton/december-pokemon-tcg-league-challenge/200031085106319",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-05-december-pokemon-tcg-league-challenge"
   },
   {
    "source": "AllEvents",
@@ -2100,6 +2147,54 @@
   },
   {
    "source": "AllEvents",
+   "title": "Marshfield Christmas Parade",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "101 S Crittenden St, Marshfield, MO 65706-2100, United States",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/marshfield-christmas-parade/200030992046359",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-05-marshfield-christmas-parade"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Deer Donation Drive - Share the Harvest, Share the Skills",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Marshfield High School",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/deer-donation-drive-share-the-harvest-share-the-skills/200031024928918",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-05-deer-donation-drive-share-the-harvest"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Christmas Party 26\u2019",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "317 Pleasant Prairie Rd, Marshfield, MO",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/christmas-party-26/200030983146425",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-05-christmas-party-26"
+  },
+  {
+   "source": "AllEvents",
+   "title": "DIY Ornament Bar",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "841 A Second Street, Marshfield, MO",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/diy-ornament-bar/200031093934643",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-05-diy-ornament-bar"
+  },
+  {
+   "source": "AllEvents",
    "title": "Indoor Craft Fair at Dallas County YMCA",
    "date": "2026-12-05",
    "time": "",
@@ -2147,6 +2242,18 @@
    "id": "visi-2026-12-06-pulaski-county-christmas-parade"
   },
   {
+   "source": "Visit Pulaski County",
+   "title": "24th Annual Christmas in the Park",
+   "date": "2026-12-06",
+   "time": "3:00pm - 6:00pm",
+   "place": "St Robert Community Center",
+   "town": "St. Robert",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=18042",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2026-12-06-24th-annual-christmas-in-the-park"
+  },
+  {
    "source": "Lake Expo",
    "title": "Healing Services At New Revival Center",
    "date": "2026-12-06",
@@ -2181,6 +2288,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-06-t-michael-witte-piney-river-taproom-b"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Life Care Center Ministry",
+   "date": "2026-12-06",
+   "time": "",
+   "place": "700 Birch Ln, Waynesville, MO 65583-2275, United States",
+   "town": "Waynesville",
+   "url": "https://allevents.in/waynesville/life-care-center-ministry/200030215785634",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-06-life-care-center-ministry"
   },
   {
    "source": "AllEvents",
@@ -2283,6 +2402,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Art Talk & Sketch",
+   "date": "2026-12-07",
+   "time": "",
+   "place": "Piney River Taproom - Downtown Waynesville",
+   "town": "Waynesville",
+   "url": "https://allevents.in/waynesville/art-talk-and-sketch/200031115001528",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-07-art-talk-sketch"
+  },
+  {
+   "source": "AllEvents",
    "title": "November Book Club at Plants and Pages",
    "date": "2026-12-07",
    "time": "",
@@ -2343,6 +2474,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Layout Class",
+   "date": "2026-12-08",
+   "time": "",
+   "place": "301 W. Commercial, Lebanon, MO",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/layout-class/200031105909238",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-08-layout-class"
+  },
+  {
+   "source": "AllEvents",
    "title": "Original Song and Spoken Word Showcase",
    "date": "2026-12-08",
    "time": "",
@@ -2399,7 +2542,8 @@
    "town": "Buffalo",
    "url": "https://allevents.in/buffalo/bpms-family-literacy-night/200031069518656",
    "desc": "",
-   "verified": true,
+   "verified": false,
+   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
    "id": "alle-2026-12-08-bpms-family-literacy-night"
   },
   {
@@ -2501,6 +2645,18 @@
    "id": "alle-2026-12-09-craft-play-december-8th"
   },
   {
+   "source": "AllEvents",
+   "title": "Deer Harvest: Field to Freezer",
+   "date": "2026-12-09",
+   "time": "",
+   "place": "Marshfield High School",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/deer-harvest-field-to-freezer/200031077296651",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-09-deer-harvest-field-to-freezer"
+  },
+  {
    "source": "Visit Lebanon",
    "title": "Starboard Showcase Open Mic Night!",
    "date": "2026-12-10",
@@ -2564,18 +2720,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "Bible Trivia Night",
-   "date": "2026-12-10",
-   "time": "",
-   "place": "123 W. Commercial Street",
-   "town": "Lebanon",
-   "url": "https://allevents.in/lebanon/bible-trivia-night/200031085239900",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-10-bible-trivia-night"
-  },
-  {
-   "source": "AllEvents",
    "title": "Queso for a Cause at Lebanon Pancheros!",
    "date": "2026-12-10",
    "time": "",
@@ -2585,6 +2729,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-10-queso-for-a-cause-at-lebanon-pancheros"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Bible Trivia Night",
+   "date": "2026-12-10",
+   "time": "",
+   "place": "123 W. Commercial Street",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/bible-trivia-night/200031085239900",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-10-bible-trivia-night"
   },
   {
    "source": "AllEvents",
@@ -2622,6 +2778,30 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-10-noontime-league-begins"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Live Nativity",
+   "date": "2026-12-10",
+   "time": "",
+   "place": "Marshfield United Methodist Church",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/live-nativity-tickets/80001293816908",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-10-live-nativity"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Every Christmas Story Ever Told (And Then Some!)",
+   "date": "2026-12-10",
+   "time": "",
+   "place": "109 Commercial Street, Marshfield, MO, United States, Missouri 65706",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/every-christmas-story-ever-told-and-then-some/200031115723111",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-10-every-christmas-story-ever-told-and-the"
   },
   {
    "source": "AllEvents",
@@ -2804,6 +2984,18 @@
    "id": "alle-2026-12-11-comc-annual-holiday-party"
   },
   {
+   "source": "AllEvents",
+   "title": "Homeschool Archery Homecoming Dance",
+   "date": "2026-12-11",
+   "time": "",
+   "place": "Marshfield Community Center",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/homeschool-archery-homecoming-dance/200031061715751",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-11-homeschool-archery-homecoming-dance"
+  },
+  {
    "source": "Visit Lebanon",
    "title": "Saturday with SANTA",
    "date": "2026-12-12",
@@ -2829,18 +3021,6 @@
   },
   {
    "source": "Visit Pulaski County",
-   "title": "Winter Tour",
-   "date": "2026-12-12",
-   "time": "10:00am - 12:00pm",
-   "place": "Piney Valley Golf Course",
-   "town": "Fort Leonard Wood",
-   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17989&custom_date_start=1797069600&custom_date_end=1797076800",
-   "desc": "",
-   "verified": true,
-   "id": "visi-2026-12-12-winter-tour"
-  },
-  {
-   "source": "Visit Pulaski County",
    "title": "Army Navy Game",
    "date": "2026-12-12",
    "time": "10:00am - 12:00pm",
@@ -2850,6 +3030,18 @@
    "desc": "",
    "verified": true,
    "id": "visi-2026-12-12-army-navy-game"
+  },
+  {
+   "source": "Visit Pulaski County",
+   "title": "Winter Tour",
+   "date": "2026-12-12",
+   "time": "10:00am - 12:00pm",
+   "place": "Piney Valley Golf Course",
+   "town": "Fort Leonard Wood",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17989&custom_date_start=1797069600&custom_date_end=1797076800",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2026-12-12-winter-tour"
   },
   {
    "source": "Visit Pulaski County",
@@ -2865,18 +3057,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "Dowd's Catfish & BBQ for The 90's Throwback Giveaway!",
-   "date": "2026-12-12",
-   "time": "",
-   "place": "Dowd's Catfish & BBQ",
-   "town": "Lebanon",
-   "url": "https://allevents.in/lebanon/dowds-catfish-and-bbq-for-the-90s-throwback-giveaway/200030977751235",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-12-dowd-s-catfish-bbq-for-the-90-s-throwb"
-  },
-  {
-   "source": "AllEvents",
    "title": "Cookies & Christmas with Mrs. Claus",
    "date": "2026-12-12",
    "time": "",
@@ -2886,6 +3066,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-12-cookies-christmas-with-mrs-claus"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Dowd's Catfish & BBQ for The 90's Throwback Giveaway!",
+   "date": "2026-12-12",
+   "time": "",
+   "place": "Dowd's Catfish & BBQ",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/dowds-catfish-and-bbq-for-the-90s-throwback-giveaway/200030977751235",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-12-dowd-s-catfish-bbq-for-the-90-s-throwb"
   },
   {
    "source": "AllEvents",
@@ -2932,7 +3124,8 @@
    "town": "Lake Ozark",
    "url": "https://allevents.in/lake-ozark/mick-byrd-at-christmas-on-the-lake-charity-cruise/200031016295544",
    "desc": "",
-   "verified": true,
+   "verified": false,
+   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
    "id": "alle-2026-12-12-mick-byrd-at-christmas-on-the-lake-cha"
   },
   {
@@ -2944,7 +3137,8 @@
    "town": "Eldon",
    "url": "https://allevents.in/eldon/santas-workshop/200030979095111",
    "desc": "",
-   "verified": true,
+   "verified": false,
+   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
    "id": "alle-2026-12-12-santa-s-workshop"
   },
   {
@@ -2956,8 +3150,45 @@
    "town": "Bolivar",
    "url": "https://allevents.in/bolivar/country-road-marketplace-christmas-show/200030835028045",
    "desc": "",
-   "verified": true,
+   "verified": false,
+   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
    "id": "alle-2026-12-12-country-road-marketplace-christmas-sho"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Pictures with The Grinch",
+   "date": "2026-12-12",
+   "time": "",
+   "place": "1329 Spur Dr Suite 170, Marshfield, MO, United States, Missouri 65706",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/pictures-with-the-grinch/200030992047411",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-12-pictures-with-the-grinch"
+  },
+  {
+   "source": "AllEvents",
+   "title": "A Very Merry Christmas Festival",
+   "date": "2026-12-12",
+   "time": "",
+   "place": "14754 State Hwy 38, Marshfield, MO",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/a-very-merry-christmas-festival/200030992046704",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-12-a-very-merry-christmas-festival"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Cookies With Santa",
+   "date": "2026-12-12",
+   "time": "",
+   "place": "1369 Spur Dr, Marshfield, MO, United States, Missouri 65706",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/cookies-with-santa/200031115723816",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-12-cookies-with-santa"
   },
   {
    "source": "AllEvents",
@@ -2997,15 +3228,41 @@
   },
   {
    "source": "AllEvents",
-   "title": "Lake of the Ozarks Real Estate Investor Meetup",
-   "date": "2026-12-14",
+   "title": "Christmas Night of Worship",
+   "date": "2026-12-13",
    "time": "",
-   "place": "Baxter's Lakeside Grille",
-   "town": "Lake Ozark",
-   "url": "https://allevents.in/lake-ozark/lake-of-the-ozarks-real-estate-investor-meetup/100001993270455590",
+   "place": "1001 South White Oak Rd, Marshfield, MO 65706-2247, United States",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/christmas-night-of-worship/200031069445455",
    "desc": "",
    "verified": true,
-   "id": "alle-2026-12-14-lake-of-the-ozarks-real-estate-investor"
+   "id": "alle-2026-12-13-christmas-night-of-worship"
+  },
+  {
+   "source": "City of Lebanon",
+   "title": "Lebanon City Council Work Session",
+   "date": "2026-12-14",
+   "time": "6:00 PM",
+   "place": "Stanley H. Allen Council Chambers",
+   "town": "Lebanon",
+   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=4102",
+   "desc": "",
+   "verified": false,
+   "id": "city-2026-12-14-lebanon-city-council-work-session",
+   "why_held": "not a public event (meeting/closure/business)"
+  },
+  {
+   "source": "AllEvents",
+   "title": "MCT Annual Membership Meeting",
+   "date": "2026-12-14",
+   "time": "",
+   "place": "109 Commercial Street, Marshfield, MO, United States, Missouri 65706",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/mct-annual-membership-meeting/200031115723716",
+   "desc": "",
+   "verified": false,
+   "id": "alle-2026-12-14-mct-annual-membership-meeting",
+   "why_held": "not a public event (meeting/closure/business)"
   },
   {
    "source": "Visit Lebanon",
@@ -3031,6 +3288,18 @@
    "verified": false,
    "id": "city-2026-12-15-lebanon-laclede-county-library-board-mee",
    "why_held": "not a public event (meeting/closure/business)"
+  },
+  {
+   "source": "AllEvents",
+   "title": "December Bible Journaling",
+   "date": "2026-12-15",
+   "time": "",
+   "place": "301 W. Commercial, Lebanon, MO",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/december-bible-journaling/200031105908431",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-15-december-bible-journaling"
   },
   {
    "source": "AllEvents",
@@ -3117,6 +3386,18 @@
    "id": "alle-2026-12-17-bolivar-community-blood-drive"
   },
   {
+   "source": "AllEvents",
+   "title": "Marshfield Community Blood Drive",
+   "date": "2026-12-17",
+   "time": "",
+   "place": "427 W Washington St, Marshfield, MO 65706-1648, United States",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/marshfield-community-blood-drive/200031004452648",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-17-marshfield-community-blood-drive"
+  },
+  {
    "source": "Visit Pulaski County",
    "title": "CPR & First Aid",
    "date": "2026-12-18",
@@ -3139,6 +3420,18 @@
    "desc": "",
    "verified": true,
    "id": "lake-2026-12-18-live-music-entertainment-at-lake-of-th"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Holiday Stuffed Animal Sleepover",
+   "date": "2026-12-18",
+   "time": "",
+   "place": "915 S Jefferson Ave, Lebanon, MO, United States, Missouri 65536",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/holiday-stuffed-animal-sleepover/200031114602311",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-18-holiday-stuffed-animal-sleepover"
   },
   {
    "source": "AllEvents",
@@ -3238,6 +3531,30 @@
   },
   {
    "source": "AllEvents",
+   "title": "Open Mic Night",
+   "date": "2026-12-19",
+   "time": "",
+   "place": "326 Historic Route 66 E, Waynesville, MO",
+   "town": "Waynesville",
+   "url": "https://allevents.in/waynesville/open-mic-night/200030849304901",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-19-open-mic-night"
+  },
+  {
+   "source": "AllEvents",
+   "title": "\ud83c\udf85\u2728 Santa Saturdays at Evergreen! \u2728\ud83c\udf85",
+   "date": "2026-12-19",
+   "time": "",
+   "place": "6711 U.S. 54 Expressway, Osage Beach, MO, United States, Missouri 65065",
+   "town": "Osage Beach",
+   "url": "https://allevents.in/osage-beach/santa-saturdays-at-evergreen/200030576435043",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-19-santa-saturdays-at-evergreen"
+  },
+  {
+   "source": "AllEvents",
    "title": "Storytime with Santa at City Hall",
    "date": "2026-12-19",
    "time": "",
@@ -3274,18 +3591,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "Jerry & Kayne",
-   "date": "2026-12-19",
-   "time": "",
-   "place": "3076 Bagnell Dam Blvd, 65049",
-   "town": "Lake Ozark",
-   "url": "https://allevents.in/lake-ozark/jerry-and-kayne/200031084940705",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-19-jerry-kayne"
-  },
-  {
-   "source": "AllEvents",
    "title": "The Encore Lakeside Grill & Sky Bar Presents Acoustic Nights with Kael Wade",
    "date": "2026-12-19",
    "time": "",
@@ -3295,6 +3600,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-19-the-encore-lakeside-grill-sky-bar-pres"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Jerry & Kayne",
+   "date": "2026-12-19",
+   "time": "",
+   "place": "3076 Bagnell Dam Blvd, 65049",
+   "town": "Lake Ozark",
+   "url": "https://allevents.in/lake-ozark/jerry-and-kayne/200031084940705",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-19-jerry-kayne"
   },
   {
    "source": "AllEvents",
@@ -3331,6 +3648,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-19-gary-betty-55th-anniversary-celebratio"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Christmas Giving Post Office: handmake Christmas gifts in a workshop, write a card, and be festive!",
+   "date": "2026-12-19",
+   "time": "",
+   "place": "961 S Elm St, Marshfield, MO, United States, Missouri 65706",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/christmas-giving-post-office-handmake-christmas-gifts-in-a-workshop-write-a-card-and-be-festive/200031082225854",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-19-christmas-giving-post-office-handmake-c"
   },
   {
    "source": "AllEvents",
@@ -3415,6 +3744,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-24-christmas-eve"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Christmas Eve Candlelight Service",
+   "date": "2026-12-24",
+   "time": "",
+   "place": "First Baptist Church 1001 White Oak Rd Marshfield, Mo",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/christmas-eve-candlelight-service/200031069446359",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-24-christmas-eve-candlelight-service"
   },
   {
    "source": "AllEvents",
@@ -3538,18 +3879,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "Footsteps of Faith Rosary Walk",
-   "date": "2027-01-01",
-   "time": "",
-   "place": "Coleman Conservation Area",
-   "town": "Lebanon",
-   "url": "https://allevents.in/lebanon/footsteps-of-faith-rosary-walk/200030995911153",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2027-01-01-footsteps-of-faith-rosary-walk"
-  },
-  {
-   "source": "AllEvents",
    "title": "Oh Snap Poetry Open Mic Night (+ Holiday Potluck!)",
    "date": "2027-01-02",
    "time": "",
@@ -3647,6 +3976,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Country Cured Ham Workshop",
+   "date": "2027-01-09",
+   "time": "",
+   "place": "800 S Marshall St., Marshfield, MO, United States, Missouri 65706",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/country-cured-ham-workshop/200031090277351",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2027-01-09-country-cured-ham-workshop"
+  },
+  {
+   "source": "AllEvents",
    "title": "Open House",
    "date": "2027-01-11",
    "time": "",
@@ -3680,6 +4021,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2027-01-16-pokemon-tcg-league-cup"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Shooting Sports Safety",
+   "date": "2027-01-16",
+   "time": "",
+   "place": "Faith Baptist Church of Marshfield Missouri",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/shooting-sports-safety/200031100453037",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2027-01-16-shooting-sports-safety"
   }
  ]
 }

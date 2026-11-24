@@ -2253,6 +2253,88 @@
    "chance": false,
    "what": "Winter Carnival at Buffalo High School",
    "line": "A school carnival night the whole family can swing by."
+  },
+  "https://allevents.in/waynesville/camdenton-vs-waynesville-basketball/200031115001428": {
+   "kind": "gov",
+   "host": "Waynesville High School",
+   "chance": false,
+   "what": "Camdenton at Waynesville boys and girls basketball, home game.",
+   "line": "Cheap night out, root for the Tigers at home."
+  },
+  "https://allevents.in/buffalo/lighthouse-christian-vs-buffalo-basketball/200031115832543": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/bolivar/rc-sports-cards-and-more-pokémon-play/200031100455342": {
+   "kind": "commercial",
+   "host": "business",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/craft-class-christmas-gift-card-holders/200031105908631": {
+   "kind": "commercial",
+   "host": "business",
+   "chance": false
+  },
+  "https://allevents.in/marshfield/diy-ornament-bar/200031093934643": {
+   "kind": "commercial",
+   "host": "business",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/layout-class/200031105909238": {
+   "kind": "commercial",
+   "host": "business",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/december-bible-journaling/200031105908431": {
+   "kind": "commercial",
+   "host": "business",
+   "chance": false
+  },
+  "https://allevents.in/marshfield/country-cured-ham-workshop/200031090277351": {
+   "kind": "commercial",
+   "host": "business",
+   "chance": false
+  },
+  "https://allevents.in/waynesville/art-talk-and-sketch/200031115001528": {
+   "kind": "commercial",
+   "host": "business",
+   "chance": false
+  },
+  "https://allevents.in/marshfield/every-christmas-story-ever-told-and-then-some/200031115723111": {
+   "kind": "commercial",
+   "host": "business",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/holiday-stuffed-animal-sleepover/200031114602311": {
+   "kind": "commercial",
+   "host": "business",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/family_friendly/come-and-see-the-carolers-at-lubys-plaza/event_e23c28c3-3cc3-41ac-9db2-d19e4f598b05.html": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/a-very-merry-dawson-hollow-christmas-free-event/200031105908934": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=18042": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/marshfield/cookies-with-santa/200031115723816": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796112000&custom_date_end=1796169540": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
   }
  }
 }
