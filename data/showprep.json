@@ -2335,6 +2335,83 @@
    "kind": "other-nonprofit",
    "host": "Waynesville-St. Robert Area Chamber of Commerce",
    "chance": false
+  },
+  "https://allevents.in/bolivar/us-rcq-2026-27-round-2-standard-at-ck/200031124678227": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/osage-beach/ladies-run-group/200031118279050": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17799&custom_date_start=1796230800&custom_date_end=1796252400": {
+   "kind": "commercial",
+   "host": "BK Games",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/bolivar/cmh-auxiliary-shoe-show/200031124678127": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://www.visitlebanonmo.org/events/2020/home-school-art-classes2222722222222": {
+   "kind": "501c3",
+   "host": "Lebanon Art Guild (EIN 431815889)",
+   "chance": false,
+   "what": "Homeschool art classes at the Lebanon Art Guild",
+   "line": "Hands-on art for kids 5 to 17."
+  },
+  "https://allevents.in/waynesville/riverside-after-dark/200031122781147": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/camdenton/potters-house-womens-christmas-gift-sock-exchange/200031118377558": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/osage-beach/matt-boyces-retro-christmas/200031124648329": {
+   "kind": "commercial",
+   "host": "Main Street Music Hall",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/osage-beach/death-cafe/200031124645422": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/buffalo/january-blood-drive-dctc-and-bhs/200031122913812": {
+   "kind": "gov",
+   "host": "Buffalo High School",
+   "chance": false,
+   "what": "January blood drive at Buffalo High School",
+   "line": "An easy way to start the new year by helping somebody."
+  },
+  "https://allevents.in/lebanon/road-to-nationals-2027/200031100274110": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
   }
  }
 }
