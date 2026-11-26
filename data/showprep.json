@@ -2412,6 +2412,83 @@
    "chance": false,
    "what": "",
    "line": ""
+  },
+  "https://www.lakeexpo.com/calendar/family_friendly/light-up-the-strip-holiday-stroll/event_6d0962f4-6201-4f91-af07-a9696dfe92cf.html": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/osage-beach/ladies-run-group/200031126064837": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/eldon/the-anatomy-of-flow-6-week-vinyasa-yoga-at-the-1931-venue/200031139607658": {
+   "kind": "commercial",
+   "host": "The 1931 Venue",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796284800&custom_date_end=1796342340": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17779&custom_date_start=1796320800&custom_date_end=1796261400": {
+   "kind": "commercial",
+   "host": "Club Rodeo Midway",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/lake-ozark/lancaster-station-live-at-the-encore-lakeside-grill-and-sky-bar/200031106074750": {
+   "kind": "commercial",
+   "host": "The Encore Lakeside Grill & Sky Bar",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/lebanon/lebanon-mo-lets-dance-bachata/200031131136129": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/fort-leonard-wood/army-vs-navy-game-watch-party/200031132269641": {
+   "kind": "commercial",
+   "host": "Ozark Tavern",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/buffalo/country-family-christmas/200031132590722": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://www.lakeexpo.com/calendar/upcoming_events/christmas-dinner-the-encore/event_250b7177-c245-46d1-a0d6-7f48045934d3.html": {
+   "kind": "commercial",
+   "host": "The Encore Lakeside Grill & Sky Bar",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://www.lakeexpo.com/calendar/live_entertainment/the-encore---live-music-by-piano-nights-with-krista-meadows/event_df068f10-6753-4060-8ed2-beaa609ff734.html": {
+   "kind": "commercial",
+   "host": "The Encore Lakeside Grill & Sky Bar",
+   "chance": false,
+   "what": "",
+   "line": ""
   }
  }
 }
