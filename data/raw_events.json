@@ -1,297 +1,7 @@
 {
- "collected": "2026-11-26T05:58",
+ "collected": "2026-11-27T07:29",
  "errors": {},
  "events": [
-  {
-   "source": "Visit Lebanon",
-   "title": "The 14th Annual Lebanon Turkey Trot",
-   "date": "2026-11-26",
-   "time": "8:00 AM",
-   "place": "Atchley Park",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/the-14th-annual-lebanon-turkey-trot",
-   "desc": "Start Thanksgiving morning the right way \u2014 with a 5K. Bring the whole family, earn your plate, and kick off Thanksgiving with the whole town.",
-   "verified": true,
-   "id": "visi-2026-11-26-the-14th-annual-lebanon-turkey-trot"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Holiday Meal Pickup- Miss Pearl\u2019s Flea-Tique",
-   "date": "2026-11-26",
-   "time": "12:00 PM - 2:00 PM",
-   "place": "1241 Butler Road Lebanon, MO 65536",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/holiday-meal-pickup---miss-pearls-flea-tique",
-   "desc": "Miss Pearl\u2019s Flea-Tique is offering free warm holiday meals and dessert to families in need on Thanksgiving Day from noon to 2 p.m. (or while supplies last). Donations benefit Claws and Paws Adoption Center.",
-   "verified": true,
-   "id": "visi-2026-11-26-holiday-meal-pickup-miss-pearl-s-flea-t"
-  },
-  {
-   "source": "City of Lebanon",
-   "title": "Lebanon City Council Meeting",
-   "date": "2026-11-26",
-   "time": "",
-   "place": "Stanley H. Allen Council Chambers",
-   "town": "Lebanon",
-   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=3530",
-   "desc": "",
-   "verified": false,
-   "why_held": "event title not found on its detail page",
-   "id": "city-2026-11-26-lebanon-city-council-meeting"
-  },
-  {
-   "source": "Visit Pulaski County",
-   "title": "Christmas Lights in Devils Elbow",
-   "date": "2026-11-26",
-   "time": "6:00pm - 11:55pm",
-   "place": "Route 66 in Historic Devils Elbow",
-   "town": "Pulaski County",
-   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=18031",
-   "desc": "",
-   "verified": true,
-   "id": "visi-2026-11-26-christmas-lights-in-devils-elbow"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "17th Annual Lake of the Ozarks 5K Turkey Trot & Fun Run",
-   "date": "2026-11-26",
-   "time": "7:00 am",
-   "place": "Camdenton High School",
-   "town": "Camdenton",
-   "url": "https://www.lakeexpo.com/calendar/upcoming_events/17th-annual-lake-of-the-ozarks-5k-turkey-trot-fun-run/event_3ec808f8-d7a0-43c0-98fe-8b14d93314a4.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-11-26-17th-annual-lake-of-the-ozarks-5k-turkey"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "Thanksgiving Brunch Buffet at H. Toad's",
-   "date": "2026-11-26",
-   "time": "10:00 am \u2013 4:00 pm",
-   "place": "Horny Toad",
-   "town": "Lake Ozark",
-   "url": "https://www.lakeexpo.com/calendar/upcoming_events/thanksgiving-brunch-buffet-at-h-toads/event_fd0cd7ed-bb5c-44bc-aa39-8093cb464986.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-11-26-thanksgiving-brunch-buffet-at-h-toad-s"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "Thanksgiving Buffet at HK's @ The Lodge of Four Seasons",
-   "date": "2026-11-26",
-   "time": "11:00 am \u2013 3:00 pm",
-   "place": "The Lodge Of Four Seasons",
-   "town": "Lake Ozark",
-   "url": "https://www.lakeexpo.com/calendar/family_friendly/thanksgiving-buffet-at-hks-the-lodge-of-four-seasons/event_f512fe67-be6d-4af9-a1e4-8be3932c7501.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-11-26-thanksgiving-buffet-at-hk-s-the-lodge"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "Free Thanksgiving Day Dinner @ St. Anthony in Camdenton",
-   "date": "2026-11-26",
-   "time": "11:30 am \u2013 1:30 pm",
-   "place": "",
-   "town": "Lake Area",
-   "url": "https://www.lakeexpo.com/calendar/upcoming_events/free-thanksgiving-day-dinner-st-anthony-in-camdenton/event_5aa3778a-a18f-411c-8fea-6f6d1e0b6216.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-11-26-free-thanksgiving-day-dinner-st-antho"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "Thanksgiving Day Feast @ The Encore",
-   "date": "2026-11-26",
-   "time": "10:00 am",
-   "place": "The Encore Lakeside Grill & Sky Bar",
-   "town": "Lake Ozark",
-   "url": "https://www.lakeexpo.com/calendar/upcoming_events/thanksgiving-day-feast-the-encore/event_00659d3d-32c1-4787-ae26-2dd323a981ae.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-11-26-thanksgiving-day-feast-the-encore"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "The Encore - Live Music by Zach Simpson",
-   "date": "2026-11-26",
-   "time": "6:30 pm \u2013 9:30 pm",
-   "place": "The Encore Lakeside Grill & Sky Bar",
-   "town": "Lake Ozark",
-   "url": "https://www.lakeexpo.com/calendar/live_entertainment/the-encore---live-music-by-zach-simpson/event_11bfb060-85b4-4092-bdcf-6ad15b02ef11.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-11-26-the-encore-live-music-by-zach-simpson"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "Spools & Needles Group",
-   "date": "2026-11-26",
-   "time": "10:00 am \u2013 2:00 pm",
-   "place": "Camden County Museum",
-   "town": "Linn Creek",
-   "url": "https://www.lakeexpo.com/calendar/upcoming_events/spools-needles-group/event_98f5157c-d7a0-11e8-ab79-f773550c4324.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-11-26-spools-needles-group"
-  },
-  {
-   "source": "AllEvents",
-   "title": "A Day For Giving And Thanks.",
-   "date": "2026-11-26",
-   "time": "",
-   "place": "1241 Butler rd, Lebanon, MO",
-   "town": "Lebanon",
-   "url": "https://allevents.in/lebanon/a-day-for-giving-and-thanks/200030982838119",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-26-a-day-for-giving-and-thanks"
-  },
-  {
-   "source": "AllEvents",
-   "title": "LOTO Turkey Trot 5k and Fun Run",
-   "date": "2026-11-26",
-   "time": "",
-   "place": "Camdenton High School",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/loto-turkey-trot-5k-and-fun-run/200029445281409",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-26-loto-turkey-trot-5k-and-fun-run"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Gundam TCG Learn & Play",
-   "date": "2026-11-26",
-   "time": "",
-   "place": "173 South Business 5, Camdenton, MO, United States, Missouri 65020",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/gundam-tcg-learn-and-play/200031036249254",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-26-gundam-tcg-learn-play"
-  },
-  {
-   "source": "AllEvents",
-   "title": "GROUNDED IN GRATITUDE: FREE THANKSGIVING YOGA at Infinity Float Spa",
-   "date": "2026-11-26",
-   "time": "",
-   "place": "Infinity Float Spa",
-   "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/grounded-in-gratitude-free-thanksgiving-yoga-at-infinity-float-spa/200031021745320",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-26-grounded-in-gratitude-free-thanksgiving"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Thanksgiving Buffet / H Toads located at Camden on the Lake Resort",
-   "date": "2026-11-26",
-   "time": "",
-   "place": "2359 Bittersweet Rd, Lake Ozark, MO, United States, Missouri 65049",
-   "town": "Lake Ozark",
-   "url": "https://allevents.in/lake-ozark/thanksgiving-buffet-h-toads-located-at-camden-on-the-lake-resort/200031009673901",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-26-thanksgiving-buffet-h-toads-located-at"
-  },
-  {
-   "source": "AllEvents",
-   "title": "The Encore Lakeside Grill & Sky Bar's Chiefs Watch Party",
-   "date": "2026-11-26",
-   "time": "",
-   "place": "3076 Bagnell Dam Blvd, 65049",
-   "town": "Lake Ozark",
-   "url": "https://allevents.in/lake-ozark/the-encore-lakeside-grill-and-sky-bars-chiefs-watch-party/200031057896511",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-26-the-encore-lakeside-grill-sky-bar-s-ch"
-  },
-  {
-   "source": "AllEvents",
-   "title": "The Encore Lakeside Grill & Sky Bar's Thanksgiving Buffet",
-   "date": "2026-11-26",
-   "time": "",
-   "place": "3076 Bagnell Dam Blvd, 65049",
-   "town": "Lake Ozark",
-   "url": "https://allevents.in/lake-ozark/the-encore-lakeside-grill-and-sky-bars-thanksgiving-buffet/200031057895203",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-26-the-encore-lakeside-grill-sky-bar-s-th"
-  },
-  {
-   "source": "AllEvents",
-   "title": "\u2694\ufe0f Iron Sharpens Iron \u2014 Men\u2019s Bible Fellowship",
-   "date": "2026-11-26",
-   "time": "",
-   "place": "1300 East 466th Road, Bolivar, MO, United States, Missouri 65613",
-   "town": "Bolivar",
-   "url": "https://allevents.in/bolivar/iron-sharpens-iron-mens-bible-fellowship/200031044814003",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-26-iron-sharpens-iron-men-s-bible-fell"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Black Friday Shopping Weekend",
-   "date": "2026-11-26",
-   "time": "",
-   "place": "1329 Spur Dr Suite 170, Marshfield, MO, United States, Missouri 65706",
-   "town": "Marshfield",
-   "url": "https://allevents.in/marshfield/black-friday-shopping-weekend/200030992047712",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-26-black-friday-shopping-weekend"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Black Friday Weekend at Alter Ego Mercantile",
-   "date": "2026-11-26",
-   "time": "",
-   "place": "900 w Washington suite 410, Marshfield, MO",
-   "town": "Marshfield",
-   "url": "https://allevents.in/marshfield/black-friday-weekend-at-alter-ego-mercantile/200031024928817",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-26-black-friday-weekend-at-alter-ego-mercan"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Turkey Day 5K Fun Run",
-   "date": "2026-11-26",
-   "time": "",
-   "place": "932 W Main St, Buffalo, MO, United States, Missouri 65622",
-   "town": "Buffalo",
-   "url": "https://allevents.in/buffalo/turkey-day-5k-fun-run/200030766883702",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-26-turkey-day-5k-fun-run"
-  },
-  {
-   "source": "MaxPreps",
-   "title": "Whitfield vs. Fair Grove boys soccer",
-   "date": "2026-11-26",
-   "time": "",
-   "place": "Fair Grove High School",
-   "town": "Fair Grove",
-   "url": "https://www.maxpreps.com/mo/soccer/match/fair-grove-vs-whitfield-st-louis/11-21-2026/?c=64b96ff7-52bb-4c13-8054-d3b9f1ab6e41",
-   "desc": "",
-   "why": "High school boys soccer. .",
-   "verified": true,
-   "id": "maxp-2026-11-26-whitfield-vs-fair-grove-boys-soccer"
-  },
-  {
-   "source": "Visit Pulaski County",
-   "title": "Season of Savings Passport",
-   "date": "2026-11-27",
-   "time": "8:00am - 11:59pm",
-   "place": "Waynesville-St. Robert Area Chamber of Commerce",
-   "town": "Saint Robert",
-   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1795766400&custom_date_end=1795823940",
-   "desc": "",
-   "verified": true,
-   "id": "visi-2026-11-27-season-of-savings-passport"
-  },
   {
    "source": "Lake Expo",
    "title": "Ozarks Amphitheater 2027 Chill on the Hill Lawn Passes Sale",
@@ -426,6 +136,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Black Friday & Small Business Saturday",
+   "date": "2026-11-27",
+   "time": "",
+   "place": "802 N Business Route 5, Camdenton, MO",
+   "town": "Camdenton",
+   "url": "https://allevents.in/camdenton/black-friday-and-small-business-saturday/200031145828216",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-11-27-black-friday-small-business-saturday"
+  },
+  {
+   "source": "AllEvents",
    "title": "Holiday Lights at Osage Beach City Park",
    "date": "2026-11-27",
    "time": "",
@@ -438,15 +160,15 @@
   },
   {
    "source": "AllEvents",
-   "title": "The Encore Lakeside Grill & Sky Bar Presents: Piano Nights with Krista Meadows",
+   "title": "[LIVE#@!] 2026 4th Annual Black Friday Derby <livestream>",
    "date": "2026-11-27",
    "time": "",
-   "place": "3076 Bagnell Dam Blvd, 65049",
-   "town": "Lake Ozark",
-   "url": "https://allevents.in/lake-ozark/the-encore-lakeside-grill-and-sky-bar-presents-piano-nights-with-krista-meadows/200031057895407",
+   "place": "Lake of the Ozarks Missouri",
+   "town": "Osage Beach",
+   "url": "https://allevents.in/osage-beach/live-2026-4th-annual-black-friday-derby-livestream/200031145396814",
    "desc": "",
    "verified": true,
-   "id": "alle-2026-11-27-the-encore-lakeside-grill-sky-bar-pres"
+   "id": "alle-2026-11-27-live-2026-4th-annual-black-friday-d"
   },
   {
    "source": "AllEvents",
@@ -457,7 +179,8 @@
    "town": "Lake Ozark",
    "url": "https://allevents.in/lake-ozark/cove-open-house/200031047465540",
    "desc": "",
-   "verified": true,
+   "verified": false,
+   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
    "id": "alle-2026-11-27-cove-open-house"
   },
   {
@@ -469,7 +192,8 @@
    "town": "Eldon",
    "url": "https://allevents.in/eldon/cliffhanger-books-black-friday-market/200031071727551",
    "desc": "",
-   "verified": true,
+   "verified": false,
+   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
    "id": "alle-2026-11-27-cliffhanger-books-black-friday-market"
   },
   {
@@ -481,7 +205,8 @@
    "town": "Bolivar",
    "url": "https://allevents.in/bolivar/black-friday\ufe0f/200030849546910",
    "desc": "",
-   "verified": true,
+   "verified": false,
+   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
    "id": "alle-2026-11-27-black-friday"
   },
   {
@@ -493,7 +218,8 @@
    "town": "Marshfield",
    "url": "https://allevents.in/marshfield/black-friyay/200031115723212",
    "desc": "",
-   "verified": true,
+   "verified": false,
+   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
    "id": "alle-2026-11-27-black-friyay"
   },
   {
@@ -507,6 +233,19 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-11-27-black-friday-sale"
+  },
+  {
+   "source": "MaxPreps",
+   "title": "Whitfield vs. Fair Grove boys soccer",
+   "date": "2026-11-27",
+   "time": "",
+   "place": "Fair Grove High School",
+   "town": "Fair Grove",
+   "url": "https://www.maxpreps.com/mo/soccer/match/fair-grove-vs-whitfield-st-louis/11-21-2026/?c=64b96ff7-52bb-4c13-8054-d3b9f1ab6e41",
+   "desc": "",
+   "why": "High school boys soccer. .",
+   "verified": true,
+   "id": "maxp-2026-11-27-whitfield-vs-fair-grove-boys-soccer"
   },
   {
    "source": "Visit Lebanon",
@@ -673,7 +412,8 @@
    "town": "Lebanon",
    "url": "https://allevents.in/lebanon/kttk-radio-dave-hutton-memorial-christmas-sing/200031099749732",
    "desc": "",
-   "verified": true,
+   "verified": false,
+   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
    "id": "alle-2026-11-28-kttk-radio-dave-hutton-memorial-christma"
   },
   {
@@ -685,7 +425,8 @@
    "town": "Lebanon",
    "url": "https://allevents.in/lebanon/woodsy-cabin-holiday-photos-a-fundraiser-for-becca/200030971902231",
    "desc": "",
-   "verified": true,
+   "verified": false,
+   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
    "id": "alle-2026-11-28-woodsy-cabin-holiday-photos-a-fundrais"
   },
   {
@@ -697,7 +438,8 @@
    "town": "Camdenton",
    "url": "https://allevents.in/camdenton/poke-saturdays-casual-play-and-learning/200030834434702",
    "desc": "",
-   "verified": true,
+   "verified": false,
+   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
    "id": "alle-2026-11-28-poke-saturdays-casual-play-and-learn"
   },
   {
@@ -709,7 +451,8 @@
    "town": "Camdenton",
    "url": "https://allevents.in/camdenton/chief-deputy-purrlocks-donation-drive/200030994659335",
    "desc": "",
-   "verified": true,
+   "verified": false,
+   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
    "id": "alle-2026-11-28-chief-deputy-purrlock-s-donation-drive"
   },
   {
@@ -762,6 +505,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Annual Tree Lighting Ceremony",
+   "date": "2026-11-28",
+   "time": "",
+   "place": "2750 Horseshoe Bend Pkwy, Lake Ozark, MO, United States, Missouri 65049",
+   "town": "Lake Ozark",
+   "url": "https://allevents.in/lake-ozark/annual-tree-lighting-ceremony/200031145403931",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-11-28-annual-tree-lighting-ceremony"
+  },
+  {
+   "source": "AllEvents",
    "title": "Local Area Riders for Charity (LARC)",
    "date": "2026-11-28",
    "time": "",
@@ -810,6 +565,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "SATURDAY NIGHT BINGO",
+   "date": "2026-11-28",
+   "time": "",
+   "place": "American Legion Howard S. Keeling Post 138",
+   "town": "Bolivar",
+   "url": "https://allevents.in/bolivar/saturday-night-bingo/200031145582942",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-11-28-saturday-night-bingo"
+  },
+  {
+   "source": "AllEvents",
    "title": "RC Sports Cards and More Pok\u00e9mon Play",
    "date": "2026-11-28",
    "time": "",
@@ -819,6 +586,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-11-28-rc-sports-cards-and-more-pok\u00e9mon-play"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Moms Night Out Paint Party",
+   "date": "2026-11-28",
+   "time": "",
+   "place": "Boone's BBQ Barn",
+   "town": "Bolivar",
+   "url": "https://allevents.in/bolivar/moms-night-out-paint-party/200031149864515",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-11-28-moms-night-out-paint-party"
   },
   {
    "source": "AllEvents",
@@ -870,42 +649,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "Potter\u2019s House Benevolence Sunday",
-   "date": "2026-11-29",
-   "time": "",
-   "place": "2073 S Business Route 5, Camdenton, MO",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/potters-house-benevolence-sunday/200031139889844",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-29-potter-s-house-benevolence-sunday"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Potter\u2019s House 5th Sunday",
-   "date": "2026-11-29",
-   "time": "",
-   "place": "2073 S Business Route 5, Camdenton, MO",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/potters-house-5th-sunday/200031139890348",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-29-potter-s-house-5th-sunday"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Alpha",
-   "date": "2026-11-29",
-   "time": "",
-   "place": "Eldon Community Center",
-   "town": "Eldon",
-   "url": "https://allevents.in/eldon/alpha/200031044674406",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-11-29-alpha"
-  },
-  {
-   "source": "AllEvents",
    "title": "JOINT fifth Sunday Worship",
    "date": "2026-11-29",
    "time": "",
@@ -913,7 +656,8 @@
    "town": "Eldon",
    "url": "https://allevents.in/eldon/joint-fifth-sunday-worship/200030641818102",
    "desc": "",
-   "verified": true,
+   "verified": false,
+   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
    "id": "alle-2026-11-29-joint-fifth-sunday-worship"
   },
   {
@@ -991,6 +735,18 @@
   },
   {
    "source": "Lake Expo",
+   "title": "The Encore - Live Music by Zach Simpson",
+   "date": "2026-11-30",
+   "time": "6:30 pm \u2013 9:30 pm",
+   "place": "The Encore Lakeside Grill & Sky Bar",
+   "town": "Lake Ozark",
+   "url": "https://www.lakeexpo.com/calendar/live_entertainment/the-encore---live-music-by-zach-simpson/event_11bfb060-85b4-4092-bdcf-6ad15b02ef11.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-11-30-the-encore-live-music-by-zach-simpson"
+  },
+  {
+   "source": "Lake Expo",
    "title": "Events Calendar \u2013 Lake of the Ozarks K5 to 6th Boys and Girls Basketball and Cheerleading Registration Open",
    "date": "2026-11-30",
    "time": "4:00 pm \u2013 6:00 pm",
@@ -1032,7 +788,7 @@
    "time": "",
    "place": "1018 Main St, Osage Beach, MO, United States, Missouri 65065",
    "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/ladies-run-group/200031126064837",
+   "url": "https://allevents.in/osage-beach/ladies-run-group/200031125323419",
    "desc": "",
    "verified": true,
    "id": "alle-2026-11-30-ladies-run-group"
@@ -1196,15 +952,15 @@
   },
   {
    "source": "AllEvents",
-   "title": "Pauper Tuesdays!!",
+   "title": "Estate Auction",
    "date": "2026-12-01",
    "time": "",
-   "place": "173 South Business 5, Camdenton, MO, United States, Missouri 65020",
+   "place": "143 North State Highway 7, Camdenton, MO",
    "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/pauper-tuesdays/200030745228125",
+   "url": "https://allevents.in/camdenton/estate-auction/200030732250449",
    "desc": "",
    "verified": true,
-   "id": "alle-2026-12-01-pauper-tuesdays"
+   "id": "alle-2026-12-01-estate-auction"
   },
   {
    "source": "AllEvents",
@@ -1359,7 +1115,7 @@
    "time": "",
    "place": "The 1931 Venue",
    "town": "Eldon",
-   "url": "https://allevents.in/eldon/the-anatomy-of-flow-6-week-vinyasa-yoga-at-the-1931-venue/200031139607658",
+   "url": "https://allevents.in/eldon/the-anatomy-of-flow-6-week-vinyasa-yoga-at-the-1931-venue/200031079617118",
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-02-the-anatomy-of-flow-6-week-vinyasa-yoga"
@@ -1449,6 +1205,18 @@
    "id": "visi-2026-12-03-music-bingo-olde-oak-station-event-ven"
   },
   {
+   "source": "Lake Expo",
+   "title": "Spools & Needles Group",
+   "date": "2026-12-03",
+   "time": "10:00 am \u2013 2:00 pm",
+   "place": "Camden County Museum",
+   "town": "Linn Creek",
+   "url": "https://www.lakeexpo.com/calendar/upcoming_events/spools-needles-group/event_98f5157c-d7a0-11e8-ab79-f773550c4324.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-12-03-spools-needles-group"
+  },
+  {
    "source": "AllEvents",
    "title": "The Roots on Route 66: The Green Book and the Mother Road by Candacy Taylor",
    "date": "2026-12-03",
@@ -1486,6 +1254,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Gundam TCG Learn & Play",
+   "date": "2026-12-03",
+   "time": "",
+   "place": "173 South Business 5, Camdenton, MO, United States, Missouri 65020",
+   "town": "Camdenton",
+   "url": "https://allevents.in/camdenton/gundam-tcg-learn-and-play/200031036249254",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-03-gundam-tcg-learn-play"
+  },
+  {
+   "source": "AllEvents",
    "title": "Happy Hour",
    "date": "2026-12-03",
    "time": "",
@@ -1510,6 +1290,19 @@
   },
   {
    "source": "AllEvents",
+   "title": "Santa Babes Luncheon",
+   "date": "2026-12-03",
+   "time": "",
+   "place": "2750 Horseshoe Bend Pkwy, Lake Ozark, MO",
+   "town": "Lake Ozark",
+   "url": "https://allevents.in/lake-ozark/santa-babes-luncheon/200031145396613",
+   "desc": "",
+   "verified": false,
+   "id": "alle-2026-12-03-santa-babes-luncheon",
+   "why_held": "not a public event (meeting/closure/business)"
+  },
+  {
+   "source": "AllEvents",
    "title": "Rooted in Gratitude, Wrapped in Christmas \ud83c\udf84",
    "date": "2026-12-03",
    "time": "",
@@ -1519,6 +1312,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-03-rooted-in-gratitude-wrapped-in-christma"
+  },
+  {
+   "source": "AllEvents",
+   "title": "\u2694\ufe0f Iron Sharpens Iron \u2014 Men\u2019s Bible Fellowship",
+   "date": "2026-12-03",
+   "time": "",
+   "place": "1300 East 466th Road, Bolivar, MO, United States, Missouri 65613",
+   "town": "Bolivar",
+   "url": "https://allevents.in/bolivar/iron-sharpens-iron-mens-bible-fellowship/200031044814003",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-03-iron-sharpens-iron-men-s-bible-fell"
   },
   {
    "source": "AllEvents",
@@ -1591,6 +1396,30 @@
    "desc": "Enjoy a free evening of holiday fun with hot chocolate, hay rides, inflatables, Santa photos, live choir performances, hot dogs, food trucks, and a special mystery squishy dumpling for the first 200 kids. Presented by the Lebanon Parks Department.",
    "verified": true,
    "id": "visi-2026-12-04-christmas-in-the-park"
+  },
+  {
+   "source": "Visit Pulaski County",
+   "title": "2026 Light Up Pulaski County",
+   "date": "2026-12-04",
+   "time": "12:00am - 11:59pm",
+   "place": "Waynesville-St. Robert Area Chamber of Commerce",
+   "town": "Saint Robert",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1796342400&custom_date_end=1796428740",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2026-12-04-2026-light-up-pulaski-county"
+  },
+  {
+   "source": "Visit Pulaski County",
+   "title": "Season of Savings Passport",
+   "date": "2026-12-04",
+   "time": "8:00am - 11:59pm",
+   "place": "Waynesville-St. Robert Area Chamber of Commerce",
+   "town": "Saint Robert",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796371200&custom_date_end=1796428740",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2026-12-04-season-of-savings-passport"
   },
   {
    "source": "Visit Pulaski County",
@@ -1794,7 +1623,8 @@
    "town": "Osage Beach",
    "url": "https://allevents.in/osage-beach/barre-sculpt-6-week-barre-pilates-fusion-at-relev\u00e9-dance-academy/200031035893358",
    "desc": "",
-   "verified": true,
+   "verified": false,
+   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
    "id": "alle-2026-12-04-barre-sculpt-6-week-barre-pilates-fus"
   },
   {
@@ -1828,7 +1658,7 @@
    "time": "",
    "place": "The Encore Lakeside Grill & Sky Bar",
    "town": "Lake Ozark",
-   "url": "https://allevents.in/lake-ozark/lancaster-station-live-at-the-encore-lakeside-grill-and-sky-bar/200031106074750",
+   "url": "https://allevents.in/lake-ozark/lancaster-station-live-at-the-encore-lakeside-grill-and-sky-bar/200030843585057",
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-04-lancaster-station-live-at-the-encore-lak"
@@ -1979,6 +1809,18 @@
   },
   {
    "source": "Lake Expo",
+   "title": "Kids Christmas Workshop @ West Lake Christian Church",
+   "date": "2026-12-05",
+   "time": "9:00 am \u2013 12:00 pm",
+   "place": "West Lake Christian Church",
+   "town": "Laurie",
+   "url": "https://www.lakeexpo.com/calendar/family_friendly/kids-christmas-workshop-west-lake-christian-church/event_63d6cc47-e669-4e7a-b1ec-8672fc3e0ecc.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-12-05-kids-christmas-workshop-west-lake-chri"
+  },
+  {
+   "source": "Lake Expo",
    "title": "Kiwanis Lake Area Christmas for Kids!",
    "date": "2026-12-05",
    "time": "5:00 pm",
@@ -2034,7 +1876,8 @@
    "town": "Fort Leonard Wood",
    "url": "https://allevents.in/fort-leonard-wood/ugly-sweater-volleyball/200031044674707",
    "desc": "",
-   "verified": true,
+   "verified": false,
+   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
    "id": "alle-2026-12-05-ugly-sweater-volleyball"
   },
   {
@@ -2087,18 +1930,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "\ud83c\udf85\u2728 Santa Saturdays at Evergreen! \u2728\ud83c\udf85",
-   "date": "2026-12-05",
-   "time": "",
-   "place": "6711 U.S. 54 Expressway, Osage Beach, MO, United States, Missouri 65065",
-   "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/santa-saturdays-at-evergreen/200030576435043",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-05-santa-saturdays-at-evergreen"
-  },
-  {
-   "source": "AllEvents",
    "title": "Duncan Jewelry's Annual Holiday Party",
    "date": "2026-12-05",
    "time": "",
@@ -2135,6 +1966,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "POA Members Kids Christmas with Santa",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "2750 Horseshoe Bend Pkwy, Lake Ozark, MO, United States, Missouri 65049",
+   "town": "Lake Ozark",
+   "url": "https://allevents.in/lake-ozark/poa-members-kids-christmas-with-santa/200031145398820",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-05-poa-members-kids-christmas-with-santa"
+  },
+  {
+   "source": "AllEvents",
    "title": "Eldon Christmas Mingle & Jingle",
    "date": "2026-12-05",
    "time": "",
@@ -2142,8 +1985,7 @@
    "town": "Eldon",
    "url": "https://allevents.in/eldon/eldon-christmas-mingle-and-jingle/200031071728359",
    "desc": "",
-   "verified": false,
-   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
+   "verified": true,
    "id": "alle-2026-12-05-eldon-christmas-mingle-jingle"
   },
   {
@@ -2155,8 +1997,7 @@
    "town": "Eldon",
    "url": "https://allevents.in/eldon/a-very-merry-santa-experience/200030952483010",
    "desc": "",
-   "verified": false,
-   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
+   "verified": true,
    "id": "alle-2026-12-05-a-very-merry-santa-experience"
   },
   {
@@ -2168,8 +2009,7 @@
    "town": "Eldon",
    "url": "https://allevents.in/eldon/loz-antique-mall-in-eldon-for-the-90s-throwback-giveaway/200030973749836",
    "desc": "",
-   "verified": false,
-   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
+   "verified": true,
    "id": "alle-2026-12-05-loz-antique-mall-in-eldon-for-the-90-s-t"
   },
   {
@@ -2181,8 +2021,7 @@
    "town": "Bolivar",
    "url": "https://allevents.in/bolivar/wavr-sweet-co-grand-opening/200031118315411",
    "desc": "",
-   "verified": false,
-   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
+   "verified": true,
    "id": "alle-2026-12-05-wavr-sweet-co-grand-opening"
   },
   {
@@ -2379,6 +2218,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Potter\u2019s House Special Missions Offering for Christmas",
+   "date": "2026-12-06",
+   "time": "",
+   "place": "2073 S Business Route 5, Camdenton, MO",
+   "town": "Camdenton",
+   "url": "https://allevents.in/camdenton/potters-house-special-missions-offering-for-christmas/200031139890247",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-06-potter-s-house-special-missions-offering"
+  },
+  {
+   "source": "AllEvents",
    "title": "Informational Dinner about membership at Potter\u2019s House",
    "date": "2026-12-06",
    "time": "",
@@ -2392,15 +2243,15 @@
   },
   {
    "source": "AllEvents",
-   "title": "Potter\u2019s House Special Missions Offering for Christmas",
+   "title": "Magic of Christmas 2026",
    "date": "2026-12-06",
    "time": "",
-   "place": "2073 S Business Route 5, Camdenton, MO",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/potters-house-special-missions-offering-for-christmas/200031139890247",
+   "place": "2750 Horseshoe Bend Pkwy, Lake Ozark, MO",
+   "town": "Lake Ozark",
+   "url": "https://allevents.in/lake-ozark/magic-of-christmas-2026/200031145408644",
    "desc": "",
    "verified": true,
-   "id": "alle-2026-12-06-potter-s-house-special-missions-offering"
+   "id": "alle-2026-12-06-magic-of-christmas-2026"
   },
   {
    "source": "AllEvents",
@@ -2549,6 +2400,18 @@
    "id": "visi-2026-12-08-storytime-with-santa"
   },
   {
+   "source": "Lake Expo",
+   "title": "Christmas Remembrance Service",
+   "date": "2026-12-08",
+   "time": "6:00 pm",
+   "place": "",
+   "town": "Lake Area",
+   "url": "https://www.lakeexpo.com/calendar/family_friendly/christmas-remembrance-service/event_a366a04c-5b3c-4cda-823f-a736067dbde9.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-12-08-christmas-remembrance-service"
+  },
+  {
    "source": "AllEvents",
    "title": "Layout Class",
    "date": "2026-12-08",
@@ -2595,18 +2458,6 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-08-runes-romance-book-club-keeper-of-enc"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Christmas Remembrance Service",
-   "date": "2026-12-08",
-   "time": "",
-   "place": "902 E North St, Eldon, MO 65026-2038, United States",
-   "town": "Eldon",
-   "url": "https://allevents.in/eldon/christmas-remembrance-service/200031044675110",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-08-christmas-remembrance-service"
   },
   {
    "source": "AllEvents",
@@ -2923,7 +2774,8 @@
    "town": "Buffalo",
    "url": "https://allevents.in/buffalo/the-old-home-place-presents-the-weary-ramblers/200030000534201",
    "desc": "",
-   "verified": true,
+   "verified": false,
+   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
    "id": "alle-2026-12-10-the-old-home-place-presents-the-weary-ra"
   },
   {
@@ -3031,8 +2883,22 @@
    "town": "Lebanon",
    "url": "https://allevents.in/lebanon/letters-to-santa-at-perennial-trends/200031077058557",
    "desc": "",
-   "verified": true,
+   "verified": false,
+   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
    "id": "alle-2026-12-11-letters-to-santa-at-perennial-trends"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Lebanon MidMo Bank Christmas Open House",
+   "date": "2026-12-11",
+   "time": "",
+   "place": "278 N. Jefferson, Lebanon, MO 65536",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/lebanon-midmo-bank-christmas-open-house/200031146910328",
+   "desc": "",
+   "verified": false,
+   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
+   "id": "alle-2026-12-11-lebanon-midmo-bank-christmas-open-house"
   },
   {
    "source": "AllEvents",
@@ -3043,8 +2909,21 @@
    "town": "Lebanon",
    "url": "https://allevents.in/lebanon/phoenix-home-care-and-hospice-for-the-90s-throwback-giveaway/200030977750429",
    "desc": "",
-   "verified": true,
+   "verified": false,
+   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
    "id": "alle-2026-12-11-phoenix-home-care-hospice-for-the-90-s"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Kentucky Bend at Piney River Taproom",
+   "date": "2026-12-11",
+   "time": "",
+   "place": "326 Historic Route 66 E, Waynesville, MO",
+   "town": "Waynesville",
+   "url": "https://allevents.in/waynesville/kentucky-bend-at-piney-river-taproom/200031142701525",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-11-kentucky-bend-at-piney-river-taproom"
   },
   {
    "source": "AllEvents",
@@ -3157,18 +3036,6 @@
   },
   {
    "source": "Visit Pulaski County",
-   "title": "Winter Tour",
-   "date": "2026-12-12",
-   "time": "10:00am - 12:00pm",
-   "place": "Piney Valley Golf Course",
-   "town": "Fort Leonard Wood",
-   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17989&custom_date_start=1797069600&custom_date_end=1797076800",
-   "desc": "",
-   "verified": true,
-   "id": "visi-2026-12-12-winter-tour"
-  },
-  {
-   "source": "Visit Pulaski County",
    "title": "Army Navy Game",
    "date": "2026-12-12",
    "time": "10:00am - 12:00pm",
@@ -3181,6 +3048,18 @@
   },
   {
    "source": "Visit Pulaski County",
+   "title": "Winter Tour",
+   "date": "2026-12-12",
+   "time": "10:00am - 12:00pm",
+   "place": "Piney Valley Golf Course",
+   "town": "Fort Leonard Wood",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17989&custom_date_start=1797069600&custom_date_end=1797076800",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2026-12-12-winter-tour"
+  },
+  {
+   "source": "Visit Pulaski County",
    "title": "Dixon's Hometown Christmas at Olde Oak Station",
    "date": "2026-12-12",
    "time": "4:00pm - 8:00pm",
@@ -3190,6 +3069,18 @@
    "desc": "",
    "verified": true,
    "id": "visi-2026-12-12-dixon-s-hometown-christmas-at-olde-oak-s"
+  },
+  {
+   "source": "Lake Expo",
+   "title": "42nd Annual Lake of the Ozarks Christmas Parade",
+   "date": "2026-12-12",
+   "time": "1:00 pm",
+   "place": "Bagnell Dam Strip",
+   "town": "Lake Ozark",
+   "url": "https://www.lakeexpo.com/calendar/upcoming_events/42nd-annual-lake-of-the-ozarks-christmas-parade/event_652aaacb-7097-47bf-a5e5-81c9f1e91016.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-12-12-42nd-annual-lake-of-the-ozarks-christmas"
   },
   {
    "source": "AllEvents",
@@ -3360,6 +3251,18 @@
    "id": "alle-2026-12-12-living-estate-auction-buffalo-mo"
   },
   {
+   "source": "Lake Expo",
+   "title": "4th Annual O Holy Night @ the National Shrine of Mary",
+   "date": "2026-12-13",
+   "time": "4:00 pm \u2013 6:00 pm",
+   "place": "Shrine of St. Patrick",
+   "town": "Laurie",
+   "url": "https://www.lakeexpo.com/calendar/upcoming_events/4th-annual-o-holy-night-the-national-shrine-of-mary/event_a96d3659-2445-43b9-8a00-ac61b33510bc.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-12-13-4th-annual-o-holy-night-the-national-s"
+  },
+  {
    "source": "AllEvents",
    "title": "LHS Winter Choir Concert",
    "date": "2026-12-13",
@@ -3406,18 +3309,6 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-13-christmas-night-of-worship"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Lake of the Ozarks Real Estate Investor Meetup",
-   "date": "2026-12-14",
-   "time": "",
-   "place": "Baxter's Lakeside Grille",
-   "town": "Lake Ozark",
-   "url": "https://allevents.in/lake-ozark/lake-of-the-ozarks-real-estate-investor-meetup/100001993270455590",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-14-lake-of-the-ozarks-real-estate-investor"
   },
   {
    "source": "AllEvents",
@@ -3615,18 +3506,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "Holiday Stuffed Animal Sleepover",
-   "date": "2026-12-18",
-   "time": "",
-   "place": "915 S Jefferson Ave, Lebanon, MO, United States, Missouri 65536",
-   "town": "Lebanon",
-   "url": "https://allevents.in/lebanon/holiday-stuffed-animal-sleepover/200031114602311",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-18-holiday-stuffed-animal-sleepover"
-  },
-  {
-   "source": "AllEvents",
    "title": "Sarah Diamond @ Boat Town Brewing - Lebanon, MO",
    "date": "2026-12-18",
    "time": "",
@@ -3636,6 +3515,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-18-sarah-diamond-boat-town-brewing-leba"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Holiday Stuffed Animal Sleepover",
+   "date": "2026-12-18",
+   "time": "",
+   "place": "915 S Jefferson Ave, Lebanon, MO, United States, Missouri 65536",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/holiday-stuffed-animal-sleepover/200031114602311",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-18-holiday-stuffed-animal-sleepover"
   },
   {
    "source": "AllEvents",
@@ -3732,6 +3623,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-19-open-mic-night"
+  },
+  {
+   "source": "AllEvents",
+   "title": "\ud83c\udf85\u2728 Santa Saturdays at Evergreen! \u2728\ud83c\udf85",
+   "date": "2026-12-19",
+   "time": "",
+   "place": "6711 U.S. 54 Expressway, Osage Beach, MO, United States, Missouri 65065",
+   "town": "Osage Beach",
+   "url": "https://allevents.in/osage-beach/santa-saturdays-at-evergreen/200030576435043",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-19-santa-saturdays-at-evergreen"
   },
   {
    "source": "AllEvents",
@@ -3900,6 +3803,19 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-22-christmas-party"
+  },
+  {
+   "source": "City of Lebanon",
+   "title": "Lebanon City Council Meeting",
+   "date": "2026-12-24",
+   "time": "",
+   "place": "Stanley H. Allen Council Chambers",
+   "town": "Lebanon",
+   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=3531",
+   "desc": "",
+   "verified": false,
+   "why_held": "event title not found on its detail page",
+   "id": "city-2026-12-24-lebanon-city-council-meeting"
   },
   {
    "source": "AllEvents",

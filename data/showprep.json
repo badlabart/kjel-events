@@ -2489,6 +2489,62 @@
    "chance": false,
    "what": "",
    "line": ""
+  },
+  "https://allevents.in/lake-ozark/annual-tree-lighting-ceremony/200031145403931": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/bolivar/saturday-night-bingo/200031145582942": {
+   "kind": "other-nonprofit",
+   "host": "American Legion Post 138",
+   "chance": true,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/bolivar/moms-night-out-paint-party/200031149864515": {
+   "kind": "commercial",
+   "host": "Boone's BBQ Barn",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/osage-beach/ladies-run-group/200031125323419": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1796342400&custom_date_end=1796428740": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796371200&custom_date_end=1796428740": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/lake-ozark/magic-of-christmas-2026/200031145408644": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/waynesville/kentucky-bend-at-piney-river-taproom/200031142701525": {
+   "kind": "commercial",
+   "host": "Piney River Taproom",
+   "chance": false,
+   "what": "",
+   "line": ""
   }
  }
 }
