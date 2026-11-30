@@ -2545,6 +2545,126 @@
    "chance": false,
    "what": "",
    "line": ""
+  },
+  "https://allevents.in/lebanon/mocktails-and-mistletoe/200031165871618": {
+   "kind": "unknown",
+   "host": "Lebanon Farmers Market (no IRS match)",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/dessert-night-out/200031171565906": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/camdenton/mic-drop-friday/200031104252346": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1796428800&custom_date_end=1796515140": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796457600&custom_date_end=1796515140": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17821&custom_date_start=1796457600&custom_date_end=1796472000": {
+   "kind": "unknown",
+   "host": "Pulaski County Farmers Market (no IRS match)",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17799&custom_date_start=1796490000&custom_date_end=1796511600": {
+   "kind": "commercial",
+   "host": "BK Games",
+   "chance": false
+  },
+  "https://allevents.in/eldon/sugar-spice-and-everything-iced/200031161884746": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1796515200&custom_date_end=1796601540": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796544000&custom_date_end=1796601540": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1796601600&custom_date_end=1796687940": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796630400&custom_date_end=1796687940": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://allevents.in/fort-leonard-wood/free-comedy-show/200031154608132": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/marshfield/kids-ornament-class/200031152404707": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/bolivar/decorate-a-stocking/200031161974820": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/marshfield/manger-lighted-snow-globe-class/200031152404605": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/lake-ozark/annual-christmas-caroling-with-cheryl-lynn/200031161883243": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/eldon/holiday-doormat-painting/200031167999309": {
+   "kind": "commercial",
+   "host": "I Raged Rage Room",
+   "chance": false
+  },
+  "https://allevents.in/eldon/holiday-cake-decorating-class/200031161885447": {
+   "kind": "commercial",
+   "host": "Brew Brothers Coffee",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/live_entertainment/the-encore---live-music-by-gracia/event_805b0636-7312-4ddc-9960-1cdd8e23c17c.html": {
+   "kind": "commercial",
+   "host": "The Encore Lakeside Grill & Sky Bar",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/upcoming_events/new-years-eve-party-the-encore/event_7301c1c1-c016-4b80-8169-1bc4dbfda516.html": {
+   "kind": "commercial",
+   "host": "The Encore Lakeside Grill & Sky Bar",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/live_entertainment/the-encore---live-music-by-mikey-needleman-band/event_7b05420c-dc4e-4cbf-a488-0b58fcfa9439.html": {
+   "kind": "commercial",
+   "host": "The Encore Lakeside Grill & Sky Bar",
+   "chance": false
+  },
+  "https://allevents.in/lake-ozark/jared-deck-brickhouse-lake-ozark-mo/200030467977753": {
+   "kind": "commercial",
+   "host": "Brick House",
+   "chance": false
+  },
+  "https://allevents.in/osage-beach/46th-annual-missouri-open-steel-tip-dart-tournament/200031168113412": {
+   "kind": "commercial",
+   "host": "Inn at Grand Glaize",
+   "chance": false
   }
  }
 }
