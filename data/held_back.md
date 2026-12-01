@@ -1,9 +1,10 @@
-# Held back — 2026-11-30T12:19
+# Held back — 2026-12-01T04:20
 
-116 events not on the board.
+118 events not on the board.
 
 - 2026-12-24 · Lebanon City Council Meeting · Lebanon · event title not found on its detail page · https://www.lebanonmissouri.org/calendar.aspx?EID=3531
-- 2026-11-30 · Lebanon Area Veterans Memorial Board Meeting · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4713
+- 2026-12-09 · Winter Wonderland · Fort Leonard Wood · link failed: <HTTPError 429: 'Too Many Requests'> · https://allevents.in/fort-leonard-wood/winter-wonderland/200031069341400
+- 2026-12-12 · JOY CORWIN LOCAL AUTHOR SIGNING!! · Eldon · link failed: <HTTPError 429: 'Too Many Requests'> · https://allevents.in/eldon/joy-corwin-local-author-signing/200031180736318
 - 2026-12-01 · Lebanon Tourism and Marketing Advisory Committee · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4710
 - 2026-12-02 · Board of Public Works · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4698
 - 2026-12-02 · Business Builders Luncheon · Lebanon · not a public event (meeting/closure/business) · https://allevents.in/lebanon/business-builders-luncheon/200031114601909
@@ -34,6 +35,7 @@
 - 2026-12-05 · H. Toad's Bloody Mary Bar · Lake Ozark · skipped: bar drink promo · https://www.lakeexpo.com/calendar/upcoming_events/h-toads-bloody-mary-bar/event_93d6b542-e603-11e9-aa93-c35377b3cb22.html
 - 2026-12-01 · I Want to Ring the Bell! 🔔 · Lebanon · skipped: bell-ringing volunteer sign-up · https://allevents.in/lebanon/i-want-to-ring-the-bell/200031131135918
 - 2026-12-10 · Noontime League Begins · Fort Leonard Wood · skipped: bowling league sign-up · https://allevents.in/fort-leonard-wood/noontime-league-begins/200031079615608
+- 2026-12-01 · Annual Customer Christmas Party · Osage Beach · skipped: business customer party · https://allevents.in/osage-beach/annual-customer-christmas-party/200031174192410
 - 2026-12-16 · Purcell Tires and Service for The 90's Throwback Giveaway! · Osage Beach · skipped: business giveaway promo · https://allevents.in/osage-beach/purcell-tires-and-service-for-the-90s-throwback-giveaway/200030987752707
 - 2026-12-04 · First Friday Coffee · Lebanon · skipped: business networking · https://allevents.in/lebanon/first-friday-coffee/200031105908531
 - 2026-12-08 · December LOZ Real Estate Investor Meetup: Protecting Your Property, Wealth & Family · Osage Beach · skipped: business networking · https://allevents.in/osage-beach/december-loz-real-estate-investor-meetup-protecting-your-property-wealth-and-family/200031127554900
@@ -56,7 +58,7 @@
 - 2026-12-24 · Christmas Eve Communion · Camdenton · skipped: church service · https://allevents.in/camdenton/christmas-eve-communion/200030953156806
 - 2026-12-24 · Christmas Eve Candlelight Service · Bolivar · skipped: church service · https://allevents.in/bolivar/christmas-eve-candlelight-service/200031124678428
 - 2026-12-24 · Oh Holy Night: Christmas Eve Service · Marshfield · skipped: church service · https://allevents.in/marshfield/oh-holy-night-christmas-eve-service/200031122864336
-- 2026-11-30 · Events Calendar – Lake of the Ozarks K5 to 6th Boys and Girls Basketball and Cheerleading Registration Open · Sunrise Beach · skipped: church youth league sign-up · https://www.lakeexpo.com/calendar/k5-to-6th-boys-and-girls-basketball-and-cheerleading-registration-open/event_62fff1b1-0fd9-4f55-9863-a119186b0880.html
+- 2026-12-02 · Events Calendar – Lake of the Ozarks K5 to 6th Boys and Girls Basketball and Cheerleading Registration Open · Sunrise Beach · skipped: church youth league · https://www.lakeexpo.com/calendar/k5-to-6th-boys-and-girls-basketball-and-cheerleading-registration-open/event_62fff1b1-0fd9-4f55-9863-a119186b0880.html
 - 2026-12-11 · COMC Annual Holiday Party · Camdenton · skipped: company holiday party · https://allevents.in/camdenton/comc-annual-holiday-party/200030953721253
 - 2026-12-01 · 2nd Mo Realtor's Land Institute Conference · Camdenton · skipped: conference · https://allevents.in/camdenton/2nd-mo-realtors-land-institute-conference/200031009757358
 - 2026-12-04 · Midwest Christian Psychology Conference · Bolivar · skipped: conference · https://allevents.in/bolivar/midwest-christian-psychology-conference/200030999519948
@@ -84,25 +86,23 @@
 - 2026-12-05 · 46th Holiday Bazaar Pre-Sale E-Ticket · Osage Beach · skipped: not a public outing a couple would attend · https://allevents.in/osage-beach/46th-holiday-bazaar-pre-sale-e-ticket/200030834411053
 - 2026-12-07 · First week of classroom shopping for Dogwood Elementary students · Camdenton · skipped: not a public outing a couple would attend · https://allevents.in/camdenton/first-week-of-classroom-shopping-for-dogwood-elementary-students/200030867445351
 - 2026-12-12 · Santa Pawz is Coming to Town! · Osage Beach · skipped: not a public outing a couple would attend · https://allevents.in/osage-beach/santa-pawz-is-coming-to-town/200031059761935
-- 2026-12-12 · Santa Pawz Kickoff - Christmas at the Pawz · Osage Beach · skipped: not a public outing a couple would attend · https://allevents.in/osage-beach/santa-pawz-kickoff-christmas-at-the-pawz/200030801248817
 - 2026-12-15 · Free Store Ministry Christmas Toy Shopping · Lebanon · skipped: not a public outing a couple would attend · https://www.visitlebanonmo.org/events/2020/free-store-ministry-christmas-toy-shopping
 - 2026-12-18 · Free Memory Check Up - December · Bolivar · skipped: not a public outing a couple would attend · https://allevents.in/bolivar/free-memory-check-up-december/200030725109151
 - 2026-12-19 · Free Store Ministry Christmas Food Baskets · Lebanon · skipped: not a public outing a couple would attend · https://www.visitlebanonmo.org/events/2020/free-store-ministry-christmas-food-baskets
-- 2026-12-19 · Santa Pawz Finale - Last Chance for Santa Pawz · Osage Beach · skipped: not a public outing a couple would attend · https://allevents.in/osage-beach/santa-pawz-finale-last-chance-for-santa-pawz/200030801249018
-- 2026-12-01 · Season of Savings Passport · Saint Robert · skipped: passport promotion · https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796112000&custom_date_end=1796169540
 - 2026-12-02 · Season of Savings Passport · Saint Robert · skipped: passport promotion · https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796198400&custom_date_end=1796255940
 - 2026-12-03 · Season of Savings Passport · Saint Robert · skipped: passport promotion · https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796284800&custom_date_end=1796342340
 - 2026-12-04 · Season of Savings Passport · Saint Robert · skipped: passport promotion · https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796371200&custom_date_end=1796428740
 - 2026-12-05 · Season of Savings Passport · Saint Robert · skipped: passport promotion · https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796457600&custom_date_end=1796515140
 - 2026-12-06 · Season of Savings Passport · Saint Robert · skipped: passport promotion · https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796544000&custom_date_end=1796601540
 - 2026-12-07 · Season of Savings Passport · Saint Robert · skipped: passport promotion · https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796630400&custom_date_end=1796687940
+- 2026-12-08 · Season of Savings Passport · Saint Robert · skipped: passport promotion · https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796716800&custom_date_end=1796774340
 - 2026-12-05 · Meowtown Adoption Event · Osage Beach · skipped: pet-store promo · https://allevents.in/osage-beach/meowtown-adoption-event/200031161934950
 - 2026-12-19 · Santa's Final Pawz Stop! · Osage Beach · skipped: pet-store promo · https://allevents.in/osage-beach/santas-final-pawz-stop/200031055501352
-- 2026-11-30 · Holiday Pet Photo Studio Sessions {Round 2} · Marshfield · skipped: photo session promo · https://allevents.in/marshfield/holiday-pet-photo-studio-sessions-round-2/200030992046500
 - 2026-12-19 · Gary & Betty 55th Anniversary Celebration · Bolivar · skipped: private anniversary party · https://allevents.in/bolivar/gary-and-betty-55th-anniversary-celebration/200030962865521
 - 2026-12-05 · Christmas Party 26’ · Marshfield · skipped: private party · https://allevents.in/marshfield/christmas-party-26/200030983146425
 - 2026-12-01 · 2026 Kiwanis Kids Christmas Shopping · Lebanon · skipped: registered kids program · https://allevents.in/lebanon/2026-kiwanis-kids-christmas-shopping/200030982837418
 - 2026-12-25 · The Encore Lakeside Grill & Sky Bar's Christmas Buffet · Lake Ozark · skipped: restaurant holiday promotion · https://allevents.in/lake-ozark/the-encore-lakeside-grill-and-sky-bars-christmas-buffet/200031057895808
+- 2027-01-01 · Upcoming Events New Year's Day Breakfast Buffet @ The Encore · Lake Ozark · skipped: restaurant promotion · https://www.lakeexpo.com/calendar/upcoming_events/new-years-day-breakfast-buffet-the-encore/event_01459919-85e9-4e52-b569-ffec44d74335.html
 - 2027-01-08 · New Beginnings Retreat · Osage Beach · skipped: retreat, not a drop-in public event · https://allevents.in/osage-beach/new-beginnings-retreat/200031009673756
 - 2027-01-08 · The Envision Retreat 2027 · Lake Ozark · skipped: retreat, not a drop-in public event · https://allevents.in/lake-ozark/the-envision-retreat-2027/200030817191403
 - 2027-01-16 · Shooting Sports Safety · Marshfield · skipped: safety training at a church · https://allevents.in/marshfield/shooting-sports-safety/200031100453037
@@ -111,6 +111,8 @@
 - 2026-12-11 · Closing Ceremony: Integration & Blessing for the New Year · Eldon · skipped: spiritual ceremony, not a public outing · https://allevents.in/eldon/closing-ceremony-integration-and-blessing-for-the-new-year/200031161884646
 - 2026-12-05 · Duncan Jewelry's Annual Holiday Party · Osage Beach · skipped: store promotion · https://allevents.in/osage-beach/duncan-jewelrys-annual-holiday-party/200031071805322
 - 2026-12-05 · Wavr Sweet Co. Grand Opening · Bolivar · skipped: store promotion · https://allevents.in/bolivar/wavr-sweet-co-grand-opening/200031118315411
+- 2026-12-06 · $10 WASH DAY · Osage Beach · skipped: store promotion · https://allevents.in/osage-beach/$10-wash-day/200031174192912
+- 2026-12-13 · Kids Half Price at Bridal Cave – All December! · Camdenton · skipped: ticket promotion · https://allevents.in/camdenton/kids-half-price-at-bridal-cave-all-december/200031181360407
 - 2026-12-03 · POST Core Requirements – 2 LS, 2 TS, 2 IP-includes Implicit Bias & De-Escalation · Camdenton · skipped: training · https://allevents.in/camdenton/post-core-requirements-2-ls-2-ts-2-ip-includes-implicit-bias-and-de-escalation/200030658758209
 - 2026-12-11 · Lifeguard Training · Fort Leonard Wood · skipped: training · https://visitpulaskicounty.org/calendar-of-events/?event=17991&custom_date_start=1796983200&custom_date_end=1796994000
 - 2026-12-18 · CPR & First Aid · Fort Leonard Wood · skipped: training · https://visitpulaskicounty.org/calendar-of-events/?event=17992&custom_date_start=1797588000&custom_date_end=1797595200

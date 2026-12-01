@@ -2665,6 +2665,62 @@
    "kind": "commercial",
    "host": "Inn at Grand Glaize",
    "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/charity/osage-beach-elks-childrens-christmas-auction/event_24a06d48-973c-43b5-b3c3-bdc5acec5bc8.html": {
+   "kind": "other-nonprofit",
+   "host": "Osage Beach Elks Lodge #2517",
+   "chance": true,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/lake-ozark/legacys-north-pole-experience/200031180734603": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://www.lakeexpo.com/calendar/family_friendly/greater-lake-area-chorale-2026-christmas-concert-schedule/event_5cbe29f7-ed15-4761-a668-5e80bb29192d.html": {
+   "kind": "501c3",
+   "host": "Greater Lake Area Chorale",
+   "chance": false,
+   "what": "Greater Lake Area Chorale Christmas concerts",
+   "line": "Live Christmas choir music, right here at the Lake."
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1796688000&custom_date_end=1796774340": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796716800&custom_date_end=1796774340": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/osage-beach/pictures-with-santa/200031180798538": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/lebanon/family-night-out-christmas-cookies-and-cocoa/200031171565103": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/lake-ozark/new-years-eve-celebration/200031162859238": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
   }
  }
 }
