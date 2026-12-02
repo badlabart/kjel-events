@@ -2721,6 +2721,48 @@
    "chance": false,
    "what": "",
    "line": ""
+  },
+  "https://allevents.in/eldon/community-circle-the-science-of-prayer-and-tea-tasting/200031188725442": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=18045": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/storytime5232542223232432223223222": {
+   "kind": "gov",
+   "host": "Lebanon-Laclede County Library",
+   "chance": false,
+   "what": "Library storytime for ages 2 to 6, new theme each week.",
+   "line": "Little ones get stories and a new theme every week."
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1796774400&custom_date_end=1796860740": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17799&custom_date_start=1796835600&custom_date_end=1796857200": {
+   "kind": "commercial",
+   "host": "BK Games",
+   "chance": false
+  },
+  "https://allevents.in/eldon/joy-corwin-local-author-signing/200031180736318": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/marshfield/pauper-win-a-bundle/200031189761239": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/marshfield/ugly-christmas-sweater-party/200031187255052": {
+   "kind": "commercial",
+   "host": "Las Cazuelas",
+   "chance": false
   }
  }
 }
