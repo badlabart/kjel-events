@@ -2875,6 +2875,46 @@
    "kind": "unknown",
    "host": "not named",
    "chance": false
+  },
+  "manual|Merry Monday — Downtown Spirit Week|2026-12-07": {
+   "kind": "boss",
+   "host": "Downtown Lebanon (Boss added 2026-12-03; host not checked)",
+   "chance": false,
+   "what": "Christmas pajamas day",
+   "line": "Downtown Spirit Week.",
+   "say": "LEBANON. Christmas pajamas? Absolutely. Monday, December 7 is Merry Monday in Downtown Lebanon! Wear your favorite Christmas pajamas and bring a little holiday cheer to Commercial Street. It's Downtown Spirit Week, counting down to Christmas on Commercial!"
+  },
+  "manual|Tuesday, Choose Day — Downtown Spirit Week|2026-12-08": {
+   "kind": "boss",
+   "host": "Downtown Lebanon (Boss added 2026-12-03; host not checked)",
+   "chance": false,
+   "what": "Red or green Christmas colors day",
+   "line": "Downtown Spirit Week.",
+   "say": "LEBANON. Red or green? Why choose when you can wear both? Tuesday, December 8 is Tuesday, Choose Day in Downtown Lebanon! Dress in your favorite Christmas colors and show off your holiday spirit on Commercial Street!"
+  },
+  "manual|Whatcha Watchin' Wednesday — Downtown Spirit Week|2026-12-09": {
+   "kind": "boss",
+   "host": "Downtown Lebanon (Boss added 2026-12-03; host not checked)",
+   "chance": false,
+   "what": "Christmas movie character day",
+   "line": "Downtown Spirit Week.",
+   "say": "LEBANON. Are you an Elf? A Buddy the Elf? Maybe the Grinch? Wednesday, December 9 is Whatcha Watchin' Wednesday in Downtown Lebanon! Dress as your favorite Christmas movie character and bring a little Hollywood holiday magic to Commercial Street!"
+  },
+  "manual|Throw It Back Thursday — Downtown Spirit Week|2026-12-10": {
+   "kind": "boss",
+   "host": "Downtown Lebanon (Boss added 2026-12-03; host not checked)",
+   "chance": false,
+   "what": "Ugly Christmas Sweater Day",
+   "line": "Downtown Spirit Week.",
+   "say": "LEBANON. Dig deep in that closet. The uglier, the better! Thursday, December 10 is Throw It Back Thursday in Downtown Lebanon! It's Ugly Christmas Sweater Day, so break out those tacky, ridiculous, wonderfully ugly sweaters. The more outrageous, the better!"
+  },
+  "manual|Festive Friday — Downtown Spirit Week|2026-12-11": {
+   "kind": "boss",
+   "host": "Downtown Lebanon (Boss added 2026-12-03; host not checked)",
+   "chance": false,
+   "what": "Christmas gear day",
+   "line": "Downtown Spirit Week.",
+   "say": "LEBANON. It's time to turn up the Christmas sparkle! Friday, December 11 is Festive Friday in Downtown Lebanon! Pull out the Christmas gear, lights, tinsel, antlers, and all your holiday accessories. Go all out and show Commercial Street your Christmas spirit!"
   }
  }
 }
