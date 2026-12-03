@@ -1,226 +1,9 @@
 {
- "collected": "2026-12-02T04:32",
- "errors": {},
+ "collected": "2026-12-03T07:47",
+ "errors": {
+  "visit_lebanon": "URLError(TimeoutError('_ssl.c:1129: The handshake operation timed out'))"
+ },
  "events": [
-  {
-   "source": "Visit Lebanon",
-   "title": "Storytime",
-   "date": "2026-12-02",
-   "time": "10:00 AM - 11:00 AM",
-   "place": "Lebanon-Laclede County Library",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/storytime523254222323243222322322",
-   "desc": "This program is typically geared towards 2-6 year old's. Wednesdays and Thursdays will cover the same material, but each week will have a different theme. In Storytime, we sing songs, read a few books, make a craft and have snack.",
-   "verified": true,
-   "id": "visi-2026-12-02-storytime"
-  },
-  {
-   "source": "City of Lebanon",
-   "title": "Board of Public Works",
-   "date": "2026-12-02",
-   "time": "12:00 PM",
-   "place": "",
-   "town": "Lebanon",
-   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=4698",
-   "desc": "",
-   "verified": false,
-   "id": "city-2026-12-02-board-of-public-works",
-   "why_held": "not a public event (meeting/closure/business)"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "Spa Kyoto Fitness @ The Lodge of Four Seasons: PiYo",
-   "date": "2026-12-02",
-   "time": "6:45 am \u2013 7:45 am",
-   "place": "Lodge of Four Seasons",
-   "town": "Lake Ozark",
-   "url": "https://www.lakeexpo.com/calendar/upcoming_events/spa-kyoto-fitness-the-lodge-of-four-seasons-piyo/event_c678fe52-9c27-4b30-8623-c7d9ee77951c.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-12-02-spa-kyoto-fitness-the-lodge-of-four-se"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "Spa Kyoto Fitness @ The Lodge of Four Seasons: Water Aerobics",
-   "date": "2026-12-02",
-   "time": "8:30 am \u2013 9:30 am",
-   "place": "Lodge of Four Seasons",
-   "town": "Lake Ozark",
-   "url": "https://www.lakeexpo.com/calendar/upcoming_events/spa-kyoto-fitness-the-lodge-of-four-seasons-water-aerobics/event_7b1a38f4-7d7c-4d96-bc49-5a5c7e47ddcf.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-12-02-spa-kyoto-fitness-the-lodge-of-four-se"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "Xtreme Bingo @ Horny Toad's/Camden on the Lake",
-   "date": "2026-12-02",
-   "time": "6:00 pm",
-   "place": "Horny Toad",
-   "town": "Lake Ozark",
-   "url": "https://www.lakeexpo.com/calendar/upcoming_events/xtreme-bingo-horny-toads-camden-on-the-lake/event_cdeec1c0-36e7-477c-83a8-8f46bdd2b164.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-12-02-xtreme-bingo-horny-toad-s-camden-on-th"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "Events Calendar \u2013 Lake of the Ozarks K5 to 6th Boys and Girls Basketball and Cheerleading Registration Open",
-   "date": "2026-12-02",
-   "time": "4:00 pm \u2013 6:00 pm",
-   "place": "Sunrise Bible Church",
-   "town": "Sunrise Beach",
-   "url": "https://www.lakeexpo.com/calendar/k5-to-6th-boys-and-girls-basketball-and-cheerleading-registration-open/event_62fff1b1-0fd9-4f55-9863-a119186b0880.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-12-02-events-calendar-lake-of-the-ozarks-k5"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Business Builders Luncheon",
-   "date": "2026-12-02",
-   "time": "",
-   "place": "Kenneth E. Cowan Civic Center",
-   "town": "Lebanon",
-   "url": "https://allevents.in/lebanon/business-builders-luncheon/200031114601909",
-   "desc": "",
-   "verified": false,
-   "id": "alle-2026-12-02-business-builders-luncheon",
-   "why_held": "not a public event (meeting/closure/business)"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Anger & Stress Management",
-   "date": "2026-12-02",
-   "time": "",
-   "place": "Fort Leonard Wood Army Community Service (ACS)",
-   "town": "Fort Leonard Wood",
-   "url": "https://allevents.in/fort-leonard-wood/anger-and-stress-management/200031044672957",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-02-anger-stress-management"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Holiday Shopping Event at Driftwood 2 Spa and Salon",
-   "date": "2026-12-02",
-   "time": "",
-   "place": "Driftwood 2 Spa & Salon",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/holiday-shopping-event-at-driftwood-2-spa-and-salon/200031021920825",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-02-holiday-shopping-event-at-driftwood-2-sp"
-  },
-  {
-   "source": "AllEvents",
-   "title": "WAVE Around the Table: The First Wave",
-   "date": "2026-12-02",
-   "time": "",
-   "place": "Li'l Rizzo's Restaurant - Osage Beach",
-   "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/wave-around-the-table-the-first-wave/100002004848039455",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-02-wave-around-the-table-the-first-wave"
-  },
-  {
-   "source": "AllEvents",
-   "title": "THE ANATOMY OF FLOW: 6-WEEK VINYASA YOGA at The 1931 Venue",
-   "date": "2026-12-02",
-   "time": "",
-   "place": "The 1931 Venue",
-   "town": "Eldon",
-   "url": "https://allevents.in/eldon/the-anatomy-of-flow-6-week-vinyasa-yoga-at-the-1931-venue/200031079617118",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-02-the-anatomy-of-flow-6-week-vinyasa-yoga"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Chick-fil-A Branson Food Truck in Bolivar, Missouri",
-   "date": "2026-12-02",
-   "time": "",
-   "place": "Bolivar First Assembly - BFA",
-   "town": "Bolivar",
-   "url": "https://allevents.in/bolivar/chick-fil-a-branson-food-truck-in-bolivar-missouri/200031168184144",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-02-chick-fil-a-branson-food-truck-in-boliva"
-  },
-  {
-   "source": "MaxPreps",
-   "title": "Whitfield vs. Fair Grove boys soccer",
-   "date": "2026-12-02",
-   "time": "",
-   "place": "Fair Grove High School",
-   "town": "Fair Grove",
-   "url": "https://www.maxpreps.com/mo/soccer/match/fair-grove-vs-whitfield-st-louis/11-21-2026/?c=64b96ff7-52bb-4c13-8054-d3b9f1ab6e41",
-   "desc": "",
-   "why": "High school boys soccer. .",
-   "verified": true,
-   "id": "maxp-2026-12-02-whitfield-vs-fair-grove-boys-soccer"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Stars, Stripes & Sips",
-   "date": "2026-12-03",
-   "time": "8:00 AM - 10:00 AM",
-   "place": "Bramble Springs Bakery",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/stars-stripes--sips",
-   "desc": "4 Pawz 4 Heroes and Bramble Spring Bakery invite military members, veterans, and first responders to enjoy complimentary coffee and fellowship. Breakfast and bakery treats available for purchase.",
-   "verified": true,
-   "id": "visi-2026-12-03-stars-stripes-sips"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Storytime",
-   "date": "2026-12-03",
-   "time": "10:00 AM - 11:00 AM",
-   "place": "Lebanon-Laclede County Library",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/storytime523254222323243222322322",
-   "desc": "This program is typically geared towards 2-6 year old's. Wednesdays and Thursdays will cover the same material, but each week will have a different theme. In Storytime, we sing songs, read a few books, make a craft and have snack.",
-   "verified": true,
-   "id": "visi-2026-12-03-storytime"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Roots of Route 66, The Green Book & The Mother Road",
-   "date": "2026-12-03",
-   "time": "6:00 PM",
-   "place": "Cowan Civic Center",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/roots-of-route-66-the-green-book--the-mother-road",
-   "desc": "Save the date! Roots of Route 66, The Green Book & The Mother Road, a presentation by renowned author Candacy Taylor will be presented by the Lebanon-Laclede County Route 66 Society & The State Historical Society of Missouri.",
-   "verified": true,
-   "id": "visi-2026-12-03-roots-of-route-66-the-green-book-the"
-  },
-  {
-   "source": "Visit Pulaski County",
-   "title": "2026 Light Up Pulaski County",
-   "date": "2026-12-03",
-   "time": "12:00am - 11:59pm",
-   "place": "Waynesville-St. Robert Area Chamber of Commerce",
-   "town": "Saint Robert",
-   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1796256000&custom_date_end=1796342340",
-   "desc": "",
-   "verified": true,
-   "id": "visi-2026-12-03-2026-light-up-pulaski-county"
-  },
-  {
-   "source": "Visit Pulaski County",
-   "title": "Season of Savings Passport",
-   "date": "2026-12-03",
-   "time": "8:00am - 11:59pm",
-   "place": "Waynesville-St. Robert Area Chamber of Commerce",
-   "town": "Saint Robert",
-   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796284800&custom_date_end=1796342340",
-   "desc": "",
-   "verified": true,
-   "id": "visi-2026-12-03-season-of-savings-passport"
-  },
   {
    "source": "Visit Pulaski County",
    "title": "Music Bingo @ Olde Oak Station Event Venue",
@@ -232,18 +15,6 @@
    "desc": "",
    "verified": true,
    "id": "visi-2026-12-03-music-bingo-olde-oak-station-event-ven"
-  },
-  {
-   "source": "Visit Pulaski County",
-   "title": "Thursday Night Pool Tournament",
-   "date": "2026-12-03",
-   "time": "6:00pm - 1:30am",
-   "place": "Club Rodeo Midway",
-   "town": "Saint Robert",
-   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17779&custom_date_start=1796320800&custom_date_end=1796261400",
-   "desc": "",
-   "verified": true,
-   "id": "visi-2026-12-03-thursday-night-pool-tournament"
   },
   {
    "source": "Lake Expo",
@@ -295,18 +66,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "Author Event During Christmas on the Square",
-   "date": "2026-12-03",
-   "time": "",
-   "place": "Plants and Pages Shop",
-   "town": "Waynesville",
-   "url": "https://allevents.in/waynesville/author-event-during-christmas-on-the-square/200030974310421",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-03-author-event-during-christmas-on-the-squ"
-  },
-  {
-   "source": "AllEvents",
    "title": "Western Rise Bread Co @ Christmas on the Square",
    "date": "2026-12-03",
    "time": "",
@@ -316,6 +75,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-03-western-rise-bread-co-christmas-on-the"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Author Event During Christmas on the Square",
+   "date": "2026-12-03",
+   "time": "",
+   "place": "Plants and Pages Shop",
+   "town": "Waynesville",
+   "url": "https://allevents.in/waynesville/author-event-during-christmas-on-the-square/200030974310421",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-03-author-event-during-christmas-on-the-squ"
   },
   {
    "source": "AllEvents",
@@ -340,6 +111,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-03-post-core-requirements-2-ls-2-ts-2-i"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Holiday Lights at Osage Beach City Park",
+   "date": "2026-12-03",
+   "time": "",
+   "place": "Osage Beach City Park",
+   "town": "Osage Beach",
+   "url": "https://allevents.in/osage-beach/holiday-lights-at-osage-beach-city-park/200030999434704",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-03-holiday-lights-at-osage-beach-city-park"
   },
   {
    "source": "AllEvents",
@@ -392,6 +175,19 @@
   },
   {
    "source": "AllEvents",
+   "title": "Polk County Genealogical Society Monthly Meeting",
+   "date": "2026-12-03",
+   "time": "",
+   "place": "P O Box 632, 120 E Jackson, Bolivar, MO, United States, Missouri 65613",
+   "town": "Bolivar",
+   "url": "https://allevents.in/bolivar/polk-county-genealogical-society-monthly-meeting/200031196324607",
+   "desc": "",
+   "verified": false,
+   "id": "alle-2026-12-03-polk-county-genealogical-society-monthly",
+   "why_held": "not a public event (meeting/closure/business)"
+  },
+  {
+   "source": "AllEvents",
    "title": "Between the Pages",
    "date": "2026-12-03",
    "time": "",
@@ -415,40 +211,17 @@
    "id": "alle-2026-12-03-maple-main-presents-dana-cooper"
   },
   {
-   "source": "Visit Lebanon",
-   "title": "Friday Storytime",
-   "date": "2026-12-04",
-   "time": "10:00 AM - 11:00 AM",
-   "place": "Lebanon-Laclede County Library",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/friday-storytime22222(2)",
-   "desc": "In Storytime, we sing songs, read a few books, make a craft and have snack. Friday Storytime will cover the same theme as Wednesday and Thursday. This program is typically geared towards children of all ages.",
+   "source": "MaxPreps",
+   "title": "Whitfield vs. Fair Grove boys soccer",
+   "date": "2026-12-03",
+   "time": "",
+   "place": "Fair Grove High School",
+   "town": "Fair Grove",
+   "url": "https://www.maxpreps.com/mo/soccer/match/fair-grove-vs-whitfield-st-louis/11-21-2026/?c=64b96ff7-52bb-4c13-8054-d3b9f1ab6e41",
+   "desc": "",
+   "why": "High school boys soccer. .",
    "verified": true,
-   "id": "visi-2026-12-04-friday-storytime"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "First Friday",
-   "date": "2026-12-04",
-   "time": "5:00 PM - 8:00 PM",
-   "place": "Downtown Lebanon",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/first-friday22222222422222222324222",
-   "desc": "Join us in downtown Lebanon for First Friday! Experience local art, music, dining, shopping, and more!",
-   "verified": true,
-   "id": "visi-2026-12-04-first-friday"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Christmas in the Park",
-   "date": "2026-12-04",
-   "time": "5:00 PM - 8:00 PM",
-   "place": "Boswell Park",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/christmas-in-the-park22(2)",
-   "desc": "Enjoy a free evening of holiday fun with hot chocolate, hay rides, inflatables, Santa photos, live choir performances, hot dogs, food trucks, and a special mystery squishy dumpling for the first 200 kids. Presented by the Lebanon Parks Department.",
-   "verified": true,
-   "id": "visi-2026-12-04-christmas-in-the-park"
+   "id": "maxp-2026-12-03-whitfield-vs-fair-grove-boys-soccer"
   },
   {
    "source": "Visit Pulaski County",
@@ -609,6 +382,18 @@
   },
   {
    "source": "Lake Expo",
+   "title": "Spa Kyoto Fitness @ The Lodge of Four Seasons: Water Aerobics",
+   "date": "2026-12-04",
+   "time": "8:30 am \u2013 9:30 am",
+   "place": "Lodge of Four Seasons",
+   "town": "Lake Ozark",
+   "url": "https://www.lakeexpo.com/calendar/upcoming_events/spa-kyoto-fitness-the-lodge-of-four-seasons-water-aerobics/event_7b1a38f4-7d7c-4d96-bc49-5a5c7e47ddcf.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-12-04-spa-kyoto-fitness-the-lodge-of-four-se"
+  },
+  {
+   "source": "Lake Expo",
    "title": "End of Prohibition Party @ The Encore",
    "date": "2026-12-04",
    "time": "6:30 pm",
@@ -717,18 +502,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "Mic Drop Friday!",
-   "date": "2026-12-04",
-   "time": "",
-   "place": "8779 MO-5, Camdenton, MO, United States, Missouri 65020",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/mic-drop-friday/200031104252346",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-04-mic-drop-friday"
-  },
-  {
-   "source": "AllEvents",
    "title": "PLAY SPACE GRAND REOPENING!!!",
    "date": "2026-12-04",
    "time": "",
@@ -777,6 +550,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Christmas on the Lake Charity Cruise",
+   "date": "2026-12-04",
+   "time": "",
+   "place": "Celebration Cruise Ship Lake Of The Ozarks",
+   "town": "Lake Ozark",
+   "url": "https://allevents.in/lake-ozark/christmas-on-the-lake-charity-cruise/200031196041541",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-04-christmas-on-the-lake-charity-cruise"
+  },
+  {
+   "source": "AllEvents",
    "title": "Lancaster Station Live at The Encore Lakeside Grill & Sky Bar",
    "date": "2026-12-04",
    "time": "",
@@ -789,18 +574,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "NIGHT 2: Winter Perk Up Trivia Series",
-   "date": "2026-12-04",
-   "time": "",
-   "place": "404 East 4th Street, Eldon, MO",
-   "town": "Eldon",
-   "url": "https://allevents.in/eldon/night-2-winter-perk-up-trivia-series/200031035850116",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-04-night-2-winter-perk-up-trivia-series"
-  },
-  {
-   "source": "AllEvents",
    "title": "Feeling overwhelmed, stuck, emotionally heavy, or in need of clarity and guidance? \ud83d\udcab",
    "date": "2026-12-04",
    "time": "",
@@ -810,6 +583,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-04-feeling-overwhelmed-stuck-emotionally"
+  },
+  {
+   "source": "AllEvents",
+   "title": "NIGHT 2: Winter Perk Up Trivia Series",
+   "date": "2026-12-04",
+   "time": "",
+   "place": "404 East 4th Street, Eldon, MO",
+   "town": "Eldon",
+   "url": "https://allevents.in/eldon/night-2-winter-perk-up-trivia-series/200031035850116",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-04-night-2-winter-perk-up-trivia-series"
   },
   {
    "source": "AllEvents",
@@ -836,78 +621,6 @@
    "id": "alle-2026-12-04-midwest-christian-psychology-conference"
   },
   {
-   "source": "Visit Lebanon",
-   "title": "2026 Miss Merry Christmas Pageant",
-   "date": "2026-12-05",
-   "time": "",
-   "place": "Cowan Civic Center",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/2026-miss-merry-christmas-pageant",
-   "desc": "Join us for the 2026 Miss Merry Christmas Pageant. This is such a fun holiday event for girls ages Kindergarten through 12th grade that will the opportunity to compete for the titles, Tiny Miss, Little Miss, Junior Miss, and Miss Merry Christmas!",
-   "verified": true,
-   "id": "visi-2026-12-05-2026-miss-merry-christmas-pageant"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Pancakes with Santa",
-   "date": "2026-12-05",
-   "time": "8:30 AM - 10:30 AM",
-   "place": "Big Whiskey;s",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/pancakes-with-santa2",
-   "desc": "Join us for a morning of holiday fun! Enjoy a FREE pancake breakfast, a FREE professional photo with Santa by Cherry Pic'd Photography, and a special gift for the kiddos!",
-   "verified": true,
-   "id": "visi-2026-12-05-pancakes-with-santa"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Spring Holler Christmas on the Farm",
-   "date": "2026-12-05",
-   "time": "10:00 AM - 3:00 PM",
-   "place": "Spring Holler",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/spring-holler-2nd-annual-christmas-on-the-farm22",
-   "desc": "Christmas on the Farm returns to Spring Hollow on Dec. 5 from 10 AM to 3 PM. Enjoy shopping, food trucks, family activities, letter writing to Santa, and a free photo with Santa. Admission is $5; children 10 and under are free.",
-   "verified": true,
-   "id": "visi-2026-12-05-spring-holler-christmas-on-the-farm"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Christmas Open House",
-   "date": "2026-12-05",
-   "time": "10:00 AM - 4:00 PM",
-   "place": "Kinderhook Treasures",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/christmas-open-house2(3)",
-   "desc": "Join us for FREE cozy refreshments! Don't forget to check out our holiday d\u00e9cor and new arrivals while you're here! Enjoy festive prize drawings and discounts all day long!",
-   "verified": true,
-   "id": "visi-2026-12-05-christmas-open-house"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Local Author Event",
-   "date": "2026-12-05",
-   "time": "1:00 PM - 4:00 PM",
-   "place": "Lebanon-Laclede County Library",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/local-author-event2",
-   "desc": "Join local authors H.A. Pruitt and Joanna White for an afternoon of books, conversation, and community! Meet the authors, learn about their series, and purchase copies of Anelthalien and Hunter. Saturday, December 5, from 1\u20134 p.m. at the library.",
-   "verified": true,
-   "id": "visi-2026-12-05-local-author-event"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Senior Community Dinner and Award Ceremony.",
-   "date": "2026-12-05",
-   "time": "5:00 PM",
-   "place": "Shrine Hall",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/senior-community-dinner-and-award-ceremony",
-   "desc": "VFW Post 4107 Senior Dinner offers a free holiday meal for seniors while honoring local award winners. Donations are welcome.",
-   "verified": true,
-   "id": "visi-2026-12-05-senior-community-dinner-and-award-ceremo"
-  },
-  {
    "source": "Visit Pulaski County",
    "title": "2026 Light Up Pulaski County",
    "date": "2026-12-05",
@@ -921,18 +634,6 @@
   },
   {
    "source": "Visit Pulaski County",
-   "title": "Season of Savings Passport",
-   "date": "2026-12-05",
-   "time": "8:00am - 11:59pm",
-   "place": "Waynesville-St. Robert Area Chamber of Commerce",
-   "town": "Saint Robert",
-   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796457600&custom_date_end=1796515140",
-   "desc": "",
-   "verified": true,
-   "id": "visi-2026-12-05-season-of-savings-passport"
-  },
-  {
-   "source": "Visit Pulaski County",
    "title": "Pulaski County Farmers Market",
    "date": "2026-12-05",
    "time": "8:00am - 12:00pm",
@@ -942,6 +643,18 @@
    "desc": "",
    "verified": true,
    "id": "visi-2026-12-05-pulaski-county-farmers-market"
+  },
+  {
+   "source": "Visit Pulaski County",
+   "title": "Season of Savings Passport",
+   "date": "2026-12-05",
+   "time": "8:00am - 11:59pm",
+   "place": "Waynesville-St. Robert Area Chamber of Commerce",
+   "town": "Saint Robert",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796457600&custom_date_end=1796515140",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2026-12-05-season-of-savings-passport"
   },
   {
    "source": "Visit Pulaski County",
@@ -1065,6 +778,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Pancakes with Santa at Big Whiskey's - Lebanon",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Big Whiskey's - Lebanon",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/pancakes-with-santa-at-big-whiskeys-lebanon/100002004127710933",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-05-pancakes-with-santa-at-big-whiskey-s-l"
+  },
+  {
+   "source": "AllEvents",
    "title": "Handmade: A Children's Market",
    "date": "2026-12-05",
    "time": "",
@@ -1089,6 +814,42 @@
   },
   {
    "source": "AllEvents",
+   "title": "Senior Community Dinner and Award Ceremony.",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Laclede County Shrine Club",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/senior-community-dinner-and-award-ceremony/200030962817456",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-05-senior-community-dinner-and-award-ceremo"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Christmas Open House",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "915 S Jefferson Ave, Lebanon, MO, United States, Missouri 65536",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/christmas-open-house/200030954028839",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-05-christmas-open-house"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Local Author Event",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "915 S Jefferson Ave, Lebanon, MO, United States, Missouri 65536",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/local-author-event/200030954466619",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-05-local-author-event"
+  },
+  {
+   "source": "AllEvents",
    "title": "Ugly Sweater Volleyball",
    "date": "2026-12-05",
    "time": "",
@@ -1098,18 +859,6 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-05-ugly-sweater-volleyball"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Camdenton LASER Robotics Christmas Tree Sale",
-   "date": "2026-12-05",
-   "time": "",
-   "place": "Sip Coffee House",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/camdenton-laser-robotics-christmas-tree-sale/200031156039247",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-05-camdenton-laser-robotics-christmas-tree"
   },
   {
    "source": "AllEvents",
@@ -1134,18 +883,6 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-05-andy-s-pizza-in-camdenton-for-the-90-s-t"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Poke Saturdays!! - Casual Play and LEARNING!!",
-   "date": "2026-12-05",
-   "time": "",
-   "place": "173 South Business 5, Camdenton, MO, United States, Missouri 65020",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/poke-saturdays-casual-play-and-learning/200030834434702",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-05-poke-saturdays-casual-play-and-learn"
   },
   {
    "source": "AllEvents",
@@ -1233,18 +970,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "HOT YOGA at Infinity Float Spa",
-   "date": "2026-12-05",
-   "time": "",
-   "place": "Infinity Float Spa",
-   "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/hot-yoga-at-infinity-float-spa/200030993955149",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-05-hot-yoga-at-infinity-float-spa"
-  },
-  {
-   "source": "AllEvents",
    "title": "Legacy's North Pole Experience",
    "date": "2026-12-05",
    "time": "",
@@ -1329,18 +1054,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "FLEX APPEAL: 4-WEEK SCULPT STRENGTH TRAINING at 24/7 Fitness",
-   "date": "2026-12-05",
-   "time": "",
-   "place": "24/7 Fitness Eldon",
-   "town": "Eldon",
-   "url": "https://allevents.in/eldon/flex-appeal-4-week-sculpt-strength-training-at-24-7-fitness/200030917622310",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-05-flex-appeal-4-week-sculpt-strength-trai"
-  },
-  {
-   "source": "AllEvents",
    "title": "Sugar, Spice and Everything Iced!",
    "date": "2026-12-05",
    "time": "",
@@ -1362,6 +1075,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-05-wavr-sweet-co-grand-opening"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Vintage House GRAND OPENING!!! \u2728\ud83d\udc9a",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "1301 N Oakland Ave Suite B Bolivar MO 65613",
+   "town": "Bolivar",
+   "url": "https://allevents.in/bolivar/vintage-house-grand-opening/200031192141114",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-05-vintage-house-grand-opening"
   },
   {
    "source": "AllEvents",
@@ -1436,30 +1161,6 @@
    "id": "alle-2026-12-05-indoor-craft-fair-at-dallas-county-ymca"
   },
   {
-   "source": "Visit Lebanon",
-   "title": "H/H Winter Goat Roping Series",
-   "date": "2026-12-06",
-   "time": "1:30 AM",
-   "place": "Rafter S Arena",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/hh-winter-goat-roping-series",
-   "desc": "H/H Winter Goat Roping Series returns to Rafter S Arena in Lebanon with events running from October through March. Kids-only roping make this a fun winter series for young ropers.",
-   "verified": true,
-   "id": "visi-2026-12-06-h-h-winter-goat-roping-series"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "DEK the Halls with DEK of Hearts",
-   "date": "2026-12-06",
-   "time": "6:00 PM",
-   "place": "Cowan Civic Center",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/dek-the-halls-with-dek-of-hearts",
-   "desc": "Celebrate the most wonderful time of the year at DEK the Halls with DEK of Hearts! Featuring DEK of Hearts and their full band, for a family-friendly Christmas show.",
-   "verified": true,
-   "id": "visi-2026-12-06-dek-the-halls-with-dek-of-hearts"
-  },
-  {
    "source": "Visit Pulaski County",
    "title": "2026 Light Up Pulaski County",
    "date": "2026-12-06",
@@ -1530,6 +1231,18 @@
    "desc": "",
    "verified": true,
    "id": "lake-2026-12-06-healing-services-at-new-revival-center"
+  },
+  {
+   "source": "AllEvents",
+   "title": "DEK the Halls with DEK of Hearts - Missouri",
+   "date": "2026-12-06",
+   "time": "",
+   "place": "Kenneth E. Cowan Civic Center",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/dek-the-halls-with-dek-of-hearts-missouri/200030975376313",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-06-dek-the-halls-with-dek-of-hearts-misso"
   },
   {
    "source": "AllEvents",
@@ -1665,18 +1378,6 @@
    "id": "alle-2026-12-06-hill-kids-christmas-program-campfire-ca"
   },
   {
-   "source": "Visit Lebanon",
-   "title": "Adult Event: Holiday Bingo for Books",
-   "date": "2026-12-07",
-   "time": "5:00 PM - 7:00 PM",
-   "place": "Lebanon-Laclede County Library",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/adult-event-holiday-bingo-for-books",
-   "desc": "You're invited to join us for a Holiday edition of Bingo for Books. We will play as many games of bingo as we can before 7pm--with prizes being your choice of a FREE book!",
-   "verified": true,
-   "id": "visi-2026-12-07-adult-event-holiday-bingo-for-books"
-  },
-  {
    "source": "City of Lebanon",
    "title": "City Council Meeting",
    "date": "2026-12-07",
@@ -1752,6 +1453,30 @@
    "id": "lake-2026-12-07-toys-for-tots"
   },
   {
+   "source": "Lake Expo",
+   "title": "Spa Kyoto Fitness @ The Lodge of Four Seasons: PiYo",
+   "date": "2026-12-07",
+   "time": "6:45 am \u2013 7:45 am",
+   "place": "Lodge of Four Seasons",
+   "town": "Lake Ozark",
+   "url": "https://www.lakeexpo.com/calendar/upcoming_events/spa-kyoto-fitness-the-lodge-of-four-seasons-piyo/event_c678fe52-9c27-4b30-8623-c7d9ee77951c.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-12-07-spa-kyoto-fitness-the-lodge-of-four-se"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Adult Event: Holiday Bingo for Books",
+   "date": "2026-12-07",
+   "time": "",
+   "place": "915 S Jefferson Ave, Lebanon, MO, United States, Missouri 65536",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/adult-event-holiday-bingo-for-books/200031061455609",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-07-adult-event-holiday-bingo-for-books"
+  },
+  {
    "source": "AllEvents",
    "title": "Art Talk & Sketch",
    "date": "2026-12-07",
@@ -1801,6 +1526,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "CFA Ladies Annual Christmas Sock Exchange",
+   "date": "2026-12-07",
+   "time": "",
+   "place": "1086 South Business Route 5, Camdenton, MO",
+   "town": "Camdenton",
+   "url": "https://allevents.in/camdenton/cfa-ladies-annual-christmas-sock-exchange/200031196516328",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-07-cfa-ladies-annual-christmas-sock-exchang"
+  },
+  {
+   "source": "AllEvents",
    "title": "First week of classroom shopping for Dogwood Elementary students",
    "date": "2026-12-07",
    "time": "",
@@ -1834,30 +1571,6 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-07-ladies-run-group"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Home School Art Classes",
-   "date": "2026-12-08",
-   "time": "",
-   "place": "Lebanon Art Guild",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/home-school-art-classes2222722222222",
-   "desc": "Homeschool Art Classes at the Lebanon Art Guild offer hands-on art education for kids and teens ages 5\u201317. Classes meet on the second and fourth Tuesdays..",
-   "verified": true,
-   "id": "visi-2026-12-08-home-school-art-classes"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Storytime with Santa",
-   "date": "2026-12-08",
-   "time": "5:30 PM - 7:30 PM",
-   "place": "Lebanon-Laclede County Library",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/storytime-with-santa223",
-   "desc": "Help us celebrate the holidays at the library! Join us Tuesday, Dec. 8, from 5:30-7:30 PM for Storytime with Santa and a special visit from The Grinch. Free photos, crafts, and snacks provided. Santa reads at 5:30 sharp. No registration required!",
-   "verified": true,
-   "id": "visi-2026-12-08-storytime-with-santa"
   },
   {
    "source": "Visit Pulaski County",
@@ -1894,6 +1607,18 @@
    "desc": "",
    "verified": true,
    "id": "lake-2026-12-08-christmas-remembrance-service"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Storytime with Santa",
+   "date": "2026-12-08",
+   "time": "",
+   "place": "915 S Jefferson Ave, Lebanon, MO",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/storytime-with-santa/200030962819108",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-08-storytime-with-santa"
   },
   {
    "source": "AllEvents",
@@ -1967,18 +1692,6 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-08-bpms-family-literacy-night"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Storytime",
-   "date": "2026-12-09",
-   "time": "10:00 AM - 11:00 AM",
-   "place": "Lebanon-Laclede County Library",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/storytime5232542223232432223223222",
-   "desc": "This program is typically geared towards 2-6 year old's. Wednesdays and Thursdays will cover the same material, but each week will have a different theme. In Storytime, we sing songs, read a few books, make a craft and have snack.",
-   "verified": true,
-   "id": "visi-2026-12-09-storytime"
   },
   {
    "source": "City of Lebanon",
@@ -2055,6 +1768,18 @@
    "id": "lake-2026-12-09-toys-for-tox-holiday-open-house-ciao-b"
   },
   {
+   "source": "Lake Expo",
+   "title": "Xtreme Bingo @ Horny Toad's/Camden on the Lake",
+   "date": "2026-12-09",
+   "time": "6:00 pm",
+   "place": "Horny Toad",
+   "town": "Lake Ozark",
+   "url": "https://www.lakeexpo.com/calendar/upcoming_events/xtreme-bingo-horny-toads-camden-on-the-lake/event_cdeec1c0-36e7-477c-83a8-8f46bdd2b164.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-12-09-xtreme-bingo-horny-toad-s-camden-on-th"
+  },
+  {
    "source": "AllEvents",
    "title": "Lebanon Community Blood Drive",
    "date": "2026-12-09",
@@ -2065,6 +1790,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-09-lebanon-community-blood-drive"
+  },
+  {
+   "source": "AllEvents",
+   "title": "One Big Night - Covert Rescue Mission",
+   "date": "2026-12-09",
+   "time": "",
+   "place": "Calvary Baptist Church",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/one-big-night-covert-rescue-mission/200031192792107",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-09-one-big-night-covert-rescue-mission"
   },
   {
    "source": "AllEvents",
@@ -2139,18 +1876,6 @@
    "id": "alle-2026-12-09-deer-harvest-field-to-freezer"
   },
   {
-   "source": "Visit Lebanon",
-   "title": "Starboard Showcase Open Mic Night!",
-   "date": "2026-12-10",
-   "time": "6:00 PM - 8:00 PM",
-   "place": "Boat Town Brewing",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/starboard-showcase-open-mic-night22",
-   "desc": "NEW at BTB - Starboard Showcase Open Mic Night!! Get 15 minutes on our stage to show off your musical talent! Sign up starts at 5:30pm. First Come, First Served!",
-   "verified": true,
-   "id": "visi-2026-12-10-starboard-showcase-open-mic-night"
-  },
-  {
    "source": "City of Lebanon",
    "title": "Zoning and Planning Commission",
    "date": "2026-12-10",
@@ -2165,6 +1890,30 @@
   },
   {
    "source": "Visit Pulaski County",
+   "title": "2026 Light Up Pulaski County",
+   "date": "2026-12-10",
+   "time": "12:00am - 11:59pm",
+   "place": "Waynesville-St. Robert Area Chamber of Commerce",
+   "town": "Saint Robert",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1796860800&custom_date_end=1796947140",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2026-12-10-2026-light-up-pulaski-county"
+  },
+  {
+   "source": "Visit Pulaski County",
+   "title": "Season of Savings Passport",
+   "date": "2026-12-10",
+   "time": "8:00am - 11:59pm",
+   "place": "Waynesville-St. Robert Area Chamber of Commerce",
+   "town": "Saint Robert",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796889600&custom_date_end=1796947140",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2026-12-10-season-of-savings-passport"
+  },
+  {
+   "source": "Visit Pulaski County",
    "title": "Photos with Santa",
    "date": "2026-12-10",
    "time": "5:00pm - 7:00pm",
@@ -2176,10 +1925,22 @@
    "id": "visi-2026-12-10-photos-with-santa"
   },
   {
+   "source": "Visit Pulaski County",
+   "title": "Thursday Night Pool Tournament",
+   "date": "2026-12-10",
+   "time": "6:00pm - 1:30am",
+   "place": "Club Rodeo Midway",
+   "town": "Saint Robert",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17779&custom_date_start=1796925600&custom_date_end=1796866200",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2026-12-10-thursday-night-pool-tournament"
+  },
+  {
    "source": "Lake Expo",
    "title": "3rd Annual Santa at Osage Beach City Hall",
    "date": "2026-12-10",
-   "time": "5:00 pm \u2013 7:00 pm",
+   "time": "5:00 pm",
    "place": "Osage Beach City Hall",
    "town": "Osage Beach",
    "url": "https://www.lakeexpo.com/calendar/family_friendly/3rd-annual-santa-at-osage-beach-city-hall/event_9dba5a8c-1772-428f-8c51-1c1cd399a6ae.html",
@@ -2198,19 +1959,6 @@
    "desc": "",
    "verified": false,
    "id": "lake-2026-12-10-lake-arts-council-holiday-open-house",
-   "why_held": "not a public event (meeting/closure/business)"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Seriously! Sisterhood Chapter Meeting",
-   "date": "2026-12-10",
-   "time": "",
-   "place": "Cali & Co. By Rff",
-   "town": "Lebanon",
-   "url": "https://allevents.in/lebanon/seriously-sisterhood-chapter-meeting/200031165871318",
-   "desc": "",
-   "verified": false,
-   "id": "alle-2026-12-10-seriously-sisterhood-chapter-meeting",
    "why_held": "not a public event (meeting/closure/business)"
   },
   {
@@ -2236,6 +1984,19 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-10-bible-trivia-night"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Seriously! Sisterhood Chapter Meeting",
+   "date": "2026-12-10",
+   "time": "",
+   "place": "Cali & Co. By Rff",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/seriously-sisterhood-chapter-meeting/200031165871318",
+   "desc": "",
+   "verified": false,
+   "id": "alle-2026-12-10-seriously-sisterhood-chapter-meeting",
+   "why_held": "not a public event (meeting/closure/business)"
   },
   {
    "source": "AllEvents",
@@ -2288,6 +2049,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Christmas Remembrance Service",
+   "date": "2026-12-10",
+   "time": "",
+   "place": "514 State Highway 42, Osage Beach, MO 65065",
+   "town": "Osage Beach",
+   "url": "https://allevents.in/osage-beach/christmas-remembrance-service/200031044754245",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-10-christmas-remembrance-service"
+  },
+  {
+   "source": "AllEvents",
    "title": "Live Nativity",
    "date": "2026-12-10",
    "time": "",
@@ -2333,42 +2106,6 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-10-the-old-home-place-presents-the-weary-ra"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Letter to Santa at Perennial Trends",
-   "date": "2026-12-11",
-   "time": "5:00 PM - 8:00 PM",
-   "place": "Perennial Trends",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/letter-to-santa-at-perennial-trends",
-   "desc": "Join us at Perennial Trends for our 8th Annual, FREE Letter Writing to Santa Event! Takes place during Christmas On Commercial. Kids of all ages are invited to come in and write their Christmas wish list to Santa!",
-   "verified": true,
-   "id": "visi-2026-12-11-letter-to-santa-at-perennial-trends"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Christmas on Commercial and the Light-Up Lebanon Lighted UTV Parade",
-   "date": "2026-12-11",
-   "time": "5:00 PM - 8:00 PM",
-   "place": "Downtown Lebanon",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/christmas-on-commercial-and-the-light-up-lebanon-lighted-utv-parade2222",
-   "desc": "Join us downtown for Christmas on Commercial and the Light-Up Lebanon Lighted UTV Parade.",
-   "verified": true,
-   "id": "visi-2026-12-11-christmas-on-commercial-and-the-light-up"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "GT Arena Motocross",
-   "date": "2026-12-11",
-   "time": "7:00 PM - 11:45 PM",
-   "place": "Cowan Civic Center",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/hoosier-tire-arena-cross-nationals22222",
-   "desc": "The General Tire Arenacross is coming to Lebanon, on December 11th & 12th, 2026. Come enjoy an action packed night of fun for everyone! The event includes head to head racing and non-stop action with professional and amateur races.",
-   "verified": true,
-   "id": "visi-2026-12-11-gt-arena-motocross"
   },
   {
    "source": "Visit Pulaski County",
@@ -2444,6 +2181,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Christmas on Commercial",
+   "date": "2026-12-11",
+   "time": "",
+   "place": "Cackle Hatchery",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/christmas-on-commercial/200031038657746",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-11-christmas-on-commercial"
+  },
+  {
+   "source": "AllEvents",
    "title": "Letters to Santa at Perennial Trends \ud83c\udf85\ud83c\udffb\ud83c\udf84",
    "date": "2026-12-11",
    "time": "",
@@ -2477,6 +2226,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-11-phoenix-home-care-hospice-for-the-90-s"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Mrs. Claus' Moonlight Madness at the Mercy Lebanon Auxiliary Gift Shop - Fri., Dec. 11th -",
+   "date": "2026-12-11",
+   "time": "",
+   "place": "Mercy Lebanon Auxiliary Gift Shop",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/mrs-claus-moonlight-madness-at-the-mercy-lebanon-auxiliary-gift-shop-fri-dec-11th/200031192793213",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-11-mrs-claus-moonlight-madness-at-the-mer"
   },
   {
    "source": "AllEvents",
@@ -2600,28 +2361,16 @@
    "id": "alle-2026-12-11-homeschool-archery-homecoming-dance"
   },
   {
-   "source": "Visit Lebanon",
-   "title": "Saturday with SANTA",
-   "date": "2026-12-12",
-   "time": "10:00 AM - 12:00 PM",
-   "place": "Lebanon Family YMCA",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/saturday-with-santa22",
-   "desc": "The magic of Christmas is coming to the Lebanon Family YMCA, and you're invited! Bring the kiddos and join us for a fun-filled morning with Santa and his elves! Here's what you can look forward to: a sweet treat, hot chocolate, Santa, & more.",
+   "source": "AllEvents",
+   "title": "Chaos Draft",
+   "date": "2026-12-11",
+   "time": "",
+   "place": "1190 Spur Drive Suite 100, Marshfield, MO",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/chaos-draft/200031192932317",
+   "desc": "",
    "verified": true,
-   "id": "visi-2026-12-12-saturday-with-santa"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Steeped in Christmas Spirit: A Tea Party",
-   "date": "2026-12-12",
-   "time": "12:00 PM - 2:00 PM",
-   "place": "Bramble Springs Bakery",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/steeped-in-christmas-spirit-a-tea-party",
-   "desc": "It's time for a little tea, a little sparkle, and LOTS of Christmas cheer! We are so excited to invite you to a festive afternoon hosted by Bramble Springs Bakery to benefit L-Life Food Pantry! Tickets available now.",
-   "verified": true,
-   "id": "visi-2026-12-12-steeped-in-christmas-spirit-a-tea-party"
+   "id": "alle-2026-12-11-chaos-draft"
   },
   {
    "source": "Visit Pulaski County",
@@ -2721,6 +2470,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Kricket Alley @ Double D's Roadhouse",
+   "date": "2026-12-12",
+   "time": "",
+   "place": "Double D\u2019s Roadhouse",
+   "town": "Osage Beach",
+   "url": "https://allevents.in/osage-beach/kricket-alley-double-ds-roadhouse/200031196214916",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-12-kricket-alley-double-d-s-roadhouse"
+  },
+  {
+   "source": "AllEvents",
    "title": "Santa Pawz is Coming to Town!",
    "date": "2026-12-12",
    "time": "",
@@ -2742,6 +2503,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-12-pictures-with-santa"
+  },
+  {
+   "source": "AllEvents",
+   "title": "\ud83c\udf85\u2728 Santa PET Saturdays at Evergreen! \u2728\ud83c\udf85",
+   "date": "2026-12-12",
+   "time": "",
+   "place": "6711 U.S. 54 Expressway, Osage Beach, MO, United States, Missouri 65065",
+   "town": "Osage Beach",
+   "url": "https://allevents.in/osage-beach/santa-pet-saturdays-at-evergreen/200031196215217",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-12-santa-pet-saturdays-at-evergreen"
   },
   {
    "source": "AllEvents",
@@ -2925,18 +2698,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "Matt Boyce's Retro Christmas",
-   "date": "2026-12-13",
-   "time": "",
-   "place": "Main Street Music Hall",
-   "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/matt-boyces-retro-christmas/200031124648329",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-13-matt-boyce-s-retro-christmas"
-  },
-  {
-   "source": "AllEvents",
    "title": "Youth Baptism",
    "date": "2026-12-13",
    "time": "",
@@ -2946,6 +2707,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-13-youth-baptism"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Book Signing at Cliffhanger Books",
+   "date": "2026-12-13",
+   "time": "",
+   "place": "Cliffhanger Books",
+   "town": "Eldon",
+   "url": "https://allevents.in/eldon/book-signing-at-cliffhanger-books/200031196061228",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-13-book-signing-at-cliffhanger-books"
   },
   {
    "source": "AllEvents",
@@ -3009,18 +2782,6 @@
    "why_held": "not a public event (meeting/closure/business)"
   },
   {
-   "source": "Visit Lebanon",
-   "title": "Free Store Ministry Christmas Toy Shopping",
-   "date": "2026-12-15",
-   "time": "9:00 AM - 7:00 PM",
-   "place": "Mills Center",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/free-store-ministry-christmas-toy-shopping",
-   "desc": "Free Store Ministry hosts a Christmas toy shopping event where registered families can select gifts for children ages birth through 18.",
-   "verified": true,
-   "id": "visi-2026-12-15-free-store-ministry-christmas-toy-shoppi"
-  },
-  {
    "source": "City of Lebanon",
    "title": "Lebanon-Laclede County Library Board Meeting",
    "date": "2026-12-15",
@@ -3035,6 +2796,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Sip and Paint- Christmas Cards",
+   "date": "2026-12-15",
+   "time": "",
+   "place": "116 W. Commercial Street, 65536",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/sip-and-paint-christmas-cards/200031192793113",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-15-sip-and-paint-christmas-cards"
+  },
+  {
+   "source": "AllEvents",
    "title": "Christmas Toy Shopping 2026 - Day 1",
    "date": "2026-12-15",
    "time": "",
@@ -3042,8 +2815,7 @@
    "town": "Lebanon",
    "url": "https://allevents.in/lebanon/christmas-toy-shopping-2026-day-1/200031184982330",
    "desc": "",
-   "verified": false,
-   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
+   "verified": true,
    "id": "alle-2026-12-15-christmas-toy-shopping-2026-day-1"
   },
   {
@@ -3071,6 +2843,19 @@
    "id": "alle-2026-12-15-built-to-win-lake-of-the-ozarks"
   },
   {
+   "source": "City of Lebanon",
+   "title": "Board of Public Works",
+   "date": "2026-12-16",
+   "time": "12:00 PM",
+   "place": "",
+   "town": "Lebanon",
+   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=4650",
+   "desc": "",
+   "verified": false,
+   "id": "city-2026-12-16-board-of-public-works",
+   "why_held": "not a public event (meeting/closure/business)"
+  },
+  {
    "source": "Lake Expo",
    "title": "StoryTime at Forget Me Not Horse Rescue & Sanctuary",
    "date": "2026-12-16",
@@ -3081,6 +2866,19 @@
    "desc": "",
    "verified": true,
    "id": "lake-2026-12-16-storytime-at-forget-me-not-horse-rescue"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Special Edition Food Pantry: Holiday Basket Pick Up",
+   "date": "2026-12-16",
+   "time": "",
+   "place": "13900 Replacement Avenue, Fort Leonard Wood, MO, United States, Missouri 65473",
+   "town": "Fort Leonard Wood",
+   "url": "https://allevents.in/fort-leonard-wood/special-edition-food-pantry-holiday-basket-pick-up/200031196055654",
+   "desc": "",
+   "verified": false,
+   "why_held": "link failed: ConnectionResetError(54, 'Connection reset by peer')",
+   "id": "alle-2026-12-16-special-edition-food-pantry-holiday-bas"
   },
   {
    "source": "AllEvents",
@@ -3180,6 +2978,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Operation Holiday Joy",
+   "date": "2026-12-17",
+   "time": "",
+   "place": "Pulaski County Health Center",
+   "town": "Waynesville",
+   "url": "https://allevents.in/waynesville/operation-holiday-joy/200031196059614",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-17-operation-holiday-joy"
+  },
+  {
+   "source": "AllEvents",
    "title": "AUSA Women's Coffee & Camaraderie",
    "date": "2026-12-17",
    "time": "",
@@ -3252,7 +3062,7 @@
   },
   {
    "source": "Lake Expo",
-   "title": "Live Music & Entertainment at Lake of the Ozarks The Encore - Live Music by Zach Simpson",
+   "title": "The Encore - Live Music by Zach Simpson",
    "date": "2026-12-18",
    "time": "6:30 pm \u2013 9:30 pm",
    "place": "The Encore Lakeside Grill & Sky Bar",
@@ -3260,7 +3070,7 @@
    "url": "https://www.lakeexpo.com/calendar/live_entertainment/the-encore---live-music-by-zach-simpson/event_2c73daca-7c69-462d-a74b-d46a8140d273.html",
    "desc": "",
    "verified": true,
-   "id": "lake-2026-12-18-live-music-entertainment-at-lake-of-th"
+   "id": "lake-2026-12-18-the-encore-live-music-by-zach-simpson"
   },
   {
    "source": "AllEvents",
@@ -3324,6 +3134,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Photos with Santa Claus",
+   "date": "2026-12-18",
+   "time": "",
+   "place": "Buffalo Prairie Care Center",
+   "town": "Buffalo",
+   "url": "https://allevents.in/buffalo/photos-with-santa-claus/200031192989205",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-18-photos-with-santa-claus"
+  },
+  {
+   "source": "AllEvents",
    "title": "Glorious Night - Christmas Cantata",
    "date": "2026-12-18",
    "time": "",
@@ -3333,30 +3155,6 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-18-glorious-night-christmas-cantata"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Free Store Ministry Christmas Food Baskets",
-   "date": "2026-12-19",
-   "time": "10:00 AM - 6:00 PM",
-   "place": "",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/free-store-ministry-christmas-food-baskets",
-   "desc": "Community food basket giveaway featuring breakfast, lunch, and Christmas dinner items while supplies last.",
-   "verified": true,
-   "id": "visi-2026-12-19-free-store-ministry-christmas-food-baske"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Pictures with Santa",
-   "date": "2026-12-19",
-   "time": "11:00 AM",
-   "place": "18256 Campground Rd. Phillipsburg, MO 65722",
-   "town": "Phillipsburg",
-   "url": "https://www.visitlebanonmo.org/events/2020/pictures-with-santa22",
-   "desc": "Join us for Pictures with Santa Claus on Dec 19, 2026 (11am-3pm) at RV Repair Near Me in Phillipsburg, MO! Enjoy hot chocolate, crafts, door prizes, and flash deals. Please bring a new, unwrapped toy donation for our holiday toy drive!",
-   "verified": true,
-   "id": "visi-2026-12-19-pictures-with-santa"
   },
   {
    "source": "AllEvents",
@@ -3572,8 +3370,7 @@
    "town": "Osage Beach",
    "url": "https://allevents.in/osage-beach/christmas-eve-candlelight-service/200031188855340",
    "desc": "",
-   "verified": false,
-   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
+   "verified": true,
    "id": "alle-2026-12-24-christmas-eve-candlelight-service"
   },
   {
@@ -3611,18 +3408,6 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-25-the-encore-lakeside-grill-sky-bar-s-ch"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "AJC I-44 Winter Shootout",
-   "date": "2026-12-26",
-   "time": "8:00 AM",
-   "place": "Cowan Civic Center",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/ajc-i-44-winter-shootout",
-   "desc": "Watch exciting indoor kart racing action at the Cowan Civic Center during the AJC I-44 Winter Shootout. This two-day event features practice sessions, heats, qualifying races, and open tire competition.",
-   "verified": true,
-   "id": "visi-2026-12-26-ajc-i-44-winter-shootout"
   },
   {
    "source": "Lake Expo",
@@ -3757,28 +3542,16 @@
    "id": "alle-2026-12-31-new-years-party"
   },
   {
-   "source": "Visit Lebanon",
-   "title": "National Antique Tractor Pull - Carl Buckner Classic Qualifier",
-   "date": "2027-01-01",
-   "time": "8:00 AM",
-   "place": "Cowan Civic Center",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/national-antique-tractor-pull2222222",
-   "desc": "Come on down to the Cowan Civic Center for the National Antique Tractor Pull. Watch as pullers compete to qualify for the National Championship Pull.",
+   "source": "AllEvents",
+   "title": "NYE Black and White Ball",
+   "date": "2026-12-31",
+   "time": "",
+   "place": "115 W Broadway St, Bolivar, MO 65613-1501, United States",
+   "town": "Bolivar",
+   "url": "https://allevents.in/bolivar/nye-black-and-white-ball/200031196326314",
+   "desc": "",
    "verified": true,
-   "id": "visi-2027-01-01-national-antique-tractor-pull-carl-buc"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "First Day Hike",
-   "date": "2027-01-01",
-   "time": "10:00 AM - 3:30 PM",
-   "place": "Bennett Spring State Park",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/first-day-hike22",
-   "desc": "Join Bennett Spring State Park staff for a guided First Day Hike on the Natural Tunnel Trail. Meet at the Natural Tunnel Trailhead before 10am as we will begin promptly. This trail is a strenuous, 7.5-mile hike with rocks, slopes, and uneven surfaces.",
-   "verified": true,
-   "id": "visi-2027-01-01-first-day-hike"
+   "id": "alle-2026-12-31-nye-black-and-white-ball"
   },
   {
    "source": "Visit Pulaski County",
@@ -3805,18 +3578,6 @@
    "id": "lake-2027-01-01-upcoming-events-new-year-s-day-breakfast"
   },
   {
-   "source": "AllEvents",
-   "title": "Footsteps of Faith Rosary Walk",
-   "date": "2027-01-01",
-   "time": "",
-   "place": "Coleman Conservation Area",
-   "town": "Lebanon",
-   "url": "https://allevents.in/lebanon/footsteps-of-faith-rosary-walk/200030995911153",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2027-01-01-footsteps-of-faith-rosary-walk"
-  },
-  {
    "source": "Lake Expo",
    "title": "Kansas City Boat & Fishing Show",
    "date": "2027-01-07",
@@ -3840,18 +3601,6 @@
    "verified": false,
    "id": "alle-2027-01-07-january-2027-master-gardener-club-meetin",
    "why_held": "not a public event (meeting/closure/business)"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Crush Zone",
-   "date": "2027-01-08",
-   "time": "7:30 PM",
-   "place": "Cowan Civic Center",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/crush-zone",
-   "desc": "Monster Trucks are BACK! Crush Zone roars into the Kenneth E. Cowan Civic Center for two, unforgettable shows on January 8-9, 2027!",
-   "verified": true,
-   "id": "visi-2027-01-08-crush-zone"
   },
   {
    "source": "AllEvents",
@@ -3950,6 +3699,19 @@
    "id": "alle-2027-01-12-january-blood-drive-dctc-bhs"
   },
   {
+   "source": "Waynesville-St. Robert Chamber",
+   "title": "January 2027 Luncheon",
+   "date": "2027-01-13",
+   "time": "11:30 AM - 01:00 PM",
+   "place": "El Jimador",
+   "town": "Waynesville",
+   "url": "https://waynesville-strobertchamber.glueup.com/event/203385",
+   "desc": "",
+   "verified": false,
+   "id": "wayn-2027-01-13-january-2027-luncheon",
+   "why_held": "not a public event (meeting/closure/business)"
+  },
+  {
    "source": "City of Lebanon",
    "title": "Board of Adjustment",
    "date": "2027-01-14",
@@ -4022,6 +3784,18 @@
    "verified": false,
    "id": "city-2027-01-25-lebanon-city-council-work-session",
    "why_held": "not a public event (meeting/closure/business)"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Hermes and Herea",
+   "date": "2027-02-01",
+   "time": "",
+   "place": "Lebanon MO",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/hermes-and-herea/200031165871518",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2027-02-01-hermes-and-herea"
   }
  ]
 }

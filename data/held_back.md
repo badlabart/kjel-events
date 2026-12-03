@@ -1,13 +1,11 @@
-# Held back — 2026-12-02T04:32
+# Held back — 2026-12-03T07:47
 
-116 events not on the board.
+117 events not on the board.
 
 - 2026-12-24 · Lebanon City Council Meeting · Lebanon · event title not found on its detail page · https://www.lebanonmissouri.org/calendar.aspx?EID=3531
-- 2026-12-15 · Christmas Toy Shopping 2026 - Day 1 · Lebanon · link failed: <HTTPError 429: 'Too Many Requests'> · https://allevents.in/lebanon/christmas-toy-shopping-2026-day-1/200031184982330
-- 2026-12-24 · Christmas Eve Candlelight Service · Osage Beach · link failed: <HTTPError 429: 'Too Many Requests'> · https://allevents.in/osage-beach/christmas-eve-candlelight-service/200031188855340
-- 2026-12-02 · Board of Public Works · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4698
-- 2026-12-02 · Business Builders Luncheon · Lebanon · not a public event (meeting/closure/business) · https://allevents.in/lebanon/business-builders-luncheon/200031114601909
+- 2026-12-16 · Special Edition Food Pantry: Holiday Basket Pick Up · Fort Leonard Wood · link failed: ConnectionResetError(54, 'Connection reset by peer') · https://allevents.in/fort-leonard-wood/special-edition-food-pantry-holiday-basket-pick-up/200031196055654
 - 2026-12-03 · Santa Babes Luncheon · Lake Ozark · not a public event (meeting/closure/business) · https://allevents.in/lake-ozark/santa-babes-luncheon/200031145396613
+- 2026-12-03 · Polk County Genealogical Society Monthly Meeting · Bolivar · not a public event (meeting/closure/business) · https://allevents.in/bolivar/polk-county-genealogical-society-monthly-meeting/200031196324607
 - 2026-12-04 · Lake West Chamber Eggs & Issues Breakfast Meeting · Lake Area · not a public event (meeting/closure/business) · https://www.lakeexpo.com/calendar/meetings/lake-west-chamber-eggs-issues-breakfast-meeting/event_aa271a87-0319-4859-a2ee-f194335d4e5b.html
 - 2026-12-06 · Informational Dinner about membership at Potter’s House · Camdenton · not a public event (meeting/closure/business) · https://allevents.in/camdenton/informational-dinner-about-membership-at-potters-house/200030999717529
 - 2026-12-07 · City Council Meeting · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4628
@@ -23,13 +21,17 @@
 - 2026-12-11 · Level Up Luncheon: More Joy & Less Stress for the Holidays · Camdenton · not a public event (meeting/closure/business) · https://allevents.in/camdenton/level-up-luncheon-more-joy-and-less-stress-for-the-holidays/200031124762321
 - 2026-12-14 · MCT Annual Membership Meeting · Marshfield · not a public event (meeting/closure/business) · https://allevents.in/marshfield/mct-annual-membership-meeting/200031115723716
 - 2026-12-15 · Lebanon-Laclede County Library Board Meeting · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4308
+- 2026-12-16 · Board of Public Works · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4650
 - 2027-01-07 · January 2027 Master Gardener Club Meeting · Waynesville · not a public event (meeting/closure/business) · https://allevents.in/waynesville/january-2027-master-gardener-club-meeting/200030995944634
+- 2027-01-13 · January 2027 Luncheon · Waynesville · not a public event (meeting/closure/business) · https://waynesville-strobertchamber.glueup.com/event/203385
 - 2027-01-14 · Board of Adjustment · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4544
 - 2027-01-25 · Lebanon City Council Work Session · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4156
 - 2026-12-05 · POA Members Kids Christmas with Santa · Lake Ozark · skipped: POA members only · https://allevents.in/lake-ozark/poa-members-kids-christmas-with-santa/200031145398820
 - 2026-12-06 · Holiday Magic Market - Ralston, NE · Waynesville · skipped: Ralston NE, out of area · https://allevents.in/waynesville/holiday-magic-market-ralston-ne/200031189091536
+- 2026-12-17 · Operation Holiday Joy · Waynesville · skipped: assistance program at health center · https://allevents.in/waynesville/operation-holiday-joy/200031196059614
 - 2026-12-16 · AUSA Boots & Brew · Fort Leonard Wood · skipped: association networking · https://allevents.in/fort-leonard-wood/ausa-boots-and-brew/200031079615809
 - 2026-12-17 · AUSA Women's Coffee & Camaraderie · Waynesville · skipped: association networking · https://allevents.in/waynesville/ausa-womens-coffee-and-camaraderie/200030995944735
+- 2026-12-05 · Senior Community Dinner and Award Ceremony. · Lebanon · skipped: awards dinner · https://allevents.in/lebanon/senior-community-dinner-and-award-ceremony/200030962817456
 - 2026-12-05 · H. Toad's Bloody Mary Bar · Lake Ozark · skipped: bar drink promo · https://www.lakeexpo.com/calendar/upcoming_events/h-toads-bloody-mary-bar/event_93d6b542-e603-11e9-aa93-c35377b3cb22.html
 - 2026-12-10 · Noontime League Begins · Fort Leonard Wood · skipped: bowling league sign-up · https://allevents.in/fort-leonard-wood/noontime-league-begins/200031079615608
 - 2026-12-16 · Purcell Tires and Service for The 90's Throwback Giveaway! · Osage Beach · skipped: business giveaway promo · https://allevents.in/osage-beach/purcell-tires-and-service-for-the-90s-throwback-giveaway/200030987752707
@@ -43,6 +45,7 @@
 - 2026-12-09 · December distribution and visit with SANTA 🎅 · Eldon · skipped: church distribution ministry · https://allevents.in/eldon/december-distribution-and-visit-with-santa/200031188727455
 - 2026-12-13 · Soul Sister Christmas 2026 · Bolivar · skipped: church ministry · https://allevents.in/bolivar/soul-sister-christmas-2026/200031026901752
 - 2026-12-16 · Hill Bolivar Christmas Caroling · Bolivar · skipped: church ministry · https://allevents.in/bolivar/hill-bolivar-christmas-caroling/200031026902459
+- 2026-12-09 · One Big Night - Covert Rescue Mission · Lebanon · skipped: church ministry event · https://allevents.in/lebanon/one-big-night-covert-rescue-mission/200031192792107
 - 2026-12-06 · Potter’s House Special Missions Offering for Christmas · Camdenton · skipped: church offering · https://allevents.in/camdenton/potters-house-special-missions-offering-for-christmas/200031139890247
 - 2026-12-20 · Church Family Christmas Outing · Osage Beach · skipped: church outing · https://allevents.in/osage-beach/church-family-christmas-outing/200031016369837
 - 2026-12-06 · Healing Services At New Revival Center · Versailles · skipped: church service · https://www.lakeexpo.com/calendar/upcoming_events/healing-services-at-new-revival-center/event_8f48e364-1da5-11e9-8348-670f6b36762e.html
@@ -50,43 +53,42 @@
 - 2026-12-13 · Youth Baptism · Osage Beach · skipped: church service · https://allevents.in/osage-beach/youth-baptism/100002005564050062
 - 2026-12-13 · Christmas Night of Worship · Marshfield · skipped: church service · https://allevents.in/marshfield/christmas-night-of-worship/200031069445455
 - 2026-12-24 · Christmas Eve Communion · Camdenton · skipped: church service · https://allevents.in/camdenton/christmas-eve-communion/200030953156806
+- 2026-12-24 · Christmas Eve Candlelight Service · Osage Beach · skipped: church service · https://allevents.in/osage-beach/christmas-eve-candlelight-service/200031188855340
 - 2026-12-24 · Oh Holy Night: Christmas Eve Service · Marshfield · skipped: church service · https://allevents.in/marshfield/oh-holy-night-christmas-eve-service/200031122864336
-- 2026-12-02 · Events Calendar – Lake of the Ozarks K5 to 6th Boys and Girls Basketball and Cheerleading Registration Open · Sunrise Beach · skipped: church youth league · https://www.lakeexpo.com/calendar/k5-to-6th-boys-and-girls-basketball-and-cheerleading-registration-open/event_62fff1b1-0fd9-4f55-9863-a119186b0880.html
 - 2026-12-11 · COMC Annual Holiday Party · Camdenton · skipped: company holiday party · https://allevents.in/camdenton/comc-annual-holiday-party/200030953721253
 - 2026-12-04 · Midwest Christian Psychology Conference · Bolivar · skipped: conference · https://allevents.in/bolivar/midwest-christian-psychology-conference/200030999519948
 - 2026-12-12 · Living Estate Auction -- BUFFALO, MO · Buffalo · skipped: estate auction sale · https://allevents.in/buffalo/living-estate-auction-buffalo-mo/200030882749650
 - 2027-01-14 · The Old Home Place presents HumbleTown · Buffalo · skipped: event type unclear · https://allevents.in/buffalo/the-old-home-place-presents-humbletown/200031077348431
 - 2026-12-11 · Mobile Food Pantry · Osage Beach · skipped: food pantry, not an outing · https://www.lakeexpo.com/calendar/upcoming_events/mobile-food-pantry/event_44411fc8-2d7e-11ea-9f30-db5881d0d62f.html
-- 2026-12-02 · Chick-fil-A Branson Food Truck in Bolivar, Missouri · Bolivar · skipped: food truck sales promo · https://allevents.in/bolivar/chick-fil-a-branson-food-truck-in-bolivar-missouri/200031168184144
+- 2026-12-11 · Mrs. Claus' Moonlight Madness at the Mercy Lebanon Auxiliary Gift Shop - Fri., Dec. 11th - · Lebanon · skipped: gift shop sale · https://allevents.in/lebanon/mrs-claus-moonlight-madness-at-the-mercy-lebanon-auxiliary-gift-shop-fri-dec-11th/200031192793213
 - 2026-12-04 · Mountain Country Propane in Lebanon for The 90's Throwback Giveaway! · Lebanon · skipped: giveaway promo · https://allevents.in/lebanon/mountain-country-propane-in-lebanon-for-the-90s-throwback-giveaway/200030977751537
 - 2026-12-05 · LOZ Antique Mall in Eldon for The 90's Throwback Giveaway! · Eldon · skipped: giveaway promo · https://allevents.in/eldon/loz-antique-mall-in-eldon-for-the-90s-throwback-giveaway/200030973749836
 - 2026-12-11 · Phoenix Home Care & Hospice for The 90's Throwback Giveaway! · Lebanon · skipped: giveaway promo · https://allevents.in/lebanon/phoenix-home-care-and-hospice-for-the-90s-throwback-giveaway/200030977750429
 - 2026-12-12 · Dowd's Catfish & BBQ for The 90's Throwback Giveaway! · Lebanon · skipped: giveaway promo · https://allevents.in/lebanon/dowds-catfish-and-bbq-for-the-90s-throwback-giveaway/200030977751235
 - 2026-12-12 · Ozarks Trading Cards for The 90's Throwback Giveaway! · Camdenton · skipped: giveaway promo · https://allevents.in/camdenton/ozarks-trading-cards-for-the-90s-throwback-giveaway/200030979349716
-- 2026-12-02 · WAVE Around the Table: The First Wave · Osage Beach · skipped: group meeting, no public details · https://allevents.in/osage-beach/wave-around-the-table-the-first-wave/100002004848039455
 - 2026-12-11 · Homeschool Archery Homecoming Dance · Marshfield · skipped: homeschool group event · https://allevents.in/marshfield/homeschool-archery-homecoming-dance/200031061715751
 - 2026-12-04 · Christmas Open House · Bolivar · skipped: host and event unclear · https://allevents.in/bolivar/christmas-open-house/200031079698644
+- 2026-12-05 · Christmas Open House · Lebanon · skipped: host and event unclear · https://allevents.in/lebanon/christmas-open-house/200030954028839
 - 2027-01-08 · Missouri Cattle Industry Convention · Osage Beach · skipped: industry convention · https://allevents.in/osage-beach/missouri-cattle-industry-convention/200030841683027
 - 2026-12-11 · Not-So-Silent Night · Fort Leonard Wood · skipped: likely base residents-only event · https://allevents.in/fort-leonard-wood/not-so-silent-night/200031092607248
 - 2026-12-10 · Christmas Program · Buffalo · skipped: likely residents-only venue · https://allevents.in/buffalo/christmas-program/200031090354258
 - 2026-12-03 · Rooted in Gratitude, Wrapped in Christmas 🎄 · Eldon · skipped: listing does not say what it is · https://allevents.in/eldon/rooted-in-gratitude-wrapped-in-christmas/200031009586410
 - 2027-01-11 · Open House · Osage Beach · skipped: listing does not say what the event is · https://allevents.in/osage-beach/open-house/200031016371512
+- 2026-12-10 · Christmas Remembrance Service · Osage Beach · skipped: memorial/church service · https://allevents.in/osage-beach/christmas-remembrance-service/200031044754245
 - 2026-12-04 · Trees for Troops · Fort Leonard Wood · skipped: military-family giveaway, not public event · https://allevents.in/fort-leonard-wood/trees-for-troops/200031064638726
 - 2026-12-05 · Goodman's Front Porch Network Cookie Giveaway · Eldon · skipped: network promo giveaway · https://allevents.in/eldon/goodmans-front-porch-network-cookie-giveaway/200031188728100
 - 2026-12-24 · Christmas Eve · Osage Beach · skipped: no event details · https://allevents.in/osage-beach/christmas-eve/200030966258211
+- 2027-02-01 · Hermes and Herea · Lebanon · skipped: no event details listed · https://allevents.in/lebanon/hermes-and-herea/200031165871518
 - 2026-12-05 · 46th Holiday Bazaar Pre-Sale E-Ticket · Osage Beach · skipped: not a public outing a couple would attend · https://allevents.in/osage-beach/46th-holiday-bazaar-pre-sale-e-ticket/200030834411053
 - 2026-12-07 · First week of classroom shopping for Dogwood Elementary students · Camdenton · skipped: not a public outing a couple would attend · https://allevents.in/camdenton/first-week-of-classroom-shopping-for-dogwood-elementary-students/200030867445351
 - 2026-12-12 · Santa Pawz is Coming to Town! · Osage Beach · skipped: not a public outing a couple would attend · https://allevents.in/osage-beach/santa-pawz-is-coming-to-town/200031059761935
 - 2026-12-12 · Santa Pawz Kickoff - Christmas at the Pawz · Osage Beach · skipped: not a public outing a couple would attend · https://allevents.in/osage-beach/santa-pawz-kickoff-christmas-at-the-pawz/200030801248817
-- 2026-12-15 · Free Store Ministry Christmas Toy Shopping · Lebanon · skipped: not a public outing a couple would attend · https://www.visitlebanonmo.org/events/2020/free-store-ministry-christmas-toy-shopping
 - 2026-12-18 · Free Memory Check Up - December · Bolivar · skipped: not a public outing a couple would attend · https://allevents.in/bolivar/free-memory-check-up-december/200030725109151
-- 2026-12-19 · Free Store Ministry Christmas Food Baskets · Lebanon · skipped: not a public outing a couple would attend · https://www.visitlebanonmo.org/events/2020/free-store-ministry-christmas-food-baskets
 - 2026-12-05 · Meowtown Adoption Event · Osage Beach · skipped: pet-store promo · https://allevents.in/osage-beach/meowtown-adoption-event/200031161934950
 - 2026-12-19 · Santa's Final Pawz Stop! · Osage Beach · skipped: pet-store promo · https://allevents.in/osage-beach/santas-final-pawz-stop/200031055501352
 - 2026-12-19 · Gary & Betty 55th Anniversary Celebration · Bolivar · skipped: private anniversary party · https://allevents.in/bolivar/gary-and-betty-55th-anniversary-celebration/200030962865521
 - 2026-12-05 · Christmas Party 26’ · Marshfield · skipped: private party · https://allevents.in/marshfield/christmas-party-26/200030983146425
 - 2026-12-05 · Tour This Saturday: 6500 Saint Moritz Ct #M4, Osage Beach · Osage Beach · skipped: real-estate open house · https://allevents.in/osage-beach/tour-this-saturday-6500-saint-moritz-ct-m4-osage-beach/200031188853730
-- 2027-01-01 · Footsteps of Faith Rosary Walk · Lebanon · skipped: religious walk · https://allevents.in/lebanon/footsteps-of-faith-rosary-walk/200030995911153
 - 2026-12-25 · The Encore Lakeside Grill & Sky Bar's Christmas Buffet · Lake Ozark · skipped: restaurant holiday promotion · https://allevents.in/lake-ozark/the-encore-lakeside-grill-and-sky-bars-christmas-buffet/200031057895808
 - 2027-01-01 · Upcoming Events New Year's Day Breakfast Buffet @ The Encore · Lake Ozark · skipped: restaurant promotion · https://www.lakeexpo.com/calendar/upcoming_events/new-years-day-breakfast-buffet-the-encore/event_01459919-85e9-4e52-b569-ffec44d74335.html
 - 2026-12-04 · Dr. Shawn Howley Retirement Ceremony · Fort Leonard Wood · skipped: retirement ceremony, not public outing · https://allevents.in/fort-leonard-wood/dr-shawn-howley-retirement-ceremony/200031188673300
@@ -94,27 +96,26 @@
 - 2027-01-08 · The Envision Retreat 2027 · Lake Ozark · skipped: retreat, not a drop-in public event · https://allevents.in/lake-ozark/the-envision-retreat-2027/200030817191403
 - 2027-01-16 · Shooting Sports Safety · Marshfield · skipped: safety training at a church · https://allevents.in/marshfield/shooting-sports-safety/200031100453037
 - 2026-12-03 · The Roots on Route 66: The Green Book and the Mother Road by Candacy Taylor · Lebanon · skipped: same event listed twice · https://allevents.in/lebanon/the-roots-on-route-66-the-green-book-and-the-mother-road-by-candacy-taylor/200031119733652
-- 2026-12-05 · Senior Community Dinner and Award Ceremony. · Lebanon · skipped: seniors-only dinner · https://www.visitlebanonmo.org/events/2020/senior-community-dinner-and-award-ceremony
 - 2026-12-04 · Feeling overwhelmed, stuck, emotionally heavy, or in need of clarity and guidance? 💫 · Eldon · skipped: service promotion · https://allevents.in/eldon/feeling-overwhelmed-stuck-emotionally-heavy-or-in-need-of-clarity-and-guidance/200031188725948
-- 2026-12-03 · Season of Savings Passport · Saint Robert · skipped: shopping passport promo · https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796284800&custom_date_end=1796342340
 - 2026-12-04 · Season of Savings Passport · Saint Robert · skipped: shopping passport promo · https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796371200&custom_date_end=1796428740
 - 2026-12-05 · Season of Savings Passport · Saint Robert · skipped: shopping passport promo · https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796457600&custom_date_end=1796515140
 - 2026-12-06 · Season of Savings Passport · Saint Robert · skipped: shopping passport promo · https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796544000&custom_date_end=1796601540
 - 2026-12-07 · Season of Savings Passport · Saint Robert · skipped: shopping passport promo · https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796630400&custom_date_end=1796687940
 - 2026-12-08 · Season of Savings Passport · Saint Robert · skipped: shopping passport promo · https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796716800&custom_date_end=1796774340
 - 2026-12-09 · Season of Savings Passport · Saint Robert · skipped: shopping passport promo · https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796803200&custom_date_end=1796860740
+- 2026-12-10 · Season of Savings Passport · Saint Robert · skipped: shopping passport promo · https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796889600&custom_date_end=1796947140
 - 2026-12-11 · Closing Ceremony: Integration & Blessing for the New Year · Eldon · skipped: spiritual ceremony, not a public outing · https://allevents.in/eldon/closing-ceremony-integration-and-blessing-for-the-new-year/200031161884646
+- 2026-12-05 · Vintage House GRAND OPENING!!! ✨💚 · Bolivar · skipped: store grand opening · https://allevents.in/bolivar/vintage-house-grand-opening/200031192141114
 - 2026-12-04 · PLAY SPACE GRAND REOPENING!!! · Camdenton · skipped: store promotion · https://allevents.in/camdenton/play-space-grand-reopening/200031188990639
 - 2026-12-05 · Duncan Jewelry's Annual Holiday Party · Osage Beach · skipped: store promotion · https://allevents.in/osage-beach/duncan-jewelrys-annual-holiday-party/200031071805322
 - 2026-12-05 · Wavr Sweet Co. Grand Opening · Bolivar · skipped: store promotion · https://allevents.in/bolivar/wavr-sweet-co-grand-opening/200031118315411
 - 2026-12-06 · $10 WASH DAY · Osage Beach · skipped: store promotion · https://allevents.in/osage-beach/$10-wash-day/200031174192912
 - 2026-12-13 · Kids Half Price at Bridal Cave – All December! · Camdenton · skipped: ticket promotion · https://allevents.in/camdenton/kids-half-price-at-bridal-cave-all-december/200031181360407
+- 2026-12-15 · Christmas Toy Shopping 2026 - Day 1 · Lebanon · skipped: toy assistance program, not a public outing · https://allevents.in/lebanon/christmas-toy-shopping-2026-day-1/200031184982330
 - 2026-12-17 · Christmas Toy Shopping 2026 - Day 2 · Lebanon · skipped: toy program, not a public outing · https://allevents.in/lebanon/christmas-toy-shopping-2026-day-2/200031184982633
 - 2026-12-03 · POST Core Requirements – 2 LS, 2 TS, 2 IP-includes Implicit Bias & De-Escalation · Camdenton · skipped: training · https://allevents.in/camdenton/post-core-requirements-2-ls-2-ts-2-ip-includes-implicit-bias-and-de-escalation/200030658758209
 - 2026-12-11 · Lifeguard Training · Fort Leonard Wood · skipped: training · https://visitpulaskicounty.org/calendar-of-events/?event=17991&custom_date_start=1796983200&custom_date_end=1796994000
 - 2026-12-18 · CPR & First Aid · Fort Leonard Wood · skipped: training · https://visitpulaskicounty.org/calendar-of-events/?event=17992&custom_date_start=1797588000&custom_date_end=1797595200
-- 2026-12-02 · Anger & Stress Management · Fort Leonard Wood · skipped: training class · https://allevents.in/fort-leonard-wood/anger-and-stress-management/200031044672957
 - 2026-12-10 · Estate Planning w/D. Burke Anglin · Camdenton · skipped: training seminar · https://allevents.in/camdenton/estate-planning-w-d-burke-anglin/200031124762521
 - 2026-12-14 · Estate Planning w/Tia West · Bolivar · skipped: training seminar · https://allevents.in/bolivar/estate-planning-w-tia-west/200031124678327
-- 2026-12-05 · Camdenton LASER Robotics Christmas Tree Sale · Camdenton · skipped: tree sale · https://allevents.in/camdenton/camdenton-laser-robotics-christmas-tree-sale/200031156039247
 - 2026-12-03 · Western Rise Bread Co @ Christmas on the Square · Waynesville · skipped: vendor listing at existing event · https://allevents.in/waynesville/western-rise-bread-co-christmas-on-the-square/200031191111855

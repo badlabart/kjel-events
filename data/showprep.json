@@ -70,7 +70,8 @@
    "host": "Camden County Historical Society (EIN 431291021)",
    "chance": false,
    "what": "Spools & Needles sewing group at the Camden County Museum",
-   "line": "Bring the project you've been putting off and stitch with company."
+   "line": "Bring the project you've been putting off and stitch with company.",
+   "say": "The Camden County Historical Society's Spools and Needles sewing group meets at the Camden County Museum in Linn Creek {when}. Bring the project you've been putting off."
   },
   "https://allevents.in/camdenton/one-piece-card-game-eb-5-vol-2-event/200031009758109": {
    "kind": "commercial",
@@ -141,7 +142,8 @@
    "host": "The Church at Osage Hills",
    "chance": false,
    "what": "Mobile food pantry at The Church at Osage Hills",
-   "line": "Groceries for families who need a hand. Pass the word."
+   "line": "Groceries for families who need a hand. Pass the word.",
+   "say": "The Church at Osage Hills hosts a Mobile Food Pantry {when} at the church in Osage Beach. Groceries for families who could use a hand, so pass the word."
   },
   "https://allevents.in/lebanon/craguns-concert-in-lebanon-mo/200030917621500": {
    "kind": "501c3",
@@ -369,7 +371,8 @@
    "host": "Marine Toys for Tots Foundation",
    "chance": false,
    "what": "Toys for Tots collection around the Lake",
-   "line": "One new toy means a local kid wakes up to something on Christmas."
+   "line": "One new toy means a local kid wakes up to something on Christmas.",
+   "say": "Marine Toys for Tots collects new toys around the Lake {when}. One new toy means a local kid wakes up to something on Christmas."
   },
   "https://allevents.in/camdenton/powder-puff-flag-football/200030988053428": {
    "kind": "gov",
@@ -470,7 +473,8 @@
    "host": "Missouri Forget-Me-Not Horse Rescue (EIN 453787871)",
    "chance": false,
    "what": "Story time at Forget Me Not Horse Rescue in Linn Creek",
-   "line": "Story time, plus the kids get to see real rescue horses."
+   "line": "Story time, plus the kids get to see real rescue horses.",
+   "say": "Missouri Forget-Me-Not Horse Rescue in Linn Creek holds story time {when}, and the kids get to see real rescue horses."
   },
   "https://www.visitlebanonmo.org/events/2020/mayors-christmas-tree-lighting22": {
    "kind": "gov",
@@ -508,7 +512,8 @@
    "host": "Association of the U.S. Army (AUSA)",
    "chance": false,
    "what": "AUSA women's coffee and camaraderie",
-   "line": "Coffee and friendship for the women of the Fort Wood community."
+   "line": "Coffee and friendship for the women of the Fort Wood community.",
+   "say": "The Association of the U.S. Army hosts Women's Coffee and Camaraderie {when} at 1401 Ousley Road in Waynesville. Coffee and friendship for the women of the Fort Wood community."
   },
   "https://allevents.in/osage-beach/death-cafe-lake-of-the-ozarks/200031016369225": {
    "kind": "unknown",
@@ -857,7 +862,8 @@
    "host": "City of Osage Beach",
    "chance": false,
    "what": "Holiday lights at Osage Beach City Park",
-   "line": "An easy night out to see the lights."
+   "line": "An easy night out to see the lights.",
+   "say": "The City of Osage Beach lights up Osage Beach City Park for the holidays {when}. An easy night out to see the lights."
   },
   "https://allevents.in/marshfield/marshfield-timeless-christmas-tree/200030992046400": {
    "kind": "unknown",
@@ -874,7 +880,8 @@
    "host": "Lebanon-Laclede County Route 66 Society (EIN 814664889)",
    "chance": false,
    "what": "Author Candacy Taylor on Route 66 and the Green Book",
-   "line": "Route 66 history you probably never heard in school."
+   "line": "Route 66 history you probably never heard in school.",
+   "say": "The Lebanon-Laclede County Route 66 Society brings author Candacy Taylor to the Cowan Civic Center {when} to talk about Route 66 and the Green Book. It's history you probably never heard in school."
   },
   "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1796256000&custom_date_end=1796342340": {
    "kind": "other-nonprofit",
@@ -886,7 +893,8 @@
    "host": "Joel E. Barber School",
    "chance": false,
    "what": "A Very Grinchy Family Night at JEB",
-   "line": "A Grinch-themed night for the whole family."
+   "line": "A Grinch-themed night for the whole family.",
+   "say": "Joel E. Barber School in Lebanon throws A Very Grinchy Family Night {when}, a Grinch-themed night for the whole family."
   },
   "https://allevents.in/waynesville/author-event-during-christmas-on-the-square/200030974310421": {
    "kind": "commercial",
@@ -913,28 +921,32 @@
    "host": "Waypoint United Methodist Church",
    "chance": false,
    "what": "PJs and Pancakes: a Polar Express night at Waypoint UMC",
-   "line": "Kids come in pajamas and get pancakes. What's not to like?"
+   "line": "Kids come in pajamas and get pancakes. What's not to like?",
+   "say": "Waypoint United Methodist Church in Waynesville hosts PJs and Pancakes, a Polar Express night, {when}. Kids come in pajamas and get pancakes."
   },
   "https://visitpulaskicounty.org/calendar-of-events/?event=18024": {
    "kind": "gov",
    "host": "Fort Leonard Wood",
    "chance": false,
    "what": "Tree lighting and holiday market at Joint Services Park on post",
-   "line": "Fort Leonard Wood lights its Christmas tree."
+   "line": "Fort Leonard Wood lights its Christmas tree.",
+   "say": "Fort Leonard Wood lights its Christmas tree {when} at Joint Services Park on post, with a holiday market to shop while you're there."
   },
   "https://visitpulaskicounty.org/calendar-of-events/?event=17905&custom_date_start=1796409000&custom_date_end=1796414400": {
    "kind": "gov",
    "host": "Fort Leonard Wood MWR",
    "chance": false,
    "what": "Trivia night at Ozark Tavern on post",
-   "line": "Find out which one of you is the know-it-all."
+   "line": "Find out which one of you is the know-it-all.",
+   "say": "Fort Leonard Wood MWR hosts trivia night at the Ozark Tavern on post {when}. Find out which one of you is the know-it-all."
   },
   "https://www.lakeexpo.com/calendar/upcoming_events/festival-of-lights-celebration-at-the-national-shrine-of-mary/event_3d8199f3-0d86-4905-bcba-90079e893f01.html": {
    "kind": "501c3",
    "host": "National Shrine of Mary (Shrine of St. Patrick)",
    "chance": false,
    "what": "Festival of Lights at the National Shrine of Mary in Laurie",
-   "line": "Christmas lights with a peaceful setting."
+   "line": "Christmas lights with a peaceful setting.",
+   "say": "The National Shrine of Mary in Laurie holds its Festival of Lights {when}: Christmas lights in a peaceful setting."
   },
   "https://www.lakeexpo.com/calendar/upcoming_events/santas-cottage-the-lodge/event_05a16c96-c203-4e94-b703-34dc97f9ca57.html": {
    "kind": "commercial",
@@ -956,14 +968,16 @@
    "host": "City of Osage Beach",
    "chance": false,
    "what": "Santa at Osage Beach City Hall",
-   "line": "Kids get their Christmas list to Santa in person."
+   "line": "Kids get their Christmas list to Santa in person.",
+   "say": "Santa is at Osage Beach City Hall {when}, courtesy of the City of Osage Beach, so kids can hand him their Christmas lists in person."
   },
   "https://allevents.in/osage-beach/momco-jingle-and-mingle/200030834602936": {
    "kind": "501c3",
    "host": "The Church at Osage Hills (MomCo)",
    "chance": false,
    "what": "MomCo Jingle and Mingle",
-   "line": "A holiday night out just for moms."
+   "line": "A holiday night out just for moms.",
+   "say": "The Church at Osage Hills in Osage Beach hosts MomCo Jingle and Mingle {when}, a holiday night out just for moms."
   },
   "https://allevents.in/lake-ozark/lancaster-station-live-at-the-encore-lakeside-grill-and-sky-bar/200030843585057": {
    "kind": "commercial",
@@ -995,14 +1009,16 @@
    "host": "Fort Leonard Wood MWR",
    "chance": false,
    "what": "Breakfast with Santa at Pershing Community Center on post",
-   "line": "Pancakes with Santa. The kids will talk about it all week."
+   "line": "Pancakes with Santa. The kids will talk about it all week.",
+   "say": "Fort Leonard Wood MWR serves Breakfast with Santa {when} at the Pershing Community Center on post. The kids will talk about it all week."
   },
   "https://www.lakeexpo.com/calendar/family_friendly/kids-christmas-workshop-west-lake-christian-church/event_63d6cc47-e669-4e7a-b1ec-8672fc3e0ecc.html": {
    "kind": "501c3",
    "host": "West Lake Christian Church",
    "chance": false,
    "what": "Kids Christmas workshop at West Lake Christian Church",
-   "line": "Kids make Christmas crafts while parents catch a breather."
+   "line": "Kids make Christmas crafts while parents catch a breather.",
+   "say": "West Lake Christian Church in Laurie holds a Kids Christmas Workshop {when}. Kids make Christmas crafts while parents catch a breather."
   },
   "https://www.lakeexpo.com/calendar/charity/kiwanis-lake-area-christmas-for-kids/event_83e01e77-6281-4455-9dbd-e7e06b719148.html": {
    "kind": "other-nonprofit",
@@ -1074,28 +1090,32 @@
    "host": "Blood bank (CBCO or Red Cross; both 501(c)(3))",
    "chance": false,
    "what": "Camdenton community blood drive",
-   "line": "One donation helps local patients."
+   "line": "One donation helps local patients.",
+   "say": "There's a community blood drive in Camdenton {when} on Highway 54. One donation helps local patients."
   },
   "https://allevents.in/osage-beach/lake-regional-health-system-blood-drive/200030987752505": {
    "kind": "501c3",
    "host": "Blood bank (CBCO or Red Cross; both 501(c)(3))",
    "chance": false,
    "what": "Lake Regional blood drive",
-   "line": "One donation helps local patients."
+   "line": "One donation helps local patients.",
+   "say": "There's a blood drive at Lake Regional's hospital in Osage Beach {when}. One donation helps local patients."
   },
   "https://www.visitlebanonmo.org/events/2020/storytime-with-santa223": {
    "kind": "gov",
    "host": "Lebanon-Laclede County Library",
    "chance": false,
    "what": "Storytime with Santa and the Grinch at the library",
-   "line": "Free photos with Santa, and the Grinch is coming too."
+   "line": "Free photos with Santa, and the Grinch is coming too.",
+   "say": "The Lebanon-Laclede County Library hosts Storytime with Santa and the Grinch {when}. Free photos with Santa, and the Grinch is coming too."
   },
   "https://allevents.in/lebanon/lebanon-community-blood-drive/200030982837818": {
    "kind": "501c3",
    "host": "Blood bank (CBCO or Red Cross; both 501(c)(3))",
    "chance": false,
    "what": "Lebanon community blood drive at the library",
-   "line": "One donation helps local patients."
+   "line": "One donation helps local patients.",
+   "say": "There's a community blood drive at the Lebanon-Laclede County Library {when}. One donation helps local patients."
   },
   "https://allevents.in/eldon/craft-play-december-8th/200030837422659": {
    "kind": "commercial",
@@ -1112,14 +1132,16 @@
    "host": "City of Osage Beach",
    "chance": false,
    "what": "Santa at Osage Beach City Hall, third year",
-   "line": "Kids get their Christmas list to Santa in person."
+   "line": "Kids get their Christmas list to Santa in person.",
+   "say": "The City of Osage Beach brings Santa back to City Hall for the third year {when}, so kids can tell him their Christmas lists in person."
   },
   "https://allevents.in/marshfield/live-nativity-tickets/80001293816908": {
    "kind": "501c3",
    "host": "Marshfield United Methodist Church",
    "chance": false,
    "what": "Live nativity at Marshfield United Methodist",
-   "line": "The Christmas story, live and in person."
+   "line": "The Christmas story, live and in person.",
+   "say": "Marshfield United Methodist Church brings the Christmas story to life with a live nativity {when}."
   },
   "https://allevents.in/buffalo/the-old-home-place-presents-the-weary-ramblers/200030000534201": {
    "kind": "unknown",
@@ -1141,7 +1163,8 @@
    "host": "Crocker Christian Church",
    "chance": false,
    "what": "Journey to Bethlehem at Crocker Christian Church",
-   "line": "Walk through Bethlehem without leaving Crocker."
+   "line": "Walk through Bethlehem without leaving Crocker.",
+   "say": "Crocker Christian Church hosts Journey to Bethlehem {when}. Walk through Bethlehem without leaving Crocker."
   },
   "https://www.lakeexpo.com/calendar/family_friendly/annual-comc-kids-holiday-party/event_133529c9-72f6-4aca-8c7d-5f0fd479fe53.html": {
    "kind": "unknown",
@@ -1158,7 +1181,8 @@
    "host": "Fort Leonard Wood",
    "chance": false,
    "what": "Army-Navy game at Gerlach Track on post",
-   "line": "The rivalry, Fort Leonard Wood style."
+   "line": "The rivalry, Fort Leonard Wood style.",
+   "say": "Fort Leonard Wood holds its own Army-Navy game {when} at Gerlach Track on post. It's the rivalry, Fort Leonard Wood style."
   },
   "https://visitpulaskicounty.org/calendar-of-events/?event=17942": {
    "kind": "unknown",
@@ -1180,7 +1204,8 @@
    "host": "Eldon R-1 (Eldon Upper Elementary)",
    "chance": false,
    "what": "Santa's Workshop at Eldon Upper Elementary",
-   "line": "A Christmas morning for the kids."
+   "line": "A Christmas morning for the kids.",
+   "say": "Eldon schools hold Santa's Workshop {when} at Eldon Upper Elementary, a Christmas morning for the kids."
   },
   "https://allevents.in/bolivar/country-road-marketplace-christmas-show/200030835028045": {
    "kind": "unknown",
@@ -1214,21 +1239,24 @@
    "host": "Blood bank (CBCO or Red Cross; both 501(c)(3))",
    "chance": false,
    "what": "Bolivar community blood drive",
-   "line": "One donation helps local patients."
+   "line": "One donation helps local patients.",
+   "say": "There's a community blood drive in Bolivar {when} at 1220 South Springfield Avenue. One donation helps local patients."
   },
   "https://allevents.in/marshfield/marshfield-community-blood-drive/200031004452648": {
    "kind": "501c3",
    "host": "Blood bank (CBCO or Red Cross; both 501(c)(3))",
    "chance": false,
    "what": "Marshfield community blood drive",
-   "line": "One donation helps local patients."
+   "line": "One donation helps local patients.",
+   "say": "There's a community blood drive in Marshfield {when} at 427 West Washington Street. One donation helps local patients."
   },
   "https://allevents.in/osage-beach/storytime-with-santa-at-city-hall/200030952277251": {
    "kind": "gov",
    "host": "City of Osage Beach",
    "chance": false,
    "what": "Storytime with Santa at Osage Beach City Hall",
-   "line": "Santa reads to the kids."
+   "line": "Santa reads to the kids.",
+   "say": "Santa reads to the kids at Storytime with Santa at Osage Beach City Hall {when}, courtesy of the City of Osage Beach."
   },
   "https://allevents.in/bolivar/zumba-for-bolivar/200031009750112": {
    "kind": "commercial",
@@ -1255,7 +1283,8 @@
    "host": "Blood bank (CBCO or Red Cross; both 501(c)(3))",
    "chance": false,
    "what": "Osage Beach community blood drive",
-   "line": "One donation helps local patients."
+   "line": "One donation helps local patients.",
+   "say": "There's a community blood drive at The Church at Osage Hills in Osage Beach {when}. One donation helps local patients."
   },
   "https://allevents.in/osage-beach/aka-new-years-eve-celebration-at-margaritaville/200029816312247": {
    "kind": "commercial",
@@ -1272,7 +1301,8 @@
    "host": "Missouri State Parks (Bennett Spring)",
    "chance": false,
    "what": "First Day Hike at Bennett Spring State Park",
-   "line": "Start 2027 on the trail with park staff."
+   "line": "Start 2027 on the trail with park staff.",
+   "say": "Missouri State Parks leads a First Day Hike at Bennett Spring State Park {when}. Start 2027 on the trail with park staff."
   },
   "https://visitpulaskicounty.org/calendar-of-events/?event=18003": {
    "kind": "commercial",
@@ -1846,7 +1876,8 @@
    "host": "4 Pawz 4 Heroes",
    "chance": false,
    "what": "Complimentary coffee and fellowship for military, veterans and first responders",
-   "line": "A warm thank-you coffee for the folks who serve us."
+   "line": "A warm thank-you coffee for the folks who serve us.",
+   "say": "4 Pawz 4 Heroes pours free coffee for military, veterans and first responders {when} at Bramble Springs Bakery in Lebanon. It's called Stars, Stripes and Sips."
   },
   "https://allevents.in/waynesville/ali-and-eli-at-piney-river-taproom/200031069341700": {
    "kind": "commercial",
@@ -1858,7 +1889,8 @@
    "host": "Lebanon-Laclede County Library",
    "chance": false,
    "what": "Local authors H.A. Pruitt and Joanna White meet readers at the library",
-   "line": "Meet two hometown authors and talk books for an afternoon."
+   "line": "Meet two hometown authors and talk books for an afternoon.",
+   "say": "The Lebanon-Laclede County Library hosts local authors H.A. Pruitt and Joanna White {when}. Meet two hometown authors and talk books."
   },
   "https://visitpulaskicounty.org/calendar-of-events/?event=18033": {
    "kind": "unknown",
@@ -1997,7 +2029,8 @@
    "host": "Bruce C. Clarke Library, Fort Leonard Wood",
    "chance": false,
    "what": "Winter Wonderland at the Fort Leonard Wood library",
-   "line": "A wintry library outing to put on the family calendar."
+   "line": "A wintry library outing to put on the family calendar.",
+   "say": "The Bruce C. Clarke Library on Fort Leonard Wood holds Winter Wonderland {when}, a wintry library outing for the family."
   },
   "https://allevents.in/marshfield/deer-harvest-field-to-freezer/200031077296651": {
    "kind": "unknown",
@@ -2064,7 +2097,8 @@
    "host": "Lebanon-Laclede County Library",
    "chance": false,
    "what": "Library storytime for ages 2 to 6, new theme each week.",
-   "line": "Little ones get stories and a new theme every week."
+   "line": "Little ones get stories and a new theme every week.",
+   "say": "The Lebanon-Laclede County Library has storytime for kids 2 to 6 {when}, with a new theme every week."
   },
   "https://visitpulaskicounty.org/calendar-of-events/?event=17939&custom_date_start=1796320800&custom_date_end=1796331600": {
    "kind": "commercial",
@@ -2086,7 +2120,8 @@
    "host": "The Hill Church Bolivar",
    "chance": false,
    "what": "Kids Christmas program with campfire carols at The Hill Church.",
-   "line": "Campfire carols and a kids Christmas program, easy family night out."
+   "line": "Campfire carols and a kids Christmas program, easy family night out.",
+   "say": "The Hill Church in Bolivar puts on its kids Christmas program with campfire carols {when}, an easy family night out."
   },
   "https://allevents.in/fort-leonard-wood/scuba-with-santa/200031084940805": {
    "kind": "unknown",
@@ -2198,7 +2233,8 @@
    "host": "Lebanon-Laclede County Library",
    "chance": false,
    "what": "Library storytime: songs, books, a craft and a snack",
-   "line": "Little ones get songs, books and a craft. Easy morning out."
+   "line": "Little ones get songs, books and a craft. Easy morning out.",
+   "say": "The Lebanon-Laclede County Library's Friday Storytime is {when}: songs, books, a craft and a snack for the little ones."
   },
   "https://www.lakeexpo.com/calendar/upcoming_events/end-of-prohibition-party-the-encore/event_e07f784f-7602-4485-82e0-8ef0950f01f5.html": {
    "kind": "commercial",
@@ -2235,7 +2271,8 @@
    "host": "Lebanon High School",
    "chance": false,
    "what": "Lebanon High School winter choir concert",
-   "line": "Hear the high schoolers sing for the holidays."
+   "line": "Hear the high schoolers sing for the holidays.",
+   "say": "Lebanon High School's winter choir concert is {when}. Hear the high schoolers sing for the holidays."
   },
   "https://www.lakeexpo.com/calendar/live_entertainment/the-encore---live-music-by-zach-simpson/event_2c73daca-7c69-462d-a74b-d46a8140d273.html": {
    "kind": "commercial",
@@ -2252,7 +2289,8 @@
    "host": "Buffalo High School",
    "chance": false,
    "what": "Winter Carnival at Buffalo High School",
-   "line": "A school carnival night the whole family can swing by."
+   "line": "A school carnival night the whole family can swing by.",
+   "say": "Buffalo High School throws a Winter Carnival {when}, a school carnival night the whole family can swing by."
   },
   "https://allevents.in/waynesville/camdenton-vs-waynesville-basketball/200031115001428": {
    "kind": "gov",
@@ -2369,7 +2407,8 @@
    "host": "Lebanon Art Guild (EIN 431815889)",
    "chance": false,
    "what": "Homeschool art classes at the Lebanon Art Guild",
-   "line": "Hands-on art for kids 5 to 17."
+   "line": "Hands-on art for kids 5 to 17.",
+   "say": "The Lebanon Art Guild holds homeschool art classes {when}: hands-on art for kids 5 to 17."
   },
   "https://allevents.in/waynesville/riverside-after-dark/200031122781147": {
    "kind": "unknown",
@@ -2404,7 +2443,8 @@
    "host": "Buffalo High School",
    "chance": false,
    "what": "January blood drive at Buffalo High School",
-   "line": "An easy way to start the new year by helping somebody."
+   "line": "An easy way to start the new year by helping somebody.",
+   "say": "Buffalo High School holds its January blood drive {when}, an easy way to start the new year by helping somebody."
   },
   "https://allevents.in/lebanon/road-to-nationals-2027/200031100274110": {
    "kind": "unknown",
@@ -2685,7 +2725,8 @@
    "host": "Greater Lake Area Chorale",
    "chance": false,
    "what": "Greater Lake Area Chorale Christmas concerts",
-   "line": "Live Christmas choir music, right here at the Lake."
+   "line": "Live Christmas choir music, right here at the Lake.",
+   "say": "The Greater Lake Area Chorale starts its Christmas concerts {when}: live holiday choir music right here at the Lake."
   },
   "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1796688000&custom_date_end=1796774340": {
    "kind": "other-nonprofit",
@@ -2737,7 +2778,8 @@
    "host": "Lebanon-Laclede County Library",
    "chance": false,
    "what": "Library storytime for ages 2 to 6, new theme each week.",
-   "line": "Little ones get stories and a new theme every week."
+   "line": "Little ones get stories and a new theme every week.",
+   "say": "The Lebanon-Laclede County Library has storytime for kids 2 to 6 {when}, with a new theme every week."
   },
   "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1796774400&custom_date_end=1796860740": {
    "kind": "other-nonprofit",
@@ -2762,6 +2804,76 @@
   "https://allevents.in/marshfield/ugly-christmas-sweater-party/200031187255052": {
    "kind": "commercial",
    "host": "Las Cazuelas",
+   "chance": false
+  },
+  "https://allevents.in/lake-ozark/christmas-on-the-lake-charity-cruise/200031196041541": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/christmas-open-house/200030954028839": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/local-author-event/200030954466619": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://allevents.in/camdenton/cfa-ladies-annual-christmas-sock-exchange/200031196516328": {
+   "kind": "unknown",
+   "host": "CFA (not identified)",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1796860800&custom_date_end=1796947140": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796889600&custom_date_end=1796947140": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17779&custom_date_start=1796925600&custom_date_end=1796866200": {
+   "kind": "commercial",
+   "host": "Club Rodeo Midway",
+   "chance": false
+  },
+  "https://allevents.in/marshfield/chaos-draft/200031192932317": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://allevents.in/osage-beach/kricket-alley-double-ds-roadhouse/200031196214916": {
+   "kind": "commercial",
+   "host": "Double D's Roadhouse",
+   "chance": false
+  },
+  "https://allevents.in/osage-beach/santa-pet-saturdays-at-evergreen/200031196215217": {
+   "kind": "unknown",
+   "host": "Evergreen (not identified)",
+   "chance": false
+  },
+  "https://allevents.in/eldon/book-signing-at-cliffhanger-books/200031196061228": {
+   "kind": "commercial",
+   "host": "Cliffhanger Books",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/sip-and-paint-christmas-cards/200031192793113": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://allevents.in/buffalo/photos-with-santa-claus/200031192989205": {
+   "kind": "unknown",
+   "host": "Buffalo Prairie Care Center",
+   "chance": false
+  },
+  "https://allevents.in/bolivar/nye-black-and-white-ball/200031196326314": {
+   "kind": "unknown",
+   "host": "not named",
    "chance": false
   }
  }
