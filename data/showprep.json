@@ -2915,6 +2915,61 @@
    "what": "Christmas gear day",
    "line": "Downtown Spirit Week.",
    "say": "LEBANON. It's time to turn up the Christmas sparkle! Friday, December 11 is Festive Friday in Downtown Lebanon! Pull out the Christmas gear, lights, tinsel, antlers, and all your holiday accessories. Go all out and show Commercial Street your Christmas spirit!"
+  },
+  "https://allevents.in/lebanon/first-friday-weekend-crop/200031201282536": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/camdenton/pictures-with-santa/200031206020626": {
+   "kind": "commercial",
+   "host": "SunSipper Marketplace",
+   "chance": false
+  },
+  "https://allevents.in/camdenton/2026-west-side-christmas-walk/200031206121221": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1796947200&custom_date_end=1797033540": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1796976000&custom_date_end=1797033540": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/gt-arenacross-ama-regional-championship-series-lebanon-mo/200031201282636": {
+   "kind": "commercial",
+   "host": "GT Arenacross",
+   "chance": false
+  },
+  "https://allevents.in/camdenton/andys-pizza-in-camdenton-for-the-90s-throwback-giveaway/200031016542854": {
+   "kind": "commercial",
+   "host": "Andy's Pizza",
+   "chance": true
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17939&custom_date_start=1797530400&custom_date_end=1797541200": {
+   "kind": "commercial",
+   "host": "Olde Oak Station Event Venue",
+   "chance": true
+  },
+  "https://allevents.in/marshfield/bulbs-aglow-a-resist-technique-study/200031201567809": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/camdenton/acotar-release-breakfast-party/200031206017214": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/souper-simple-crop/200031201282436": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
   }
  }
 }
