@@ -2970,6 +2970,264 @@
    "kind": "unknown",
    "host": "",
    "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/family_friendly/lake-area-community-orchestra-winter-concert-series/event_afa06716-e6d7-44d7-97dc-01cd9e34b600.html": {
+   "kind": "501c3",
+   "host": "Lake Area Community Orchestra",
+   "chance": false,
+   "what": "Community orchestra winter concert",
+   "line": "Live orchestra music to kick off the holiday season.",
+   "say": "The Lake Area Community Orchestra plays its Winter Concert Series {when} at the Lake. A night of live orchestra music right here at home."
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17719&custom_date_start=1797094800&custom_date_end=1797109200": {
+   "kind": "501c3",
+   "host": "Crocker Christian Church",
+   "chance": false,
+   "what": "Journey to Bethlehem Christmas event",
+   "line": "A Christmas outing the whole family can share.",
+   "say": "Crocker Christian Church hosts Journey to Bethlehem {when} in Crocker. It's a Christmas outing for the whole family."
+  },
+  "https://allevents.in/osage-beach/a-night-in-bethlehem/100002005950814886": {
+   "kind": "501c3",
+   "host": "The Church of Jesus Christ of Latter-day Saints",
+   "chance": false,
+   "what": "A Night in Bethlehem Christmas event",
+   "line": "A Christmas night out the whole family can share.",
+   "say": "The Church of Jesus Christ of Latter-day Saints in Osage Beach hosts A Night in Bethlehem {when}. It's a Christmas night out for the whole family."
+  },
+  "https://www.visitlebanonmo.org/events/2020/lhs-winter-choir-concert": {
+   "kind": "gov",
+   "host": "Lebanon High School",
+   "chance": false,
+   "what": "Four LHS choirs plus alumni sing the winter concert",
+   "line": "Hear the Yellowjacket choirs ring in the season together.",
+   "say": "Lebanon High School's choirs hold their Winter Choir Concert {when} at Boswell Auditorium in Lebanon. The Yellowjacket Singers, Treble Choir, Bella Voce and Chamber Choir sing, then the combined choirs and alumni close it out together."
+  },
+  "https://www.visitlebanonmo.org/events/2020/friday-storytime22222": {
+   "kind": "gov",
+   "host": "Lebanon-Laclede County Library",
+   "chance": false,
+   "what": "Storytime with songs, books, a craft and snack",
+   "line": "Songs, stories, a craft and a snack for the kids.",
+   "say": "The Lebanon-Laclede County Library holds Friday Storytime {when} in Lebanon. Kids get songs, a few books, a craft and a snack."
+  },
+  "https://www.visitlebanonmo.org/events/2020/holiday-stuffed-animal-sleepover2(2)": {
+   "kind": "gov",
+   "host": "Lebanon-Laclede County Library",
+   "chance": false,
+   "what": "Kids' stuffed animals spend a holiday night at the library",
+   "line": "The kids' stuffies get their own holiday sleepover.",
+   "say": "The Lebanon-Laclede County Library is throwing a Holiday Stuffed Animal Sleepover, with drop-off {when} in Lebanon. The kids' stuffed buddies spend the night at the library and get picked up Saturday."
+  },
+  "https://allevents.in/osage-beach/mat-pilates/200031226621847": {
+   "kind": "commercial",
+   "host": "Infinity Float Spa",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/scrapbook-layout-class32222222(3)": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/trivia-night222(2)": {
+   "kind": "commercial",
+   "host": "Covéll Floral Studio & Gift Boutique",
+   "chance": false
+  },
+  "https://allevents.in/bolivar/december-market/200031219610810": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/buffalo/weary-ramblers-at-the-old-home-place/200031213004725": {
+   "kind": "unknown",
+   "host": "The Old Home Place Concert Series (no IRS match)",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/christmas-on-commercial-at--cackle-hatchery": {
+   "kind": "commercial",
+   "host": "Cackle Hatchery",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/cookies--christmas-with-mrs-claus": {
+   "kind": "commercial",
+   "host": "The Farme",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/twas-the-night-before-christmas": {
+   "kind": "unknown",
+   "host": "School of Performing Arts (no IRS match)",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/boat-town-brewing-presents-jake-clark23232222322342323": {
+   "kind": "commercial",
+   "host": "Boat Town Brewing",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1797033600&custom_date_end=1797119940": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17821&custom_date_start=1797062400&custom_date_end=1797076800": {
+   "kind": "unknown",
+   "host": "Pulaski County Farmers Market (no IRS match)",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1797062400&custom_date_end=1797119940": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17799&custom_date_start=1797094800&custom_date_end=1797116400": {
+   "kind": "commercial",
+   "host": "BK Games",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/battletech-tournament/200031227718752": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/fort-leonard-wood/ugly-sweater-family-fun-run/200031219324519": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://allevents.in/eldon/christmas-for-a-cause/200031219331218": {
+   "kind": "commercial",
+   "host": "Brew Brothers Coffee",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1797120000&custom_date_end=1797206340": {
+   "kind": "dup",
+   "host": "Light Up Pulaski County",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17956&custom_date_start=1797148800&custom_date_end=1797206340": {
+   "kind": "dup",
+   "host": "Season of Savings Passport",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/live_entertainment/matt-boyces-retro-christmas-main-street-music-hall/event_bbdf10b0-4b4b-4c81-b5e9-1848eb22bd14.html": {
+   "kind": "commercial",
+   "host": "Main Street Music Hall",
+   "chance": false
+  },
+  "https://allevents.in/lake-ozark/breakfast-with-santa/200031124587511": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1797206400&custom_date_end=1797292740": {
+   "kind": "dup",
+   "host": "Light Up Pulaski County",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/paint-and-sip2(2)": {
+   "kind": "commercial",
+   "host": "Café Judes",
+   "chance": false
+  },
+  "https://allevents.in/fort-leonard-wood/paint-and-praise-angel-with-star-evening-class/200031219323714": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://allevents.in/fort-leonard-wood/paint-and-praise-angel-with-star/200031219323814": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://allevents.in/osage-beach/holiday-wine-showcase/200031219488340": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/marshfield/shop-til-you-drop/200031219842113": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/family-night-out": {
+   "kind": "commercial",
+   "host": "Carmen's Market Cafe",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/rock-the-boat-jam-night2222222222222": {
+   "kind": "commercial",
+   "host": "Boat Town Brewing",
+   "chance": false
+  },
+  "https://allevents.in/lake-ozark/levi-chapman-live-on-the-celebration/200031205686658": {
+   "kind": "commercial",
+   "host": "Celebration Cruises",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/dessert-night-out": {
+   "kind": "commercial",
+   "host": "Carmen's Market Cafe",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/boat-town-brewing-presents-sarah-diamond": {
+   "kind": "commercial",
+   "host": "Boat Town Brewing",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/live_entertainment/christmas-on-main-street/event_89087e17-9ea5-49c7-b5a6-717a3db50cd3.html": {
+   "kind": "commercial",
+   "host": "Main Street Music Hall",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/its-christmas-santa-paws": {
+   "kind": "unknown",
+   "host": "Jordan Valley Health Clinic (no IRS match)",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/the-kitchen-sessions": {
+   "kind": "commercial",
+   "host": "The State Room Parlor",
+   "chance": false
+  },
+  "https://allevents.in/eldon/women-rising-rest-reflect-rise/200031219331017": {
+   "kind": "unknown",
+   "host": "Gather & Grow (no IRS check)",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/friday-night-pokemon/200031212297747": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/fort-leonard-wood/10-mile-swim-challenge-begins/200031209072103": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/hh-winter-goat-roping-series2": {
+   "kind": "commercial",
+   "host": "Rafter S Arena",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/harry-potter-trivia-night": {
+   "kind": "commercial",
+   "host": "The State Room Parlor",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/upcoming_events/camden-on-the-lake-reset-renew-yoga-retreat/event_42acdacb-1b1e-473b-b2e4-9040a06e846a.html": {
+   "kind": "commercial",
+   "host": "Camden on the Lake Resort",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/scrapbook-layout-class32222222(2)": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/boating/wichita-boat-fishing-outdoor-show/event_b4dffaeb-00ae-47f3-98a6-b6490ba95fd6.html": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
   }
  }
 }
