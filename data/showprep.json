@@ -3228,6 +3228,36 @@
    "kind": "unknown",
    "host": "",
    "chance": false
+  },
+  "https://allevents.in/lebanon/ho-ho-horsepower/200031240742819": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://allevents.in/fort-leonard-wood/rural-area-holiday-dinner/200031239169454": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1797292800&custom_date_end=1797379140": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://allevents.in/eldon/wednesday-morning-story-time-december-23rd/200031239170058": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://allevents.in/eldon/noon-years-eve-party/200031242357959": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://allevents.in/eldon/wednesday-morning-story-time-january-27th/200031242358101": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
   }
  }
 }
