@@ -3258,6 +3258,77 @@
    "kind": "unknown",
    "host": "not named",
    "chance": false
+  },
+  "https://allevents.in/lebanon/christmas-caroling/200031252349215": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/downtown-bakesale/200031249974408": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/hoosier-tire-arena-cross-nationals222222": {
+   "kind": "commercial",
+   "host": "GT Arena Motocross (Cowan Civic Center rental)",
+   "chance": false
+  },
+  "https://allevents.in/lake-ozark/santa-hits-the-strip/200031245770304": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://allevents.in/bolivar/first-responders-day/200031252573250": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://allevents.in/bolivar/called-out-quartet/200031252573350": {
+   "kind": "unknown",
+   "host": "Calvary (Bolivar), no IRS match",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/storytime5232542223232432223223223": {
+   "kind": "gov",
+   "host": "Lebanon-Laclede County Library",
+   "chance": false,
+   "what": "Library storytime for ages 2–6",
+   "line": "Songs, books, a craft and a snack. An easy outing with the little ones.",
+   "say": "The Lebanon-Laclede County Library hosts Storytime {when} at the library in Lebanon. Songs, books, a craft and a snack for little ones ages 2 to 6."
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1797379200&custom_date_end=1797465540": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17799&custom_date_start=1797440400&custom_date_end=1797462000": {
+   "kind": "commercial",
+   "host": "BK Games",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/blood-drive/200031248269830": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://allevents.in/osage-beach/fill-the-ambulance-toy-drive-2026/200031242406701": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/home-school-art-classes22227222222222": {
+   "kind": "501c3",
+   "host": "Lebanon Art Guild (EIN 431815889)",
+   "chance": false,
+   "what": "Homeschool art classes at the Lebanon Art Guild",
+   "line": "Hands-on art for kids 5 to 17.",
+   "say": "The Lebanon Art Guild holds its homeschool art classes {when} at the Lebanon Art Guild in Lebanon. Hands-on art for kids and teens ages 5 to 17."
+  },
+  "https://allevents.in/waynesville/sweet-heat-competition/200031023696302": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false
   }
  }
 }
