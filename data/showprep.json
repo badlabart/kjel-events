@@ -3329,6 +3329,60 @@
    "kind": "unknown",
    "host": "not named",
    "chance": false
+  },
+  "https://allevents.in/lebanon/hurley-vs-niangua-hs-girls-basketball/200031254255237": {
+   "kind": "gov",
+   "host": "Niangua R-V School District",
+   "chance": false,
+   "what": "Hurley vs Niangua high school girls basketball",
+   "line": "Grab the kids and cheer on some local girls hoops.",
+   "say": "Niangua High School hosts Hurley in girls basketball {when}. Come out and cheer on the Niangua girls."
+  },
+  "https://www.visitlebanonmo.org/events/2020/free-store-ministry-christmas-toy-shopping2": {
+   "kind": "501c3",
+   "host": "Free Store Ministry (EIN 900116680)",
+   "chance": false,
+   "what": "Christmas toy shopping with Free Store Ministry",
+   "line": "Christmas toy shopping for families, right here in Lebanon.",
+   "say": "Free Store Ministry hosts Christmas Toy Shopping {when} at the Mills Center in Lebanon. It's a Christmas toy shopping day for local families."
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17779&custom_date_start=1797530400&custom_date_end=1797471000": {
+   "kind": "commercial",
+   "host": "Club Rodeo Midway",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/live_entertainment/laroca-club-11th-annual-christmas-party/event_9653c184-532b-4fec-adce-29a87d52e1e1.html": {
+   "kind": "commercial",
+   "host": "La Roca Dance Club",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/lebanon-lets-end-the-year-dancing/200031255664507": {
+   "kind": "commercial",
+   "host": "610 Fitness",
+   "chance": false
+  },
+  "https://allevents.in/camdenton/football-bingo/200031256670641": {
+   "kind": "chance",
+   "host": "unknown",
+   "chance": true
+  },
+  "https://allevents.in/lebanon/steinert-family-lights-9th-annual-hot-cocoa-night/200031254261732": {
+   "kind": "unknown",
+   "host": "Steinert family (private, no nonprofit named)",
+   "chance": false
+  },
+  "https://allevents.in/eldon/cozy-flow-5-week-warm-vinyasa-series-at-the-1931-venue/200031256481931": {
+   "kind": "commercial",
+   "host": "The 1931 Venue",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/lca-presents--todd-oliver": {
+   "kind": "501c3",
+   "host": "Lebanon Concert Association (EIN 311578293, inferred from 'LCA')",
+   "chance": false,
+   "what": "Ventriloquist Todd Oliver and his talking dog Irv",
+   "line": "A family-friendly comedy show the kids will laugh through.",
+   "say": "The Lebanon Concert Association presents ventriloquist and comedian Todd Oliver {when} at the Cowan Civic Center in Lebanon. It's a family-friendly show with laughs, magic and music, starring his talking dog Irv."
   }
  }
 }
