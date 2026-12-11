@@ -3383,6 +3383,42 @@
    "what": "Ventriloquist Todd Oliver and his talking dog Irv",
    "line": "A family-friendly comedy show the kids will laugh through.",
    "say": "The Lebanon Concert Association presents ventriloquist and comedian Todd Oliver {when} at the Cowan Civic Center in Lebanon. It's a family-friendly show with laughs, magic and music, starring his talking dog Irv."
+  },
+  "https://allevents.in/camdenton/camdenton-girls-basketball/200031272166334": {
+   "kind": "gov",
+   "host": "Camdenton High School",
+   "chance": false,
+   "what": "Camdenton High School girls basketball home game",
+   "line": "Pack the stands and cheer on the local girls.",
+   "say": "Camdenton High School girls basketball plays {when} at Camdenton High School in Camdenton. Come cheer on the home team."
+  },
+  "https://allevents.in/bolivar/pours-and-puzzles/200031269048827": {
+   "kind": "commercial",
+   "host": "Movino Winery",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1797552000&custom_date_end=1797638340": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://allevents.in/lake-ozark/christmas-cruise-on-the-lake-benefiting-cadv/200031264709055": {
+   "kind": "commercial",
+   "host": "Celebration Cruises",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/paws-for-reading222222222222223222": {
+   "kind": "gov",
+   "host": "Lebanon-Laclede County Library",
+   "chance": false,
+   "what": "Kids read aloud to a certified therapy dog",
+   "line": "Reluctant readers get a furry, patient listener.",
+   "say": "The Lebanon-Laclede County Library hosts Paws for Reading {when} in Lebanon. Kids read out loud to a certified therapy dog, and it's made for reluctant readers."
+  },
+  "https://allevents.in/lebanon/adult-book-club-history-for-the-books/200031266419230": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
   }
  }
 }
