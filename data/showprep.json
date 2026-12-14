@@ -3419,6 +3419,114 @@
    "kind": "unknown",
    "host": "",
    "chance": false
+  },
+  "https://allevents.in/osage-beach/pictures-with-santa/200031288692335": {
+   "kind": "unknown",
+   "host": "unknown",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/upcoming_events/off-the-clock-thursday-laroca-club/event_d8439bb5-9b7a-488e-9b45-fc9e21abba25.html": {
+   "kind": "commercial",
+   "host": "La Roca Dance Club",
+   "chance": false
+  },
+  "https://allevents.in/osage-beach/christmas-on-the-blvd/200031288690022": {
+   "kind": "unknown",
+   "host": "unknown",
+   "chance": false
+  },
+  "https://allevents.in/eldon/winter-solstice-celebration/200031286448946": {
+   "kind": "unknown",
+   "host": "unknown",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/upcoming_events/unfiltered-friday-nights-laroca-club/event_38c38e60-0bc1-4fa8-9843-1458587d123d.html": {
+   "kind": "commercial",
+   "host": "La Roca Dance Club",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/holiday-stuffed-animal-sleepover23": {
+   "kind": "gov",
+   "host": "Lebanon-Laclede County Library",
+   "chance": false,
+   "what": "Kids' stuffed animals spend a holiday sleepover at the library",
+   "line": "Drop off the stuffies, pick them up after their big night.",
+   "say": "The Lebanon-Laclede County Library hosts a Holiday Stuffed Animal Sleepover. Drop your kids' stuffed buddies off at the library {when}, and pick them up Saturday after a night of fun."
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1797638400&custom_date_end=1797724740": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1797724800&custom_date_end=1797811140": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1797811200&custom_date_end=1797897540": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17821&custom_date_start=1797667200&custom_date_end=1797681600": {
+   "kind": "unknown",
+   "host": "unknown",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17799&custom_date_start=1797699600&custom_date_end=1797721200": {
+   "kind": "commercial",
+   "host": "BK Games",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/charity/2026-fill-the-ambulance-toy-drive/event_ca55055f-e725-44c0-8111-ccdb2a322dc8.html": {
+   "kind": "dup",
+   "host": "unknown",
+   "chance": false
+  },
+  "https://allevents.in/camdenton/camdenton-laser-robotics-christmas-tree-sale/200031156039247": {
+   "kind": "unknown",
+   "host": "Camdenton LASER Robotics",
+   "chance": false
+  },
+  "https://allevents.in/camdenton/pop-up-vendor-event/200031277972738": {
+   "kind": "unknown",
+   "host": "unknown",
+   "chance": false
+  },
+  "https://allevents.in/bolivar/11th-annual-new-years-day-game/200031280468807": {
+   "kind": "unknown",
+   "host": "unknown",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17975&custom_date_start=1799431200&custom_date_end=1799438400": {
+   "kind": "chance",
+   "host": "unknown",
+   "chance": true
+  },
+  "https://allevents.in/osage-beach/wave-around-the-table-dinner/100002006580214437": {
+   "kind": "unknown",
+   "host": "unknown",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17989&custom_date_start=1800093600&custom_date_end=1800100800": {
+   "kind": "unknown",
+   "host": "unknown",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/its-a-gas-swap-meet2222222222": {
+   "kind": "unknown",
+   "host": "unknown",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=18004": {
+   "kind": "commercial",
+   "host": "Gasconade Hills Resort",
+   "chance": false
+  },
+  "https://allevents.in/lake-ozark/marriage-retreat/200031053407935": {
+   "kind": "unknown",
+   "host": "unknown",
+   "chance": false
   }
  }
 }
