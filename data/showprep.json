@@ -3527,6 +3527,69 @@
    "kind": "unknown",
    "host": "unknown",
    "chance": false
+  },
+  "https://allevents.in/marshfield/camdenton-vs-marshfield-varsity-basketball-live/200031291239616": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/bolivar/santa-and-mrs-claus-are-coming-to-citizens-memorial-hospital/200031293862034": {
+   "kind": "501c3",
+   "host": "Citizens Memorial Hospital District (EIN 431142176)",
+   "chance": false,
+   "what": "Santa and Mrs. Claus visit Citizens Memorial Hospital",
+   "line": "One more chance to get the kids in front of Santa.",
+   "say": "Santa and Mrs. Claus are coming to Citizens Memorial Hospital in Bolivar {when}. It's one more chance to get the kids in front of Santa before Christmas."
+  },
+  "https://allevents.in/camdenton/one-piece-tcg-weekly-tournament/200031288252326": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=18049": {
+   "kind": "commercial",
+   "host": "Get Your Flip On Gymnastics",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=18051": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/osage-beach/ladies-run-group/200031126537834": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/lake-ozark/oil-painting-classes/200031293681139": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://www.visitlebanonmo.org/events/2020/rom-com-trivia-night": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/bolivar/barks-and-beads-a-mardi-gras-gala/200031296067709": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/charity/2027-daybreak-rotary-winterfest/event_7dd042f2-d616-4067-9a70-3532f61f5beb.html": {
+   "kind": "other-nonprofit",
+   "host": "Daybreak Rotary club = 501(c)(4)",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/let-it-snow-ball-father-daughter-dance/200030785416215": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/community-quilt-making-class/100002004865471595": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
   }
  }
 }

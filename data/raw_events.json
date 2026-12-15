@@ -1,117 +1,9 @@
 {
- "collected": "2026-12-14T04:22",
- "errors": {},
+ "collected": "2026-12-15T08:30",
+ "errors": {
+  "city_lebanon": "URLError(TimeoutError('timed out'))"
+ },
  "events": [
-  {
-   "source": "Lake Expo",
-   "title": "Spa Kyoto Fitness @ The Lodge of Four Seasons: PiYo",
-   "date": "2026-12-14",
-   "time": "6:45 am \u2013 7:45 am",
-   "place": "Lodge of Four Seasons",
-   "town": "Lake Ozark",
-   "url": "https://www.lakeexpo.com/calendar/upcoming_events/spa-kyoto-fitness-the-lodge-of-four-seasons-piyo/event_c678fe52-9c27-4b30-8623-c7d9ee77951c.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-12-14-spa-kyoto-fitness-the-lodge-of-four-se"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Kids Half Price at Bridal Cave \u2013 All December!",
-   "date": "2026-12-14",
-   "time": "",
-   "place": "526 Bridal Cave Rd, Camdenton, MO, United States, Missouri 65020",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/kids-half-price-at-bridal-cave-all-december/200031181360407",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-14-kids-half-price-at-bridal-cave-all-dec"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Magic the Gathering - Modern Monday",
-   "date": "2026-12-14",
-   "time": "",
-   "place": "173 South Business 5, Camdenton, MO, United States, Missouri 65020",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/magic-the-gathering-modern-monday/200030771647721",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-14-magic-the-gathering-modern-monday"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Mom\u2019s in Prayer",
-   "date": "2026-12-14",
-   "time": "",
-   "place": "The Funky Buffalo",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/moms-in-prayer/200031275067605",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-14-mom-s-in-prayer"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Ladies Run Group",
-   "date": "2026-12-14",
-   "time": "",
-   "place": "1018 Main St, Osage Beach, MO, United States, Missouri 65065",
-   "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/ladies-run-group/200031126064837",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-14-ladies-run-group"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Mat Pilates",
-   "date": "2026-12-14",
-   "time": "",
-   "place": "Infinity Float Spa",
-   "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/mat-pilates/200031226621847",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-14-mat-pilates"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Estate Planning w/Tia West",
-   "date": "2026-12-14",
-   "time": "",
-   "place": "Best Western Plus Bolivar Hotel & Suites (777 E San Martin St, Bolivar, MO)",
-   "town": "Bolivar",
-   "url": "https://allevents.in/bolivar/estate-planning-w-tia-west/200031124678327",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-14-estate-planning-w-tia-west"
-  },
-  {
-   "source": "AllEvents",
-   "title": "MCT Annual Membership Meeting",
-   "date": "2026-12-14",
-   "time": "",
-   "place": "109 Commercial Street, Marshfield, MO, United States, Missouri 65706",
-   "town": "Marshfield",
-   "url": "https://allevents.in/marshfield/mct-annual-membership-meeting/200031115723716",
-   "desc": "",
-   "verified": false,
-   "id": "alle-2026-12-14-mct-annual-membership-meeting",
-   "why_held": "not a public event (meeting/closure/business)"
-  },
-  {
-   "source": "MaxPreps",
-   "title": "Whitfield vs. Fair Grove boys soccer",
-   "date": "2026-12-14",
-   "time": "",
-   "place": "Fair Grove High School",
-   "town": "Fair Grove",
-   "url": "https://www.maxpreps.com/mo/soccer/match/fair-grove-vs-whitfield-st-louis/11-21-2026/?c=64b96ff7-52bb-4c13-8054-d3b9f1ab6e41",
-   "desc": "",
-   "why": "High school boys soccer. .",
-   "verified": true,
-   "id": "maxp-2026-12-14-whitfield-vs-fair-grove-boys-soccer"
-  },
   {
    "source": "Visit Lebanon",
    "title": "Free Store Ministry Christmas Toy Shopping",
@@ -135,31 +27,6 @@
    "desc": "We are so excited to host Lindsay(Doll Paintz) and Paint and Sip- December- Watercolor Christmas Cards! $45 per person($15 Deposit, $30 the night of) (includes all supplies and 1 beverage, wine, coffee or other).",
    "verified": true,
    "id": "visi-2026-12-15-paint-and-sip"
-  },
-  {
-   "source": "City of Lebanon",
-   "title": "Lebanon-Laclede County Library Board Meeting",
-   "date": "2026-12-15",
-   "time": "",
-   "place": "Lebanon-Laclede County Library",
-   "town": "Lebanon",
-   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=4308",
-   "desc": "",
-   "verified": false,
-   "id": "city-2026-12-15-lebanon-laclede-county-library-board-mee",
-   "why_held": "not a public event (meeting/closure/business)"
-  },
-  {
-   "source": "Visit Pulaski County",
-   "title": "2026 Light Up Pulaski County",
-   "date": "2026-12-15",
-   "time": "12:00am - 11:59pm",
-   "place": "Waynesville-St. Robert Area Chamber of Commerce",
-   "town": "Saint Robert",
-   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1797292800&custom_date_end=1797379140",
-   "desc": "",
-   "verified": true,
-   "id": "visi-2026-12-15-2026-light-up-pulaski-county"
   },
   {
    "source": "Lake Expo",
@@ -235,6 +102,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Kids Half Price at Bridal Cave \u2013 All December!",
+   "date": "2026-12-15",
+   "time": "",
+   "place": "526 Bridal Cave Rd, Camdenton, MO, United States, Missouri 65020",
+   "town": "Camdenton",
+   "url": "https://allevents.in/camdenton/kids-half-price-at-bridal-cave-all-december/200031181360407",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-15-kids-half-price-at-bridal-cave-all-dec"
+  },
+  {
+   "source": "AllEvents",
    "title": "Estate Auction",
    "date": "2026-12-15",
    "time": "",
@@ -283,6 +162,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Camdenton vs. Marshfield | Varsity Basketball Live",
+   "date": "2026-12-15",
+   "time": "",
+   "place": "Marshfield High School",
+   "town": "Marshfield",
+   "url": "https://allevents.in/marshfield/camdenton-vs-marshfield-varsity-basketball-live/200031291239616",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-15-camdenton-vs-marshfield-varsity-baske"
+  },
+  {
+   "source": "AllEvents",
    "title": "Shop til you drop \ud83d\ude18",
    "date": "2026-12-15",
    "time": "",
@@ -292,6 +183,19 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-15-shop-til-you-drop"
+  },
+  {
+   "source": "MaxPreps",
+   "title": "Whitfield vs. Fair Grove boys soccer",
+   "date": "2026-12-15",
+   "time": "",
+   "place": "Fair Grove High School",
+   "town": "Fair Grove",
+   "url": "https://www.maxpreps.com/mo/soccer/match/fair-grove-vs-whitfield-st-louis/11-21-2026/?c=64b96ff7-52bb-4c13-8054-d3b9f1ab6e41",
+   "desc": "",
+   "why": "High school boys soccer. .",
+   "verified": true,
+   "id": "maxp-2026-12-15-whitfield-vs-fair-grove-boys-soccer"
   },
   {
    "source": "Visit Lebanon",
@@ -304,19 +208,6 @@
    "desc": "This program is typically geared towards 2-6 year old's. Wednesdays and Thursdays will cover the same material, but each week will have a different theme. In Storytime, we sing songs, read a few books, make a craft and have snack.",
    "verified": true,
    "id": "visi-2026-12-16-storytime"
-  },
-  {
-   "source": "City of Lebanon",
-   "title": "Board of Public Works",
-   "date": "2026-12-16",
-   "time": "12:00 PM",
-   "place": "",
-   "town": "Lebanon",
-   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=4650",
-   "desc": "",
-   "verified": false,
-   "id": "city-2026-12-16-board-of-public-works",
-   "why_held": "not a public event (meeting/closure/business)"
   },
   {
    "source": "Visit Pulaski County",
@@ -366,6 +257,18 @@
    "desc": "",
    "verified": true,
    "id": "lake-2026-12-16-storytime-at-forget-me-not-horse-rescue"
+  },
+  {
+   "source": "Lake Expo",
+   "title": "Spa Kyoto Fitness @ The Lodge of Four Seasons: PiYo",
+   "date": "2026-12-16",
+   "time": "6:45 am \u2013 7:45 am",
+   "place": "Lodge of Four Seasons",
+   "town": "Lake Ozark",
+   "url": "https://www.lakeexpo.com/calendar/upcoming_events/spa-kyoto-fitness-the-lodge-of-four-seasons-piyo/event_c678fe52-9c27-4b30-8623-c7d9ee77951c.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-12-16-spa-kyoto-fitness-the-lodge-of-four-se"
   },
   {
    "source": "Lake Expo",
@@ -442,6 +345,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Mat Pilates",
+   "date": "2026-12-16",
+   "time": "",
+   "place": "Infinity Float Spa",
+   "town": "Osage Beach",
+   "url": "https://allevents.in/osage-beach/mat-pilates/200031226621847",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-16-mat-pilates"
+  },
+  {
+   "source": "AllEvents",
    "title": "Annual Christmas Caroling with Cheryl Lynn",
    "date": "2026-12-16",
    "time": "",
@@ -463,6 +378,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-16-holiday-doormat-painting"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Santa and Mrs. Claus are coming to Citizens Memorial Hospital!",
+   "date": "2026-12-16",
+   "time": "",
+   "place": "1500 N Oakland Ave, Bolivar, MO, United States, Missouri 65613",
+   "town": "Bolivar",
+   "url": "https://allevents.in/bolivar/santa-and-mrs-claus-are-coming-to-citizens-memorial-hospital/200031293862034",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-16-santa-and-mrs-claus-are-coming-to-citiz"
   },
   {
    "source": "AllEvents",
@@ -535,19 +462,6 @@
    "desc": "It's Jam Night at BTB! Local musicians hanging out and playing together, it's a blast!",
    "verified": true,
    "id": "visi-2026-12-17-rock-the-boat-open-jam-night"
-  },
-  {
-   "source": "City of Lebanon",
-   "title": "Zoning and Planning Commission",
-   "date": "2026-12-17",
-   "time": "6:00 PM",
-   "place": "",
-   "town": "Lebanon",
-   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=4673",
-   "desc": "",
-   "verified": false,
-   "id": "city-2026-12-17-zoning-and-planning-commission",
-   "why_held": "not a public event (meeting/closure/business)"
   },
   {
    "source": "Visit Pulaski County",
@@ -680,6 +594,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-17-ausa-women-s-coffee-camaraderie"
+  },
+  {
+   "source": "AllEvents",
+   "title": "One Piece TCG Weekly Tournament",
+   "date": "2026-12-17",
+   "time": "",
+   "place": "173 South Business 5, Camdenton, MO",
+   "town": "Camdenton",
+   "url": "https://allevents.in/camdenton/one-piece-tcg-weekly-tournament/200031288252326",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-17-one-piece-tcg-weekly-tournament"
   },
   {
    "source": "AllEvents",
@@ -1151,6 +1077,42 @@
   },
   {
    "source": "Visit Pulaski County",
+   "title": "Christmas With GYFO Christmas Party",
+   "date": "2026-12-19",
+   "time": "10:00am - 12:00pm",
+   "place": "Get Your Flip On Gymnastics",
+   "town": "Saint Robert",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=18049",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2026-12-19-christmas-with-gyfo-christmas-party"
+  },
+  {
+   "source": "Visit Pulaski County",
+   "title": "December Storytime and Craft",
+   "date": "2026-12-19",
+   "time": "10:30am - 11:30am",
+   "place": "Tiny Tots Playhouse, LLC",
+   "town": "St. Robert",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=18037",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2026-12-19-december-storytime-and-craft"
+  },
+  {
+   "source": "Visit Pulaski County",
+   "title": "Wreaths Across America 2026",
+   "date": "2026-12-19",
+   "time": "11:00am - 12:00pm",
+   "place": "Missouri Veterans Cemetery - Fort Leonard Wood",
+   "town": "Waynesville",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=18051",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2026-12-19-wreaths-across-america-2026"
+  },
+  {
+   "source": "Visit Pulaski County",
    "title": "Magic the Gathering Casual Commander night",
    "date": "2026-12-19",
    "time": "5:00pm - 11:00pm",
@@ -1208,18 +1170,6 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-19-lebanon-let-s-end-the-year-dancing"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Wreaths Across America 2026",
-   "date": "2026-12-19",
-   "time": "",
-   "place": "25350 Highway H, Waynesville, MO, United States, Missouri 65583",
-   "town": "Waynesville",
-   "url": "https://allevents.in/waynesville/wreaths-across-america-2026/200031079799748",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-19-wreaths-across-america-2026"
   },
   {
    "source": "AllEvents",
@@ -1547,6 +1497,30 @@
   },
   {
    "source": "AllEvents",
+   "title": "Magic the Gathering - Modern Monday",
+   "date": "2026-12-21",
+   "time": "",
+   "place": "173 South Business 5, Camdenton, MO, United States, Missouri 65020",
+   "town": "Camdenton",
+   "url": "https://allevents.in/camdenton/magic-the-gathering-modern-monday/200030771647721",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-21-magic-the-gathering-modern-monday"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Ladies Run Group",
+   "date": "2026-12-21",
+   "time": "",
+   "place": "1018 Main St, Osage Beach, MO, United States, Missouri 65065",
+   "town": "Osage Beach",
+   "url": "https://allevents.in/osage-beach/ladies-run-group/200031126537834",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-21-ladies-run-group"
+  },
+  {
+   "source": "AllEvents",
    "title": "The Encore Lakeside Grill & Sky Bar's Chiefs Watch Party",
    "date": "2026-12-21",
    "time": "",
@@ -1580,6 +1554,18 @@
    "desc": "Homeschool Art Classes at the Lebanon Art Guild offer hands-on art education for kids and teens ages 5\u201317. Classes meet on the second and fourth Tuesdays..",
    "verified": true,
    "id": "visi-2026-12-22-home-school-art-classes"
+  },
+  {
+   "source": "Visit Pulaski County",
+   "title": "2026 Light Up Pulaski County",
+   "date": "2026-12-22",
+   "time": "12:00am - 11:59pm",
+   "place": "Waynesville-St. Robert Area Chamber of Commerce",
+   "town": "Saint Robert",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1797897600&custom_date_end=1797983940",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2026-12-22-2026-light-up-pulaski-county"
   },
   {
    "source": "AllEvents",
@@ -1616,19 +1602,6 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-23-wednesday-morning-story-time-december"
-  },
-  {
-   "source": "City of Lebanon",
-   "title": "Lebanon City Council Meeting",
-   "date": "2026-12-24",
-   "time": "",
-   "place": "Stanley H. Allen Council Chambers",
-   "town": "Lebanon",
-   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=3531",
-   "desc": "",
-   "verified": false,
-   "why_held": "link failed: <HTTPError 404: 'Not Found'>",
-   "id": "city-2026-12-24-lebanon-city-council-meeting"
   },
   {
    "source": "AllEvents",
@@ -1801,7 +1774,7 @@
   },
   {
    "source": "Lake Expo",
-   "title": "Live Music & Entertainment at Lake of the Ozarks The Encore - Live Music by Gracia",
+   "title": "The Encore - Live Music by Gracia",
    "date": "2026-12-31",
    "time": "5:00 pm \u2013 8:00 pm",
    "place": "The Encore Lakeside Grill & Sky Bar",
@@ -1809,7 +1782,7 @@
    "url": "https://www.lakeexpo.com/calendar/live_entertainment/the-encore---live-music-by-gracia/event_805b0636-7312-4ddc-9960-1cdd8e23c17c.html",
    "desc": "",
    "verified": true,
-   "id": "lake-2026-12-31-live-music-entertainment-at-lake-of-th"
+   "id": "lake-2026-12-31-the-encore-live-music-by-gracia"
   },
   {
    "source": "Lake Expo",
@@ -1966,6 +1939,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2027-01-01-10-mile-swim-challenge-begins"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Oil Painting Classes",
+   "date": "2027-01-01",
+   "time": "",
+   "place": "38 Crow Rd, Lake Ozark, MO 65049, United States",
+   "town": "Lake Ozark",
+   "url": "https://allevents.in/lake-ozark/oil-painting-classes/200031293681139",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2027-01-01-oil-painting-classes"
   },
   {
    "source": "AllEvents",
@@ -2222,19 +2207,6 @@
    "id": "alle-2027-01-12-january-blood-drive-dctc-bhs"
   },
   {
-   "source": "City of Lebanon",
-   "title": "Lebanon Park Board",
-   "date": "2027-01-13",
-   "time": "12:00 PM",
-   "place": "Stanley H. Allen Council Chambers",
-   "town": "Lebanon",
-   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=4000",
-   "desc": "",
-   "verified": false,
-   "id": "city-2027-01-13-lebanon-park-board",
-   "why_held": "not a public event (meeting/closure/business)"
-  },
-  {
    "source": "Waynesville-St. Robert Chamber",
    "title": "January 2027 Luncheon",
    "date": "2027-01-13",
@@ -2244,20 +2216,7 @@
    "url": "https://waynesville-strobertchamber.glueup.com/event/203385",
    "desc": "",
    "verified": false,
-   "why_held": "link failed: <HTTPError 403: 'Forbidden'>",
-   "id": "wayn-2027-01-13-january-2027-luncheon"
-  },
-  {
-   "source": "City of Lebanon",
-   "title": "Board of Adjustment",
-   "date": "2027-01-14",
-   "time": "5:30 PM",
-   "place": "",
-   "town": "Lebanon",
-   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=4544",
-   "desc": "",
-   "verified": false,
-   "id": "city-2027-01-14-board-of-adjustment",
+   "id": "wayn-2027-01-13-january-2027-luncheon",
    "why_held": "not a public event (meeting/closure/business)"
   },
   {
@@ -2395,19 +2354,6 @@
    "id": "alle-2027-01-24-road-to-nationals-2027"
   },
   {
-   "source": "City of Lebanon",
-   "title": "Lebanon City Council Work Session",
-   "date": "2027-01-25",
-   "time": "6:00 PM",
-   "place": "Stanley H. Allen Council Chambers",
-   "town": "Lebanon",
-   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=4156",
-   "desc": "",
-   "verified": false,
-   "id": "city-2027-01-25-lebanon-city-council-work-session",
-   "why_held": "not a public event (meeting/closure/business)"
-  },
-  {
    "source": "AllEvents",
    "title": "Wednesday Morning Story Time - January 27th",
    "date": "2027-01-27",
@@ -2430,6 +2376,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2027-02-01-hermes-and-herea"
+  },
+  {
+   "source": "Visit Lebanon",
+   "title": "Rom-Com Trivia Night",
+   "date": "2027-02-04",
+   "time": "5:30 PM",
+   "place": "The State Room Parlor",
+   "town": "Lebanon",
+   "url": "https://www.visitlebanonmo.org/events/2020/rom-com-trivia-night",
+   "desc": "Join us for a night celebrating the classic romantic comedies we know and love. This trivia night is for the hopeless romantics, comedy lovers, and movie buffs alike. Tickets Required.",
+   "verified": true,
+   "id": "visi-2027-02-04-rom-com-trivia-night"
   },
   {
    "source": "Lake Expo",
@@ -2456,6 +2414,18 @@
    "id": "alle-2027-02-06-sweet-heat-competition"
   },
   {
+   "source": "AllEvents",
+   "title": "Barks & Beads | A Mardi Gras Gala",
+   "date": "2027-02-06",
+   "time": "",
+   "place": "The Bello Venue",
+   "town": "Bolivar",
+   "url": "https://allevents.in/bolivar/barks-and-beads-a-mardi-gras-gala/200031296067709",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2027-02-06-barks-beads-a-mardi-gras-gala"
+  },
+  {
    "source": "Visit Lebanon",
    "title": "LCA Presents : Todd Oliver",
    "date": "2027-02-08",
@@ -2477,8 +2447,8 @@
    "url": "https://waynesville-strobertchamber.glueup.com/event/203407",
    "desc": "",
    "verified": false,
-   "why_held": "link failed: <HTTPError 403: 'Forbidden'>",
-   "id": "wayn-2027-02-10-february-2027-luncheon"
+   "id": "wayn-2027-02-10-february-2027-luncheon",
+   "why_held": "not a public event (meeting/closure/business)"
   },
   {
    "source": "Visit Lebanon",
@@ -2506,6 +2476,19 @@
   },
   {
    "source": "AllEvents",
+   "title": "Men's Ministry Meeting",
+   "date": "2027-02-12",
+   "time": "",
+   "place": "801 U.S. Rt. 66 W, Waynesville, MO, United States, Missouri 65583",
+   "town": "Waynesville",
+   "url": "https://allevents.in/waynesville/mens-ministry-meeting/200031296409653",
+   "desc": "",
+   "verified": false,
+   "id": "alle-2027-02-12-men-s-ministry-meeting",
+   "why_held": "not a public event (meeting/closure/business)"
+  },
+  {
+   "source": "AllEvents",
    "title": "Marriage Retreat",
    "date": "2027-02-12",
    "time": "",
@@ -2515,6 +2498,66 @@
    "desc": "",
    "verified": true,
    "id": "alle-2027-02-12-marriage-retreat"
+  },
+  {
+   "source": "Visit Lebanon",
+   "title": "Market Steer Weigh-In",
+   "date": "2027-02-13",
+   "time": "8:00 AM - 12:00 PM",
+   "place": "Lebanon Fairgrounds",
+   "town": "Lebanon",
+   "url": "https://www.visitlebanonmo.org/events/2020/market-steer-weigh-in22",
+   "desc": "More details coming soon.",
+   "verified": true,
+   "id": "visi-2027-02-13-market-steer-weigh-in"
+  },
+  {
+   "source": "Lake Expo",
+   "title": "2027 Daybreak Rotary Winterfest",
+   "date": "2027-02-13",
+   "time": "5:30 pm",
+   "place": "",
+   "town": "Lake Area",
+   "url": "https://www.lakeexpo.com/calendar/charity/2027-daybreak-rotary-winterfest/event_7dd042f2-d616-4067-9a70-3532f61f5beb.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2027-02-13-2027-daybreak-rotary-winterfest"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Let It Snow Ball - Father Daughter Dance",
+   "date": "2027-02-13",
+   "time": "",
+   "place": "Catholic Church Family Center 345 Grand Ave. Lebanon, MO 65536",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/let-it-snow-ball-father-daughter-dance/200030785416215",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2027-02-13-let-it-snow-ball-father-daughter-dance"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Community Quilt Making Class",
+   "date": "2027-02-13",
+   "time": "",
+   "place": "The Church of Jesus Christ of Latter-day Saints",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/community-quilt-making-class/100002004865471595",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2027-02-13-community-quilt-making-class"
+  },
+  {
+   "source": "AllEvents",
+   "title": "SCMO Area Worthy Derby",
+   "date": "2027-02-13",
+   "time": "",
+   "place": "Eldon First Church of the Nazarene",
+   "town": "Eldon",
+   "url": "https://allevents.in/eldon/scmo-area-worthy-derby/200031055482019",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2027-02-13-scmo-area-worthy-derby"
   }
  ]
 }
