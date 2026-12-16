@@ -3590,6 +3590,114 @@
    "kind": "unknown",
    "host": "",
    "chance": false
+  },
+  "https://allevents.in/waynesville/santa-claus-is-coming-to-the-waynesville-library/200031302043616": {
+   "kind": "gov",
+   "host": "Waynesville library",
+   "chance": false,
+   "what": "Santa visits the Waynesville library",
+   "line": "Bring the kids to see Santa at the library.",
+   "say": "Santa Claus is coming to the Waynesville library {when}. Bring the kids to see him."
+  },
+  "https://allevents.in/fort-leonard-wood/storytime-at-bruce-c-clarke-library-flw/200031301737341": {
+   "kind": "gov",
+   "host": "Bruce C. Clarke Library, Fort Leonard Wood",
+   "chance": false,
+   "what": "Storytime at the Bruce C. Clarke Library",
+   "line": "An easy outing with the little ones.",
+   "say": "The Bruce C. Clarke Library on Fort Leonard Wood hosts storytime {when}. An easy outing with the little ones."
+  },
+  "https://allevents.in/eldon/ema-christmas-cantata/200031300485325": {
+   "kind": "unknown",
+   "host": "EMA, a group of churches; full name not given",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/bolivar/poll-tournament/200031298955214": {
+   "kind": "commercial",
+   "host": "Boone's Barbecue Barn",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=18054": {
+   "kind": "501c3",
+   "host": "Crocker First Baptist Church",
+   "chance": false,
+   "what": "Free community Christmas dinner at Crocker First Baptist Church",
+   "line": "Share a free Christmas meal with the neighbors.",
+   "say": "Crocker First Baptist Church puts on its first annual free community Christmas dinner {when}, at the church in Crocker. Everybody's welcome, so come share a meal with the neighbors."
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1797984000&custom_date_end=1798070340": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17799&custom_date_start=1798045200&custom_date_end=1798066800": {
+   "kind": "commercial",
+   "host": "BK Games",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=18053": {
+   "kind": "commercial",
+   "host": "O.B.S.",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/lake-ozark/nye-dinner-htoads/200031300495328": {
+   "kind": "commercial",
+   "host": "H.Toad's",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/eldon/night-3-winter-perk-up-trivia-series/200031300484916": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/buffalo/buffalo-ffa-alumni-singo/200031303537513": {
+   "kind": "chance",
+   "host": "Buffalo FFA Alumni",
+   "chance": true,
+   "what": "",
+   "line": ""
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=18052": {
+   "kind": "commercial",
+   "host": "O.B.S.",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/waynesville/raccoon-hides-first-steps-in-hair-on-tanning/200031303100557": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/waynesville/evan-egerer-waynesville-mo/200031302753250": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://www.visitlebanonmo.org/events/2020/let-it-snow-ball-father-daughter-dance2222": {
+   "kind": "dup",
+   "host": "same as allevents let-it-snow-ball",
+   "chance": false,
+   "what": "",
+   "line": ""
   }
  }
 }
