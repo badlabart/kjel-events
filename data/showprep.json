@@ -3698,6 +3698,46 @@
    "chance": false,
    "what": "",
    "line": ""
+  },
+  "https://allevents.in/osage-beach/one-more-shot-live-at-double-ds-roadhouse/200031307852258": {
+   "kind": "commercial",
+   "host": "Double D’s Roadhouse",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/visit-with-santa-martins/200031307837817": {
+   "kind": "unknown",
+   "host": "Martin’s (not verified)",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1798070400&custom_date_end=1798156740": {
+   "kind": "other-nonprofit",
+   "host": "Waynesville-St. Robert Area Chamber of Commerce",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17779&custom_date_start=1798135200&custom_date_end=1798075800": {
+   "kind": "commercial",
+   "host": "Club Rodeo Midway",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/technique-layout-class-15/200031309416106": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/little-golden-book-build-a-book/200031309417219": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/valentines-day-dinner-the-encore/event_17188114-f880-4026-a212-44fc688130ca.html": {
+   "kind": "commercial",
+   "host": "The Encore Lakeside Grill & Sky Bar",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/super-bowl-watch-party-the-encore/event_bfdbc73e-b922-410d-aa15-d6a46b49fd92.html": {
+   "kind": "commercial",
+   "host": "The Encore Lakeside Grill & Sky Bar",
+   "chance": false
   }
  }
 }

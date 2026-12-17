@@ -1,33 +1,38 @@
-# Held back — 2026-12-16T06:19
+# Held back — 2026-12-17T04:18
 
-58 events not on the board.
+62 events not on the board.
 
 - 2027-01-13 · January 2027 Luncheon · Waynesville · link failed: <HTTPError 403: 'Forbidden'> · https://waynesville-strobertchamber.glueup.com/event/203385
 - 2027-02-10 · February 2027 Luncheon · Waynesville · link failed: <HTTPError 403: 'Forbidden'> · https://waynesville-strobertchamber.glueup.com/event/203407
-- 2026-12-16 · Pulaski County Tourism Board Meeting · St Robert · not a public event (meeting/closure/business) · https://visitpulaskicounty.org/calendar-of-events/?event=18048
-- 2026-12-16 · Quarterly Community Meeting · Waynesville · not a public event (meeting/closure/business) · https://allevents.in/waynesville/quarterly-community-meeting/200031212379936
+- 2026-12-24 · Lebanon City Council Meeting · Lebanon · link failed: <HTTPError 404: 'Not Found'> · https://www.lebanonmissouri.org/calendar.aspx?EID=3531
+- 2027-01-24 · Road to Nationals 2027 · Lebanon · link failed: <HTTPError 429: 'Too Many Requests'> · https://allevents.in/lebanon/road-to-nationals-2027/200031100274110
+- 2027-01-27 · Wednesday Morning Story Time - January 27th · Eldon · link failed: <HTTPError 429: 'Too Many Requests'> · https://allevents.in/eldon/wednesday-morning-story-time-january-27th/200031242358101
+- 2026-12-17 · Zoning and Planning Commission · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4673
 - 2026-12-30 · December DIVAS Meeting · Buffalo · not a public event (meeting/closure/business) · https://allevents.in/buffalo/december-divas-meeting/200031228091533
 - 2027-01-05 · Falcon Floor Covering Ribbon Cutting · Lebanon · not a public event (meeting/closure/business) · https://allevents.in/lebanon/falcon-floor-covering-ribbon-cutting/200031252348402
+- 2027-01-06 · Board of Public Works · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4712
 - 2027-01-07 · January 2027 Master Gardener Club Meeting · Waynesville · not a public event (meeting/closure/business) · https://allevents.in/waynesville/january-2027-master-gardener-club-meeting/200030995944634
+- 2027-01-13 · Lebanon Park Board · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4000
+- 2027-01-14 · Board of Adjustment · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4544
 - 2027-01-15 · Digital Silver Ribbon Cutting · Lebanon · not a public event (meeting/closure/business) · https://allevents.in/lebanon/digital-silver-ribbon-cutting/200031212293324
 - 2027-01-16 · Lebanon-Laclede County Route 66 Society Annual Meeting & Wall of Fame Induction · Lebanon · not a public event (meeting/closure/business) · https://www.visitlebanonmo.org/events/2020/lebanon-laclede-county-route-66-society-annual-meeting22
+- 2027-01-19 · Lebanon-Laclede County Library Board Meeting · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4309
+- 2027-01-25 · Lebanon City Council Work Session · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4156
 - 2027-02-12 · Men's Ministry Meeting · Waynesville · not a public event (meeting/closure/business) · https://allevents.in/waynesville/mens-ministry-meeting/200031296409653
 - 2026-12-17 · Operation Holiday Joy · Waynesville · skipped: assistance program at health center · https://allevents.in/waynesville/operation-holiday-joy/200031196059614
-- 2026-12-16 · AUSA Boots & Brew · Fort Leonard Wood · skipped: association networking · https://allevents.in/fort-leonard-wood/ausa-boots-and-brew/200031079615809
 - 2026-12-17 · AUSA Women's Coffee & Camaraderie · Waynesville · skipped: association networking · https://allevents.in/waynesville/ausa-womens-coffee-and-camaraderie/200030995944735
 - 2026-12-19 · H. Toad's Bloody Mary Bar · Lake Ozark · skipped: bar drink promo · https://www.lakeexpo.com/calendar/upcoming_events/h-toads-bloody-mary-bar/event_93d6b542-e603-11e9-aa93-c35377b3cb22.html
-- 2026-12-16 · Purcell Tires and Service for The 90's Throwback Giveaway! · Osage Beach · skipped: business giveaway promo · https://allevents.in/osage-beach/purcell-tires-and-service-for-the-90s-throwback-giveaway/200030987752707
-- 2026-12-16 · Hill Bolivar Christmas Caroling · Bolivar · skipped: church ministry · https://allevents.in/bolivar/hill-bolivar-christmas-caroling/200031026902459
 - 2026-12-20 · Church Family Christmas Outing · Osage Beach · skipped: church outing · https://allevents.in/osage-beach/church-family-christmas-outing/200031016369837
 - 2026-12-17 · Christmas Remembrance Service · Lake Area · skipped: church service · https://www.lakeexpo.com/calendar/family_friendly/christmas-remembrance-service/event_a366a04c-5b3c-4cda-823f-a736067dbde9.html
 - 2026-12-24 · Christmas Eve Communion · Camdenton · skipped: church service · https://allevents.in/camdenton/christmas-eve-communion/200030953156806
 - 2026-12-24 · Christmas Eve Candlelight Service · Osage Beach · skipped: church service · https://allevents.in/osage-beach/christmas-eve-candlelight-service/200031188855340
+- 2026-12-24 · Christmas Eve Candlelight Service · Bolivar · skipped: church service · https://allevents.in/bolivar/christmas-eve-candlelight-service/200031124678428
+- 2026-12-24 · Christmas Eve Candlelight Service · Marshfield · skipped: church service · https://allevents.in/marshfield/christmas-eve-candlelight-service/200031069446359
 - 2026-12-24 · Oh Holy Night: Christmas Eve Service · Marshfield · skipped: church service · https://allevents.in/marshfield/oh-holy-night-christmas-eve-service/200031122864336
 - 2027-01-03 · Healing Services At New Revival Center · Versailles · skipped: church service · https://www.lakeexpo.com/calendar/upcoming_events/healing-services-at-new-revival-center/event_8f48e364-1da5-11e9-8348-670f6b36762e.html
 - 2027-01-15 · Reset & Renew Yoga Retreat 2027 · Lake Ozark · skipped: duplicate · https://allevents.in/lake-ozark/reset-and-renew-yoga-retreat-2027/200031219487937
 - 2027-01-14 · The Old Home Place presents HumbleTown · Buffalo · skipped: event type unclear · https://allevents.in/buffalo/the-old-home-place-presents-humbletown/200031077348431
 - 2027-02-13 · SCMO Area Worthy Derby · Eldon · skipped: event type unclear · https://allevents.in/eldon/scmo-area-worthy-derby/200031055482019
-- 2026-12-16 · Special Edition Food Pantry: Holiday Basket Pick Up · Fort Leonard Wood · skipped: food pantry pickup, not a public event · https://allevents.in/fort-leonard-wood/special-edition-food-pantry-holiday-basket-pick-up/200031196055654
 - 2027-01-08 · Mobile Food Pantry · Osage Beach · skipped: food pantry service · https://www.lakeexpo.com/calendar/upcoming_events/mobile-food-pantry/event_44411fc8-2d7e-11ea-9f30-db5881d0d62f.html
 - 2027-01-08 · Missouri Cattle Industry Convention · Osage Beach · skipped: industry convention · https://allevents.in/osage-beach/missouri-cattle-industry-convention/200030841683027
 - 2027-01-11 · Open House · Osage Beach · skipped: listing does not say what the event is · https://allevents.in/osage-beach/open-house/200031016371512
@@ -47,16 +52,15 @@
 - 2027-01-08 · New Beginnings Retreat · Osage Beach · skipped: retreat, not a drop-in public event · https://allevents.in/osage-beach/new-beginnings-retreat/200031009673756
 - 2027-01-08 · The Envision Retreat 2027 · Lake Ozark · skipped: retreat, not a drop-in public event · https://allevents.in/lake-ozark/the-envision-retreat-2027/200030817191403
 - 2027-01-16 · Shooting Sports Safety · Marshfield · skipped: safety training at a church · https://allevents.in/marshfield/shooting-sports-safety/200031100453037
-- 2026-12-17 · 2026 Light Up Pulaski County · Saint Robert · skipped: same event listed again · https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1797465600&custom_date_end=1797551940
 - 2026-12-18 · 2026 Light Up Pulaski County · Saint Robert · skipped: same event listed again · https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1797552000&custom_date_end=1797638340
 - 2026-12-19 · 2026 Light Up Pulaski County · Saint Robert · skipped: same event listed again · https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1797638400&custom_date_end=1797724740
 - 2026-12-20 · 2026 Light Up Pulaski County · Saint Robert · skipped: same event listed again · https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1797724800&custom_date_end=1797811140
 - 2026-12-21 · 2026 Light Up Pulaski County · Saint Robert · skipped: same event listed again · https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1797811200&custom_date_end=1797897540
 - 2026-12-22 · 2026 Light Up Pulaski County · Saint Robert · skipped: same event listed again · https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1797897600&custom_date_end=1797983940
 - 2026-12-23 · 2026 Light Up Pulaski County · Saint Robert · skipped: same event listed again · https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1797984000&custom_date_end=1798070340
+- 2026-12-24 · 2026 Light Up Pulaski County · Saint Robert · skipped: same event listed again · https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1798070400&custom_date_end=1798156740
 - 2027-01-09 · Learn to Swim - January · Fort Leonard Wood · skipped: swim lesson program · https://allevents.in/fort-leonard-wood/learn-to-swim-january/200031264707835
 - 2027-01-11 · Offseason Track Practice! · Lebanon · skipped: team practice · https://allevents.in/lebanon/offseason-track-practice/200031212291919
-- 2026-12-16 · Kids Half Price at Bridal Cave – All December! · Camdenton · skipped: ticket promotion · https://allevents.in/camdenton/kids-half-price-at-bridal-cave-all-december/200031181360407
 - 2026-12-17 · Christmas Toy Shopping 2026 - Day 2 · Lebanon · skipped: toy program, not a public outing · https://allevents.in/lebanon/christmas-toy-shopping-2026-day-2/200031184982633
 - 2026-12-18 · CPR & First Aid · Fort Leonard Wood · skipped: training · https://visitpulaskicounty.org/calendar-of-events/?event=17992&custom_date_start=1797588000&custom_date_end=1797595200
 - 2026-12-23 · Adopt-A-Family Wrapping Party · Saint Robert · skipped: volunteer gift wrapping · https://visitpulaskicounty.org/calendar-of-events/?event=18047
