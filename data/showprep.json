@@ -3738,6 +3738,36 @@
    "kind": "commercial",
    "host": "The Encore Lakeside Grill & Sky Bar",
    "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1798156800&custom_date_end=1798243140": {
+   "kind": "unknown",
+   "host": "listing names no host (Chamber is the venue)",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/upcoming_events/the-secret-midnight-soir-e---new-years-eve-at-la-roca-club/event_045430df-b191-4fb1-ac9b-ed8d9b664af8.html": {
+   "kind": "commercial",
+   "host": "La Roca Dance Club",
+   "chance": false
+  },
+  "https://allevents.in/waynesville/december-book-club-at-plants-and-pages/200031319437808": {
+   "kind": "commercial",
+   "host": "Plants and Pages",
+   "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17941": {
+   "kind": "commercial",
+   "host": "Olde Oak Station Event Venue",
+   "chance": true
+  },
+  "https://www.lakeexpo.com/calendar/big-game-watch-party-the-encore/event_bfdbc73e-b922-410d-aa15-d6a46b49fd92.html": {
+   "kind": "commercial",
+   "host": "The Encore Lakeside Grill & Sky Bar",
+   "chance": false
+  },
+  "https://allevents.in/waynesville/tri-town-sports-youth-night-the-waynesville-tigers/200031301533637": {
+   "kind": "unknown",
+   "host": "Tri-Town Sports (not confirmed)",
+   "chance": false
   }
  }
 }

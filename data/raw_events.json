@@ -1,345 +1,7 @@
 {
- "collected": "2026-12-17T04:18",
+ "collected": "2026-12-18T10:08",
  "errors": {},
  "events": [
-  {
-   "source": "Visit Lebanon",
-   "title": "Free Store Ministry Christmas Toy Shopping",
-   "date": "2026-12-17",
-   "time": "9:00 AM - 7:00 PM",
-   "place": "Mills Center",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/free-store-ministry-christmas-toy-shopping2",
-   "desc": "Free Store Ministry hosts a Christmas toy shopping event where registered families can select gifts for children ages birth through 18.",
-   "verified": true,
-   "id": "visi-2026-12-17-free-store-ministry-christmas-toy-shoppi"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Storytime",
-   "date": "2026-12-17",
-   "time": "10:00 AM - 11:00 AM",
-   "place": "Lebanon-Laclede County Library",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/storytime5232542223232432223223223",
-   "desc": "This program is typically geared towards 2-6 year old's. Wednesdays and Thursdays will cover the same material, but each week will have a different theme. In Storytime, we sing songs, read a few books, make a craft and have snack.",
-   "verified": true,
-   "id": "visi-2026-12-17-storytime"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Family Night Out",
-   "date": "2026-12-17",
-   "time": "5:00 PM - 7:00 PM",
-   "place": "Carmen's Market Cafe",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/family-night-out",
-   "desc": "",
-   "verified": true,
-   "id": "visi-2026-12-17-family-night-out"
-  },
-  {
-   "source": "Visit Lebanon",
-   "title": "Rock the Boat- Open Jam Night",
-   "date": "2026-12-17",
-   "time": "6:00 PM - 8:00 PM",
-   "place": "Boat Town Brewing",
-   "town": "Lebanon",
-   "url": "https://www.visitlebanonmo.org/events/2020/rock-the-boat-jam-night2222222222222",
-   "desc": "It's Jam Night at BTB! Local musicians hanging out and playing together, it's a blast!",
-   "verified": true,
-   "id": "visi-2026-12-17-rock-the-boat-open-jam-night"
-  },
-  {
-   "source": "City of Lebanon",
-   "title": "Zoning and Planning Commission",
-   "date": "2026-12-17",
-   "time": "6:00 PM",
-   "place": "",
-   "town": "Lebanon",
-   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=4673",
-   "desc": "",
-   "verified": false,
-   "id": "city-2026-12-17-zoning-and-planning-commission",
-   "why_held": "not a public event (meeting/closure/business)"
-  },
-  {
-   "source": "Visit Pulaski County",
-   "title": "Music Bingo @ Olde Oak Station Event Venue",
-   "date": "2026-12-17",
-   "time": "6:00pm - 9:00pm",
-   "place": "Olde Oak Station Event Venue",
-   "town": "Dixon",
-   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17939&custom_date_start=1797530400&custom_date_end=1797541200",
-   "desc": "",
-   "verified": true,
-   "id": "visi-2026-12-17-music-bingo-olde-oak-station-event-ven"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "3rd Annual Santa at Osage Beach City Hall",
-   "date": "2026-12-17",
-   "time": "5:00 pm",
-   "place": "Osage Beach City Hall",
-   "town": "Osage Beach",
-   "url": "https://www.lakeexpo.com/calendar/family_friendly/3rd-annual-santa-at-osage-beach-city-hall/event_9dba5a8c-1772-428f-8c51-1c1cd399a6ae.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-12-17-3rd-annual-santa-at-osage-beach-city-hal"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "Christmas Remembrance Service",
-   "date": "2026-12-17",
-   "time": "6:00 pm",
-   "place": "",
-   "town": "Lake Area",
-   "url": "https://www.lakeexpo.com/calendar/family_friendly/christmas-remembrance-service/event_a366a04c-5b3c-4cda-823f-a736067dbde9.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-12-17-christmas-remembrance-service"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "Off the Clock Thursday @ LaRoca Club",
-   "date": "2026-12-17",
-   "time": "5:30 pm",
-   "place": "La Roca Dance Club",
-   "town": "Osage Beach",
-   "url": "https://www.lakeexpo.com/calendar/upcoming_events/off-the-clock-thursday-laroca-club/event_d8439bb5-9b7a-488e-9b45-fc9e21abba25.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-12-17-off-the-clock-thursday-laroca-club"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "Spools & Needles Group",
-   "date": "2026-12-17",
-   "time": "10:00 am \u2013 2:00 pm",
-   "place": "Camden County Museum",
-   "town": "Linn Creek",
-   "url": "https://www.lakeexpo.com/calendar/upcoming_events/spools-needles-group/event_98f5157c-d7a0-11e8-ab79-f773550c4324.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-12-17-spools-needles-group"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Christmas Toy Shopping 2026 - Day 2",
-   "date": "2026-12-17",
-   "time": "",
-   "place": "Mills Center, 650 Mills Dr, Lebanon, MO 65536",
-   "town": "Lebanon",
-   "url": "https://allevents.in/lebanon/christmas-toy-shopping-2026-day-2/200031184982633",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-17-christmas-toy-shopping-2026-day-2"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Blood Drive",
-   "date": "2026-12-17",
-   "time": "",
-   "place": "100 Hospital Drive, Lebanon, MO 65536",
-   "town": "Lebanon",
-   "url": "https://allevents.in/lebanon/blood-drive/200031248269830",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-17-blood-drive"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Operation Holiday Joy",
-   "date": "2026-12-17",
-   "time": "",
-   "place": "Pulaski County Health Center",
-   "town": "Waynesville",
-   "url": "https://allevents.in/waynesville/operation-holiday-joy/200031196059614",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-17-operation-holiday-joy"
-  },
-  {
-   "source": "AllEvents",
-   "title": "AUSA Women's Coffee & Camaraderie",
-   "date": "2026-12-17",
-   "time": "",
-   "place": "1401 Ousley Rd, Waynesville, MO 65583-3536, United States",
-   "town": "Waynesville",
-   "url": "https://allevents.in/waynesville/ausa-womens-coffee-and-camaraderie/200030995944735",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-17-ausa-women-s-coffee-camaraderie"
-  },
-  {
-   "source": "AllEvents",
-   "title": "One Piece TCG Weekly Tournament",
-   "date": "2026-12-17",
-   "time": "",
-   "place": "173 South Business 5, Camdenton, MO",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/one-piece-tcg-weekly-tournament/200031288252326",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-17-one-piece-tcg-weekly-tournament"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Gundam TCG Learn & Play",
-   "date": "2026-12-17",
-   "time": "",
-   "place": "173 South Business 5, Camdenton, MO, United States, Missouri 65020",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/gundam-tcg-learn-and-play/200031036249254",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-17-gundam-tcg-learn-play"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Holiday Lights at Osage Beach City Park",
-   "date": "2026-12-17",
-   "time": "",
-   "place": "Osage Beach City Park",
-   "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/holiday-lights-at-osage-beach-city-park/200030999434704",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-17-holiday-lights-at-osage-beach-city-park"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Christmas on the BLVD",
-   "date": "2026-12-17",
-   "time": "",
-   "place": "4655 Osage Beach pkwy Ste A, Osage Beach, MO",
-   "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/christmas-on-the-blvd/200031288690022",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-17-christmas-on-the-blvd"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Death Cafe",
-   "date": "2026-12-17",
-   "time": "",
-   "place": "Dierbergs-Osage Beach",
-   "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/death-cafe/200031124645422",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-17-death-cafe"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Holiday Cake Decorating Class",
-   "date": "2026-12-17",
-   "time": "",
-   "place": "Brew Brothers Coffee",
-   "town": "Eldon",
-   "url": "https://allevents.in/eldon/holiday-cake-decorating-class/200031161885447",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-17-holiday-cake-decorating-class"
-  },
-  {
-   "source": "AllEvents",
-   "title": "EMA CHRISTMAS CANTATA",
-   "date": "2026-12-17",
-   "time": "",
-   "place": "Sacred Heart Catholic Church",
-   "town": "Eldon",
-   "url": "https://allevents.in/eldon/ema-christmas-cantata/200031300485325",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-17-ema-christmas-cantata"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Winter Solstice Celebration",
-   "date": "2026-12-17",
-   "time": "",
-   "place": "11 S Maple Street , Eldon, MO, United States, Missouri 65026",
-   "town": "Eldon",
-   "url": "https://allevents.in/eldon/winter-solstice-celebration/200031286448946",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-17-winter-solstice-celebration"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Poll Tournament",
-   "date": "2026-12-17",
-   "time": "",
-   "place": "5260 S Scenic Ave, Bolivar, MO",
-   "town": "Bolivar",
-   "url": "https://allevents.in/bolivar/poll-tournament/200031298955214",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-17-poll-tournament"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Bolivar Community Blood Drive",
-   "date": "2026-12-17",
-   "time": "",
-   "place": "1220 S Springfield Ave, Bolivar, MO 65613-2514, United States",
-   "town": "Bolivar",
-   "url": "https://allevents.in/bolivar/bolivar-community-blood-drive/200031009750914",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-17-bolivar-community-blood-drive"
-  },
-  {
-   "source": "AllEvents",
-   "title": "\u2694\ufe0f Iron Sharpens Iron \u2014 Men\u2019s Bible Fellowship",
-   "date": "2026-12-17",
-   "time": "",
-   "place": "1300 East 466th Road, Bolivar, MO, United States, Missouri 65613",
-   "town": "Bolivar",
-   "url": "https://allevents.in/bolivar/iron-sharpens-iron-mens-bible-fellowship/200031044814003",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-17-iron-sharpens-iron-men-s-bible-fell"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Marshfield Community Blood Drive",
-   "date": "2026-12-17",
-   "time": "",
-   "place": "427 W Washington St, Marshfield, MO 65706-1648, United States",
-   "town": "Marshfield",
-   "url": "https://allevents.in/marshfield/marshfield-community-blood-drive/200031004452648",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-17-marshfield-community-blood-drive"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Bulbs A'Glow: A Resist Technique Study",
-   "date": "2026-12-17",
-   "time": "",
-   "place": "408 S Olive St, Marshfield, MO 65706-2067, United States",
-   "town": "Marshfield",
-   "url": "https://allevents.in/marshfield/bulbs-aglow-a-resist-technique-study/200031201567809",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-17-bulbs-a-glow-a-resist-technique-study"
-  },
-  {
-   "source": "MaxPreps",
-   "title": "Whitfield vs. Fair Grove boys soccer",
-   "date": "2026-12-17",
-   "time": "",
-   "place": "Fair Grove High School",
-   "town": "Fair Grove",
-   "url": "https://www.maxpreps.com/mo/soccer/match/fair-grove-vs-whitfield-st-louis/11-21-2026/?c=64b96ff7-52bb-4c13-8054-d3b9f1ab6e41",
-   "desc": "",
-   "why": "High school boys soccer. .",
-   "verified": true,
-   "id": "maxp-2026-12-17-whitfield-vs-fair-grove-boys-soccer"
-  },
   {
    "source": "Visit Lebanon",
    "title": "Friday Storytime",
@@ -387,30 +49,6 @@
    "desc": "Boat Town Brewing presents Sarah Diamond LIVE @ BTB!",
    "verified": true,
    "id": "visi-2026-12-18-boat-town-brewing-presents-sarah-diamon"
-  },
-  {
-   "source": "Visit Pulaski County",
-   "title": "2026 Light Up Pulaski County",
-   "date": "2026-12-18",
-   "time": "12:00am - 11:59pm",
-   "place": "Waynesville-St. Robert Area Chamber of Commerce",
-   "town": "Saint Robert",
-   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1797552000&custom_date_end=1797638340",
-   "desc": "",
-   "verified": true,
-   "id": "visi-2026-12-18-2026-light-up-pulaski-county"
-  },
-  {
-   "source": "Visit Pulaski County",
-   "title": "CPR & First Aid",
-   "date": "2026-12-18",
-   "time": "10:00am - 12:00pm",
-   "place": "The Rec Plex",
-   "town": "Fort Leonard Wood",
-   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17992&custom_date_start=1797588000&custom_date_end=1797595200",
-   "desc": "",
-   "verified": true,
-   "id": "visi-2026-12-18-cpr-first-aid"
   },
   {
    "source": "Lake Expo",
@@ -546,18 +184,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "BARRE SCULPT: 6-WEEK BARRE + PILATES FUSION at Relev\u00e9 Dance Academy",
-   "date": "2026-12-18",
-   "time": "",
-   "place": "Relev\u00e9 Dance Academy",
-   "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/barre-sculpt-6-week-barre-pilates-fusion-at-relev\u00e9-dance-academy/200031035893358",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-18-barre-sculpt-6-week-barre-pilates-fus"
-  },
-  {
-   "source": "AllEvents",
    "title": "Christmas Cruise on the Lake Benefiting CADV",
    "date": "2026-12-18",
    "time": "",
@@ -615,6 +241,19 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-18-glorious-night-christmas-cantata"
+  },
+  {
+   "source": "MaxPreps",
+   "title": "Whitfield vs. Fair Grove boys soccer",
+   "date": "2026-12-18",
+   "time": "",
+   "place": "Fair Grove High School",
+   "town": "Fair Grove",
+   "url": "https://www.maxpreps.com/mo/soccer/match/fair-grove-vs-whitfield-st-louis/11-21-2026/?c=64b96ff7-52bb-4c13-8054-d3b9f1ab6e41",
+   "desc": "",
+   "why": "High school boys soccer. .",
+   "verified": true,
+   "id": "maxp-2026-12-18-whitfield-vs-fair-grove-boys-soccer"
   },
   {
    "source": "Visit Lebanon",
@@ -774,6 +413,18 @@
   },
   {
    "source": "Lake Expo",
+   "title": "3rd Annual Santa at Osage Beach City Hall",
+   "date": "2026-12-19",
+   "time": "1:00 pm",
+   "place": "Osage Beach City Hall",
+   "town": "Osage Beach",
+   "url": "https://www.lakeexpo.com/calendar/family_friendly/3rd-annual-santa-at-osage-beach-city-hall/event_9dba5a8c-1772-428f-8c51-1c1cd399a6ae.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-12-19-3rd-annual-santa-at-osage-beach-city-hal"
+  },
+  {
+   "source": "Lake Expo",
    "title": "2026 Fill the Ambulance Toy Drive",
    "date": "2026-12-19",
    "time": "10:00 am \u2013 4:00 pm",
@@ -810,6 +461,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Open Mic Night",
+   "date": "2026-12-19",
+   "time": "",
+   "place": "326 Historic Route 66 E, Waynesville, MO",
+   "town": "Waynesville",
+   "url": "https://allevents.in/waynesville/open-mic-night/200030849304901",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-19-open-mic-night"
+  },
+  {
+   "source": "AllEvents",
    "title": "Poke Saturdays!! - Casual Play and LEARNING!!",
    "date": "2026-12-19",
    "time": "",
@@ -819,6 +482,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-19-poke-saturdays-casual-play-and-learn"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Holiday Lights at Osage Beach City Park",
+   "date": "2026-12-19",
+   "time": "",
+   "place": "Osage Beach City Park",
+   "town": "Osage Beach",
+   "url": "https://allevents.in/osage-beach/holiday-lights-at-osage-beach-city-park/200030999434704",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-19-holiday-lights-at-osage-beach-city-park"
   },
   {
    "source": "AllEvents",
@@ -1098,18 +773,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "Mat Pilates",
-   "date": "2026-12-21",
-   "time": "",
-   "place": "Infinity Float Spa",
-   "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/mat-pilates/200031226621847",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-21-mat-pilates"
-  },
-  {
-   "source": "AllEvents",
    "title": "RETURNING LIGHT: A WINTER SOLSTICE SOUND BATH at The 1931 Venue",
    "date": "2026-12-21",
    "time": "",
@@ -1206,6 +869,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Chick-fil-A Branson Food Truck in Lebanon, Missouri",
+   "date": "2026-12-23",
+   "time": "",
+   "place": "Lebanon Farmers' Market",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/chick-fil-a-branson-food-truck-in-lebanon-missouri/200031319417541",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-23-chick-fil-a-branson-food-truck-in-lebano"
+  },
+  {
+   "source": "AllEvents",
    "title": "Visit with Santa - Martin's",
    "date": "2026-12-23",
    "time": "",
@@ -1264,6 +939,18 @@
    "desc": "",
    "verified": true,
    "id": "visi-2026-12-24-thursday-night-pool-tournament"
+  },
+  {
+   "source": "Lake Expo",
+   "title": "Spools & Needles Group",
+   "date": "2026-12-24",
+   "time": "10:00 am \u2013 2:00 pm",
+   "place": "Camden County Museum",
+   "town": "Linn Creek",
+   "url": "https://www.lakeexpo.com/calendar/upcoming_events/spools-needles-group/event_98f5157c-d7a0-11e8-ab79-f773550c4324.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-12-24-spools-needles-group"
   },
   {
    "source": "AllEvents",
@@ -1348,6 +1035,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-24-oh-holy-night-christmas-eve-service"
+  },
+  {
+   "source": "Visit Pulaski County",
+   "title": "2026 Light Up Pulaski County",
+   "date": "2026-12-25",
+   "time": "12:00am - 11:59pm",
+   "place": "Waynesville-St. Robert Area Chamber of Commerce",
+   "town": "Saint Robert",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1798156800&custom_date_end=1798243140",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2026-12-25-2026-light-up-pulaski-county"
   },
   {
    "source": "Visit Pulaski County",
@@ -1493,6 +1192,18 @@
    "desc": "",
    "verified": true,
    "id": "lake-2026-12-31-the-encore-live-music-by-gracia"
+  },
+  {
+   "source": "Lake Expo",
+   "title": "The Secret Midnight Soir\u00e9e - New Year's Eve at La Roca Club",
+   "date": "2026-12-31",
+   "time": "7:30 pm",
+   "place": "La Roca Dance Club",
+   "town": "Osage Beach",
+   "url": "https://www.lakeexpo.com/calendar/upcoming_events/the-secret-midnight-soir-e---new-years-eve-at-la-roca-club/event_045430df-b191-4fb1-ac9b-ed8d9b664af8.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-12-31-the-secret-midnight-soir\u00e9e-new-year-s"
   },
   {
    "source": "Lake Expo",
@@ -1724,6 +1435,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "December Book Club at Plants and Pages",
+   "date": "2027-01-04",
+   "time": "",
+   "place": "310 Historic Route 66 E, Waynesville, MO",
+   "town": "Waynesville",
+   "url": "https://allevents.in/waynesville/december-book-club-at-plants-and-pages/200031319437808",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2027-01-04-december-book-club-at-plants-and-pages"
+  },
+  {
+   "source": "AllEvents",
    "title": "Technique Layout Class- $15",
    "date": "2027-01-05",
    "time": "",
@@ -1771,6 +1494,18 @@
    "desc": "Join us at The State Room on January 7th at 6:00 PM for an evening celebrating the magic, mystery, and unforgettable stories of the Harry Potter universe. Tickets required.",
    "verified": true,
    "id": "visi-2027-01-07-harry-potter-trivia-night"
+  },
+  {
+   "source": "Visit Pulaski County",
+   "title": "Music Bingo @ Olde Oak Station Event Venue",
+   "date": "2027-01-07",
+   "time": "6:00pm - 9:00pm",
+   "place": "Olde Oak Station Event Venue",
+   "town": "Dixon",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17941",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2027-01-07-music-bingo-olde-oak-station-event-ven"
   },
   {
    "source": "Lake Expo",
@@ -1993,6 +1728,19 @@
   },
   {
    "source": "City of Lebanon",
+   "title": "Zoning and Planning Commission",
+   "date": "2027-01-14",
+   "time": "6:00 PM",
+   "place": "Stanley H. Allen Council Chambers",
+   "town": "Lebanon",
+   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=3948",
+   "desc": "",
+   "verified": false,
+   "id": "city-2027-01-14-zoning-and-planning-commission",
+   "why_held": "not a public event (meeting/closure/business)"
+  },
+  {
+   "source": "City of Lebanon",
    "title": "Board of Adjustment",
    "date": "2027-01-14",
    "time": "5:30 PM",
@@ -2184,8 +1932,7 @@
    "town": "Lebanon",
    "url": "https://allevents.in/lebanon/road-to-nationals-2027/200031100274110",
    "desc": "",
-   "verified": false,
-   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
+   "verified": true,
    "id": "alle-2027-01-24-road-to-nationals-2027"
   },
   {
@@ -2210,8 +1957,7 @@
    "town": "Eldon",
    "url": "https://allevents.in/eldon/wednesday-morning-story-time-january-27th/200031242358101",
    "desc": "",
-   "verified": false,
-   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
+   "verified": true,
    "id": "alle-2027-01-27-wednesday-morning-story-time-january-2"
   },
   {
@@ -2434,6 +2180,18 @@
   },
   {
    "source": "Lake Expo",
+   "title": "Events Calendar \u2013 Lake of the Ozarks Big Game Watch Party @ The Encore",
+   "date": "2027-02-14",
+   "time": "4:30 pm \u2013 7:30 pm",
+   "place": "The Encore Lakeside Grill & Sky Bar",
+   "town": "Lake Ozark",
+   "url": "https://www.lakeexpo.com/calendar/big-game-watch-party-the-encore/event_bfdbc73e-b922-410d-aa15-d6a46b49fd92.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2027-02-14-events-calendar-lake-of-the-ozarks-big"
+  },
+  {
+   "source": "Lake Expo",
    "title": "Events Calendar \u2013 Lake of the Ozarks Valentine's Day Dinner @ The Encore",
    "date": "2027-02-14",
    "time": "5:00 pm \u2013 12:00 am",
@@ -2445,16 +2203,29 @@
    "id": "lake-2027-02-14-events-calendar-lake-of-the-ozarks-val"
   },
   {
-   "source": "Lake Expo",
-   "title": "Events Calendar \u2013 Lake of the Ozarks Super Bowl Watch Party @ The Encore",
-   "date": "2027-02-14",
-   "time": "5:30 pm \u2013 7:30 pm",
-   "place": "The Encore Lakeside Grill & Sky Bar",
-   "town": "Lake Ozark",
-   "url": "https://www.lakeexpo.com/calendar/super-bowl-watch-party-the-encore/event_bfdbc73e-b922-410d-aa15-d6a46b49fd92.html",
+   "source": "City of Lebanon",
+   "title": "Golf Course Advisory Board",
+   "date": "2027-02-16",
+   "time": "4:45 PM",
+   "place": "",
+   "town": "Lebanon",
+   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=4637",
+   "desc": "",
+   "verified": false,
+   "id": "city-2027-02-16-golf-course-advisory-board",
+   "why_held": "not a public event (meeting/closure/business)"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Tri-Town Sports Youth Night @ The Waynesville TIGERS",
+   "date": "2027-02-16",
+   "time": "",
+   "place": "Waynesville Senior High School",
+   "town": "Waynesville",
+   "url": "https://allevents.in/waynesville/tri-town-sports-youth-night-the-waynesville-tigers/200031301533637",
    "desc": "",
    "verified": true,
-   "id": "lake-2027-02-14-events-calendar-lake-of-the-ozarks-sup"
+   "id": "alle-2027-02-16-tri-town-sports-youth-night-the-waynes"
   }
  ]
 }
