@@ -3768,6 +3768,71 @@
    "kind": "unknown",
    "host": "Tri-Town Sports (not confirmed)",
    "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/live_entertainment/the-encore---live-music-by-zach-simpson/event_3f694ddc-8033-4037-a459-1db980d126de.html": {
+   "kind": "commercial",
+   "host": "The Encore Lakeside Grill & Sky Bar",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/live_entertainment/the-encore---live-music-by-jordan-isakson/event_ca82cd98-3c2f-4124-b645-21f39449ff7a.html": {
+   "kind": "commercial",
+   "host": "The Encore Lakeside Grill & Sky Bar",
+   "chance": false
+  },
+  "https://allevents.in/eldon/gentle-yoga-with-sacred-light-healing/200031339826217": {
+   "kind": "commercial",
+   "host": "Sacred Light Healing",
+   "chance": false
+  },
+  "https://allevents.in/lebanon/christmas-dinner-at-jonesys/200031341216336": {
+   "kind": "commercial",
+   "host": "Jonesy's",
+   "chance": false
+  },
+  "https://allevents.in/camdenton/union-arena-weekly-tournament/200031329547617": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/osage-beach/free-community-christmas-eve-yoga-at-infinity-float-spa/200031269067651": {
+   "kind": "commercial",
+   "host": "Infinity Float Spa",
+   "chance": false
+  },
+  "https://allevents.in/eldon/community-christmas-dinner/200031277888255": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/upcoming_events/new-years-eve-party-h-toads/event_7bc99aed-ee45-48dd-8a04-b07b2641d530.html": {
+   "kind": "commercial",
+   "host": "H. Toad's",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/upcoming_events/new-years-day-breakfast-buffet-the-encore/event_01459919-85e9-4e52-b569-ffec44d74335.html": {
+   "kind": "commercial",
+   "host": "The Encore Lakeside Grill & Sky Bar",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/live_entertainment/the-encore---live-music-by-piano-nights-with-krista-meadows-special-guest-isaac/event_bbcf442e-8e39-4a36-9cdc-1c6cd6c57f4d.html": {
+   "kind": "commercial",
+   "host": "The Encore Lakeside Grill & Sky Bar",
+   "chance": false
+  },
+  "https://allevents.in/waynesville/a-court-of-forgotten-melody-release-party/200031322768408": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
+  },
+  "https://allevents.in/lake-ozark/allie-and-grace-casablanca-lake-ozark-mo/200031332282522": {
+   "kind": "commercial",
+   "host": "Casablanca",
+   "chance": false
+  },
+  "https://www.lakeexpo.com/calendar/boating/st-louis-fishing-sport-boat-show/event_e3de048f-69cc-4887-839d-b8434e6b7e96.html": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false
   }
  }
 }
