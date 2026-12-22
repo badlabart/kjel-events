@@ -3833,6 +3833,111 @@
    "kind": "unknown",
    "host": "",
    "chance": false
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17821&custom_date_start=1798272000&custom_date_end=1798286400": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17799&custom_date_start=1798304400&custom_date_end=1798326000": {
+   "kind": "commercial",
+   "host": "BK Games",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=18053&custom_date_start=1798315200&custom_date_end=1798247700": {
+   "kind": "commercial",
+   "host": "O.B.S.",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/osage-beach/ladies-run-group/200031126862746": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/camdenton/couples-clay-heart-dish-jan8th-or-9th-at-6pm/200031345820411": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://www.visitlebanonmo.org/events/2020/the-kitchen-sessions2": {
+   "kind": "commercial",
+   "host": "The State Room Parlor",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/fort-leonard-wood/discover-scuba/200031345712602": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/buffalo/bitty-bison-cheer-camp/200031348727439": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/lebanon/the-wild-within-wisdom-circle/200031348316839": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/fort-leonard-wood/the-cask-bourbon-tasting/200031348282043": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/fort-leonard-wood/happy-fit-years/200031348284753": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://www.lakeexpo.com/calendar/upcoming_events/lake-of-the-ozarks-mardi-gras-pub-crawl/event_8f8454c7-0e2f-4dfb-af9a-1d1db9cdf0c0.html": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/lebanon/pro-quest-copenhagen/200031099751136": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/waynesville/waynesville-rose-petal-ceremony/200031266456115": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/camdenton/february-pokemon-tcg-league-challenge/200031104146721": {
+   "kind": "unknown",
+   "host": "not named",
+   "chance": false,
+   "what": "",
+   "line": ""
   }
  }
 }
