@@ -1,8 +1,7 @@
-# Held back — 2026-12-23T09:14
+# Held back — 2026-12-24T06:22
 
-59 events not on the board.
+57 events not on the board.
 
-- 2027-02-10 · February 2027 Luncheon · Waynesville · link failed: <HTTPError 403: 'Forbidden'> · https://waynesville-strobertchamber.glueup.com/event/203407
 - 2026-12-24 · Lebanon City Council Meeting · Lebanon · link failed: <HTTPError 404: 'Not Found'> · https://www.lebanonmissouri.org/calendar.aspx?EID=3531
 - 2027-01-05 · Falcon Floor Covering Ribbon Cutting · Lebanon · not a public event (meeting/closure/business) · https://allevents.in/lebanon/falcon-floor-covering-ribbon-cutting/200031252348402
 - 2027-01-06 · Board of Public Works · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4712
@@ -16,6 +15,7 @@
 - 2027-01-19 · Lebanon-Laclede County Library Board Meeting · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4309
 - 2027-01-20 · Pulaski County Tourism Board Meeting · St Robert · not a public event (meeting/closure/business) · https://visitpulaskicounty.org/calendar-of-events/?event=18059
 - 2027-01-25 · Lebanon City Council Work Session · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4156
+- 2027-02-10 · February 2027 Luncheon · Waynesville · not a public event (meeting/closure/business) · https://waynesville-strobertchamber.glueup.com/event/203407
 - 2027-02-12 · Men's Ministry Meeting · Waynesville · not a public event (meeting/closure/business) · https://allevents.in/waynesville/mens-ministry-meeting/200031296409653
 - 2027-02-16 · Golf Course Advisory Board · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4637
 - 2027-02-18 · Overland Park Boat Show, Presented by Lake of the Ozarks Marine Dealers Association · Overland Park · outside listening area (Overland Park) · https://www.lakeexpo.com/calendar/boating/overland-park-boat-show-presented-by-lake-of-the-ozarks-marine-dealers-association/event_fec52032-f860-477c-93fd-7ae63a9b8519.html
@@ -37,7 +37,6 @@
 - 2027-01-14 · The Old Home Place presents HumbleTown · Buffalo · skipped: event type unclear · https://allevents.in/buffalo/the-old-home-place-presents-humbletown/200031077348431
 - 2027-02-13 · SCMO Area Worthy Derby · Eldon · skipped: event type unclear · https://allevents.in/eldon/scmo-area-worthy-derby/200031055482019
 - 2027-01-08 · Mobile Food Pantry · Osage Beach · skipped: food pantry service · https://www.lakeexpo.com/calendar/upcoming_events/mobile-food-pantry/event_44411fc8-2d7e-11ea-9f30-db5881d0d62f.html
-- 2026-12-23 · Chick-fil-A Branson Food Truck in Lebanon, Missouri · Lebanon · skipped: food truck promo · https://allevents.in/lebanon/chick-fil-a-branson-food-truck-in-lebanon-missouri/200031319417541
 - 2027-01-08 · Missouri Cattle Industry Convention · Osage Beach · skipped: industry convention · https://allevents.in/osage-beach/missouri-cattle-industry-convention/200030841683027
 - 2027-01-11 · Open House · Osage Beach · skipped: listing does not say what the event is · https://allevents.in/osage-beach/open-house/200031016371512
 - 2027-01-29 · Elks Lodge #2517 · Osage Beach · skipped: listing names no event · https://allevents.in/osage-beach/elks-lodge-2517/200031356892843
@@ -52,7 +51,6 @@
 - 2027-01-08 · The Envision Retreat 2027 · Lake Ozark · skipped: retreat, not a drop-in public event · https://allevents.in/lake-ozark/the-envision-retreat-2027/200030817191403
 - 2027-01-16 · Shooting Sports Safety · Marshfield · skipped: safety training at a church · https://allevents.in/marshfield/shooting-sports-safety/200031100453037
 - 2027-01-09 · Whatnots first show · Osage Beach · skipped: sales show · https://allevents.in/osage-beach/whatnots-first-show/200031342519731
-- 2026-12-24 · 2026 Light Up Pulaski County · Saint Robert · skipped: same event listed again · https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1798070400&custom_date_end=1798156740
 - 2026-12-25 · 2026 Light Up Pulaski County · Saint Robert · skipped: same event listed again · https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1798156800&custom_date_end=1798243140
 - 2026-12-26 · 2026 Light Up Pulaski County · Saint Robert · skipped: same event listed again · https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1798243200&custom_date_end=1798329540
 - 2027-01-01 · Bennett Spring First Day Hike 2027 · Lebanon · skipped: same event listed twice · https://allevents.in/lebanon/bennett-spring-first-day-hike-2027/200031287419039

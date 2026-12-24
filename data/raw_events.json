@@ -1,128 +1,7 @@
 {
- "collected": "2026-12-23T09:14",
+ "collected": "2026-12-24T06:22",
  "errors": {},
  "events": [
-  {
-   "source": "Lake Expo",
-   "title": "Spa Kyoto Fitness @ The Lodge of Four Seasons: PiYo",
-   "date": "2026-12-23",
-   "time": "6:45 am \u2013 7:45 am",
-   "place": "Lodge of Four Seasons",
-   "town": "Lake Ozark",
-   "url": "https://www.lakeexpo.com/calendar/upcoming_events/spa-kyoto-fitness-the-lodge-of-four-seasons-piyo/event_c678fe52-9c27-4b30-8623-c7d9ee77951c.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-12-23-spa-kyoto-fitness-the-lodge-of-four-se"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "Spa Kyoto Fitness @ The Lodge of Four Seasons: Water Aerobics",
-   "date": "2026-12-23",
-   "time": "8:30 am \u2013 9:30 am",
-   "place": "Lodge of Four Seasons",
-   "town": "Lake Ozark",
-   "url": "https://www.lakeexpo.com/calendar/upcoming_events/spa-kyoto-fitness-the-lodge-of-four-seasons-water-aerobics/event_7b1a38f4-7d7c-4d96-bc49-5a5c7e47ddcf.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-12-23-spa-kyoto-fitness-the-lodge-of-four-se"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "Xtreme Bingo @ Horny Toad's/Camden on the Lake",
-   "date": "2026-12-23",
-   "time": "6:00 pm",
-   "place": "Horny Toad",
-   "town": "Lake Ozark",
-   "url": "https://www.lakeexpo.com/calendar/upcoming_events/xtreme-bingo-horny-toads-camden-on-the-lake/event_cdeec1c0-36e7-477c-83a8-8f46bdd2b164.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-12-23-xtreme-bingo-horny-toad-s-camden-on-th"
-  },
-  {
-   "source": "Lake Expo",
-   "title": "The Encore - Live Music by Jordan Isakson",
-   "date": "2026-12-23",
-   "time": "6:30 pm \u2013 9:30 pm",
-   "place": "The Encore Lakeside Grill & Sky Bar",
-   "town": "Lake Ozark",
-   "url": "https://www.lakeexpo.com/calendar/live_entertainment/the-encore---live-music-by-jordan-isakson/event_ca82cd98-3c2f-4124-b645-21f39449ff7a.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-12-23-the-encore-live-music-by-jordan-isakso"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Chick-fil-A Branson Food Truck in Lebanon, Missouri",
-   "date": "2026-12-23",
-   "time": "",
-   "place": "Lebanon Farmers' Market",
-   "town": "Lebanon",
-   "url": "https://allevents.in/lebanon/chick-fil-a-branson-food-truck-in-lebanon-missouri/200031319417541",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-23-chick-fil-a-branson-food-truck-in-lebano"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Visit with Santa - Martin's",
-   "date": "2026-12-23",
-   "time": "",
-   "place": "1400 S Jefferson Ave, Lebanon, MO 65536-3733, United States",
-   "town": "Lebanon",
-   "url": "https://allevents.in/lebanon/visit-with-santa-martins/200031307837817",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-23-visit-with-santa-martin-s"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Holiday Lights at Osage Beach City Park",
-   "date": "2026-12-23",
-   "time": "",
-   "place": "Osage Beach City Park",
-   "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/holiday-lights-at-osage-beach-city-park/200030999434704",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-23-holiday-lights-at-osage-beach-city-park"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Wednesday Morning Story Time - December 23rd",
-   "date": "2026-12-23",
-   "time": "",
-   "place": "404 E 4th St, Suite C, Eldon, MO",
-   "town": "Eldon",
-   "url": "https://allevents.in/eldon/wednesday-morning-story-time-december-23rd/200031239170058",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-23-wednesday-morning-story-time-december"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Gentle Yoga with Sacred Light Healing",
-   "date": "2026-12-23",
-   "time": "",
-   "place": "11 S Maple Street , Eldon, MO, United States, Missouri 65026",
-   "town": "Eldon",
-   "url": "https://allevents.in/eldon/gentle-yoga-with-sacred-light-healing/200031339834538",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-23-gentle-yoga-with-sacred-light-healing"
-  },
-  {
-   "source": "MaxPreps",
-   "title": "Whitfield vs. Fair Grove boys soccer",
-   "date": "2026-12-23",
-   "time": "",
-   "place": "Fair Grove High School",
-   "town": "Fair Grove",
-   "url": "https://www.maxpreps.com/mo/soccer/match/fair-grove-vs-whitfield-st-louis/11-21-2026/?c=64b96ff7-52bb-4c13-8054-d3b9f1ab6e41",
-   "desc": "",
-   "why": "High school boys soccer. .",
-   "verified": true,
-   "id": "maxp-2026-12-23-whitfield-vs-fair-grove-boys-soccer"
-  },
   {
    "source": "City of Lebanon",
    "title": "Lebanon City Council Meeting",
@@ -135,30 +14,6 @@
    "verified": false,
    "why_held": "link failed: <HTTPError 404: 'Not Found'>",
    "id": "city-2026-12-24-lebanon-city-council-meeting"
-  },
-  {
-   "source": "Visit Pulaski County",
-   "title": "2026 Light Up Pulaski County",
-   "date": "2026-12-24",
-   "time": "12:00am - 11:59pm",
-   "place": "Waynesville-St. Robert Area Chamber of Commerce",
-   "town": "Saint Robert",
-   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1798070400&custom_date_end=1798156740",
-   "desc": "",
-   "verified": true,
-   "id": "visi-2026-12-24-2026-light-up-pulaski-county"
-  },
-  {
-   "source": "Visit Pulaski County",
-   "title": "Thursday Night Pool Tournament",
-   "date": "2026-12-24",
-   "time": "6:00pm - 1:30am",
-   "place": "Club Rodeo Midway",
-   "town": "Saint Robert",
-   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17779&custom_date_start=1798135200&custom_date_end=1798075800",
-   "desc": "",
-   "verified": true,
-   "id": "visi-2026-12-24-thursday-night-pool-tournament"
   },
   {
    "source": "Lake Expo",
@@ -270,6 +125,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Holiday Lights at Osage Beach City Park",
+   "date": "2026-12-24",
+   "time": "",
+   "place": "Osage Beach City Park",
+   "town": "Osage Beach",
+   "url": "https://allevents.in/osage-beach/holiday-lights-at-osage-beach-city-park/200030999434704",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-24-holiday-lights-at-osage-beach-city-park"
+  },
+  {
+   "source": "AllEvents",
    "title": "Christmas Eve",
    "date": "2026-12-24",
    "time": "",
@@ -365,6 +232,19 @@
    "id": "alle-2026-12-24-marshfield-timeless-christmas-tree"
   },
   {
+   "source": "MaxPreps",
+   "title": "Whitfield vs. Fair Grove boys soccer",
+   "date": "2026-12-24",
+   "time": "",
+   "place": "Fair Grove High School",
+   "town": "Fair Grove",
+   "url": "https://www.maxpreps.com/mo/soccer/match/fair-grove-vs-whitfield-st-louis/11-21-2026/?c=64b96ff7-52bb-4c13-8054-d3b9f1ab6e41",
+   "desc": "",
+   "why": "High school boys soccer. .",
+   "verified": true,
+   "id": "maxp-2026-12-24-whitfield-vs-fair-grove-boys-soccer"
+  },
+  {
    "source": "Visit Pulaski County",
    "title": "2026 Light Up Pulaski County",
    "date": "2026-12-25",
@@ -411,6 +291,18 @@
    "desc": "",
    "verified": true,
    "id": "lake-2026-12-25-osage-beach-holiday-lights"
+  },
+  {
+   "source": "Lake Expo",
+   "title": "Spa Kyoto Fitness @ The Lodge of Four Seasons: Water Aerobics",
+   "date": "2026-12-25",
+   "time": "8:30 am \u2013 9:30 am",
+   "place": "Lodge of Four Seasons",
+   "town": "Lake Ozark",
+   "url": "https://www.lakeexpo.com/calendar/upcoming_events/spa-kyoto-fitness-the-lodge-of-four-seasons-water-aerobics/event_7b1a38f4-7d7c-4d96-bc49-5a5c7e47ddcf.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-12-25-spa-kyoto-fitness-the-lodge-of-four-se"
   },
   {
    "source": "Lake Expo",
@@ -593,6 +485,18 @@
    "id": "visi-2026-12-27-ajc-i-44-winter-shootout"
   },
   {
+   "source": "Lake Expo",
+   "title": "Spa Kyoto Fitness @ The Lodge of Four Seasons: PiYo",
+   "date": "2026-12-28",
+   "time": "6:45 am \u2013 7:45 am",
+   "place": "Lodge of Four Seasons",
+   "town": "Lake Ozark",
+   "url": "https://www.lakeexpo.com/calendar/upcoming_events/spa-kyoto-fitness-the-lodge-of-four-seasons-piyo/event_c678fe52-9c27-4b30-8623-c7d9ee77951c.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-12-28-spa-kyoto-fitness-the-lodge-of-four-se"
+  },
+  {
    "source": "AllEvents",
    "title": "Adult Book Club: History for the Books",
    "date": "2026-12-28",
@@ -665,6 +569,18 @@
    "id": "lake-2026-12-30-spa-kyoto-fitness-the-lodge-of-four-se"
   },
   {
+   "source": "Lake Expo",
+   "title": "Xtreme Bingo @ Horny Toad's/Camden on the Lake",
+   "date": "2026-12-30",
+   "time": "6:00 pm",
+   "place": "Horny Toad",
+   "town": "Lake Ozark",
+   "url": "https://www.lakeexpo.com/calendar/upcoming_events/xtreme-bingo-horny-toads-camden-on-the-lake/event_cdeec1c0-36e7-477c-83a8-8f46bdd2b164.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-12-30-xtreme-bingo-horny-toad-s-camden-on-th"
+  },
+  {
    "source": "AllEvents",
    "title": "Osage Beach Community Blood Drive",
    "date": "2026-12-30",
@@ -687,6 +603,30 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-30-cozy-flow-5-week-warm-vinyasa-series-at"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Gentle Yoga with Sacred Light Healing",
+   "date": "2026-12-30",
+   "time": "",
+   "place": "11 S Maple Street , Eldon, MO, United States, Missouri 65026",
+   "town": "Eldon",
+   "url": "https://allevents.in/eldon/gentle-yoga-with-sacred-light-healing/200031339834538",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-30-gentle-yoga-with-sacred-light-healing"
+  },
+  {
+   "source": "Visit Pulaski County",
+   "title": "Thursday Night Pool Tournament",
+   "date": "2026-12-31",
+   "time": "6:00pm - 1:30am",
+   "place": "Club Rodeo Midway",
+   "town": "Saint Robert",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17779&custom_date_start=1798740000&custom_date_end=1798680600",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2026-12-31-thursday-night-pool-tournament"
   },
   {
    "source": "Lake Expo",
@@ -1862,8 +1802,8 @@
    "url": "https://waynesville-strobertchamber.glueup.com/event/203407",
    "desc": "",
    "verified": false,
-   "why_held": "link failed: <HTTPError 403: 'Forbidden'>",
-   "id": "wayn-2027-02-10-february-2027-luncheon"
+   "id": "wayn-2027-02-10-february-2027-luncheon",
+   "why_held": "not a public event (meeting/closure/business)"
   },
   {
    "source": "Visit Lebanon",

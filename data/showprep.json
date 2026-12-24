@@ -3981,6 +3981,13 @@
    "what": "Homeschool art classes at the Lebanon Art Guild",
    "line": "Hands-on art for kids 5 to 17.",
    "say": "The Lebanon Art Guild holds its homeschool art classes {when} at the Lebanon Art Guild in Lebanon. Hands-on art for kids and teens ages 5 to 17."
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=17779&custom_date_start=1798740000&custom_date_end=1798680600": {
+   "kind": "commercial",
+   "host": "Club Rodeo Midway",
+   "chance": false,
+   "what": "",
+   "line": ""
   }
  }
 }
