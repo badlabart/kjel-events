@@ -1,11 +1,18 @@
-# Held back — 2026-12-24T06:22
+# Held back — 2026-12-28T08:45
 
-57 events not on the board.
+55 events not on the board.
 
-- 2026-12-24 · Lebanon City Council Meeting · Lebanon · link failed: <HTTPError 404: 'Not Found'> · https://www.lebanonmissouri.org/calendar.aspx?EID=3531
+- 2027-02-19 · Community Leadership Awards Gala · Waynesville · link failed: <HTTPError 403: 'Forbidden'> · https://waynesville-strobertchamber.glueup.com/event/203813
+- 2027-02-06 · Sweet Heat Competition · Waynesville · link failed: <HTTPError 429: 'Too Many Requests'> · https://allevents.in/waynesville/sweet-heat-competition/200031023696302
+- 2027-02-06 · Barks & Beads | A Mardi Gras Gala · Bolivar · link failed: <HTTPError 429: 'Too Many Requests'> · https://allevents.in/bolivar/barks-and-beads-a-mardi-gras-gala/200031296067709
+- 2027-02-07 · Evan Egerer - Waynesville, MO · Waynesville · link failed: <HTTPError 429: 'Too Many Requests'> · https://allevents.in/waynesville/evan-egerer-waynesville-mo/200031302753250
+- 2027-02-13 · SCMO Area Worthy Derby · Eldon · link failed: <HTTPError 429: 'Too Many Requests'> · https://allevents.in/eldon/scmo-area-worthy-derby/200031055482019
+- 2026-12-30 · Kids Half Price at Bridal Cave – All December! Closed on Christmas Day. · Camdenton · not a public event (meeting/closure/business) · https://allevents.in/camdenton/kids-half-price-at-bridal-cave-all-december-closed-on-christmas-day/200031375230315
 - 2027-01-05 · Falcon Floor Covering Ribbon Cutting · Lebanon · not a public event (meeting/closure/business) · https://allevents.in/lebanon/falcon-floor-covering-ribbon-cutting/200031252348402
 - 2027-01-06 · Board of Public Works · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4712
 - 2027-01-07 · January 2027 Master Gardener Club Meeting · Waynesville · not a public event (meeting/closure/business) · https://allevents.in/waynesville/january-2027-master-gardener-club-meeting/200030995944634
+- 2027-01-08 · Men’s Ministry Meeting · Waynesville · not a public event (meeting/closure/business) · https://allevents.in/waynesville/mens-ministry-meeting/200031331173233
+- 2027-01-08 · Ribbon Cutting and Grand Opening at Gallery 13 · Osage Beach · not a public event (meeting/closure/business) · https://allevents.in/osage-beach/ribbon-cutting-and-grand-opening-at-gallery-13/200031368205304
 - 2027-01-13 · Lebanon Park Board · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4000
 - 2027-01-13 · January 2027 Luncheon · Waynesville · not a public event (meeting/closure/business) · https://waynesville-strobertchamber.glueup.com/event/203385
 - 2027-01-14 · Zoning and Planning Commission · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=3948
@@ -14,48 +21,39 @@
 - 2027-01-16 · Annual Meeting & Wall of Fame Induction · Lebanon · not a public event (meeting/closure/business) · https://allevents.in/lebanon/annual-meeting-and-wall-of-fame-induction/200031324300226
 - 2027-01-19 · Lebanon-Laclede County Library Board Meeting · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4309
 - 2027-01-20 · Pulaski County Tourism Board Meeting · St Robert · not a public event (meeting/closure/business) · https://visitpulaskicounty.org/calendar-of-events/?event=18059
+- 2027-01-25 · Lebanon City Council Meeting · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4413
 - 2027-01-25 · Lebanon City Council Work Session · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4156
 - 2027-02-10 · February 2027 Luncheon · Waynesville · not a public event (meeting/closure/business) · https://waynesville-strobertchamber.glueup.com/event/203407
-- 2027-02-12 · Men's Ministry Meeting · Waynesville · not a public event (meeting/closure/business) · https://allevents.in/waynesville/mens-ministry-meeting/200031296409653
 - 2027-02-16 · Golf Course Advisory Board · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4637
 - 2027-02-18 · Overland Park Boat Show, Presented by Lake of the Ozarks Marine Dealers Association · Overland Park · outside listening area (Overland Park) · https://www.lakeexpo.com/calendar/boating/overland-park-boat-show-presented-by-lake-of-the-ozarks-marine-dealers-association/event_fec52032-f860-477c-93fd-7ae63a9b8519.html
-- 2026-12-26 · H. Toad's Bloody Mary Bar · Lake Ozark · skipped: bar promotion · https://www.lakeexpo.com/calendar/upcoming_events/h-toads-bloody-mary-bar/event_93d6b542-e603-11e9-aa93-c35377b3cb22.html
-- 2027-01-15 · Lake of the Ozarks Vacation Rental Summit · Lake Ozark · skipped: business conference · https://allevents.in/lake-ozark/lake-of-the-ozarks-vacation-rental-summit/100002007679370041
-- 2027-02-19 · Community Leadership Awards Gala · Waynesville · skipped: chamber awards · https://waynesville-strobertchamber.glueup.com/event/203813
-- 2026-12-24 · Christmas Eve Community Dinner & Service · Lebanon · skipped: church service · https://allevents.in/lebanon/christmas-eve-community-dinner-and-service/200031287415116
-- 2026-12-24 · Potter’s House Candlelight Christmas Eve Service · Camdenton · skipped: church service · https://allevents.in/camdenton/potters-house-candlelight-christmas-eve-service/200031287264339
-- 2026-12-24 · Christmas Eve Communion · Camdenton · skipped: church service · https://allevents.in/camdenton/christmas-eve-communion/200030953156806
-- 2026-12-24 · Christmas Eve Candlelight Service · Osage Beach · skipped: church service · https://allevents.in/osage-beach/christmas-eve-candlelight-service/200031188855340
-- 2026-12-24 · Christmas Eve at The Heights · Bolivar · skipped: church service · https://allevents.in/bolivar/christmas-eve-at-the-heights/200031321299859
-- 2026-12-24 · Christmas Eve Candlelight Service · Bolivar · skipped: church service · https://allevents.in/bolivar/christmas-eve-candlelight-service/200031124678428
-- 2026-12-24 · Christmas Eve Candlelight Service · Marshfield · skipped: church service · https://allevents.in/marshfield/christmas-eve-candlelight-service/200031069446359
-- 2026-12-24 · Oh Holy Night: Christmas Eve Service · Marshfield · skipped: church service · https://allevents.in/marshfield/oh-holy-night-christmas-eve-service/200031122864336
+- 2027-01-02 · H. Toad's Bloody Mary Bar · Lake Ozark · skipped: bar promotion · https://www.lakeexpo.com/calendar/upcoming_events/h-toads-bloody-mary-bar/event_93d6b542-e603-11e9-aa93-c35377b3cb22.html
+- 2027-01-15 · Lake of the Ozarks Vacation Rental Summit · Lake Area · skipped: business conference · https://www.lakeexpo.com/calendar/lake-of-the-ozarks-vacation-rental-summit/event_7ccf44c7-a352-4c8c-920b-e8a854a507f1.html
 - 2027-01-03 · Healing Services At New Revival Center · Versailles · skipped: church service · https://www.lakeexpo.com/calendar/upcoming_events/healing-services-at-new-revival-center/event_8f48e364-1da5-11e9-8348-670f6b36762e.html
-- 2026-12-25 · The Encore Lakeside Grill & Sky Bar Presents: Piano Nights with Krista Meadows · Lake Ozark · skipped: duplicate · https://allevents.in/lake-ozark/the-encore-lakeside-grill-and-sky-bar-presents-piano-nights-with-krista-meadows/200031325117904
 - 2027-01-09 · Piano Nights with Krista Meadows, special guest Isaac Kenneth · Lake Ozark · skipped: duplicate · https://allevents.in/lake-ozark/piano-nights-with-krista-meadows-special-guest-isaac-kenneth/200031324839324
 - 2027-01-15 · Reset & Renew Yoga Retreat 2027 · Lake Ozark · skipped: duplicate · https://allevents.in/lake-ozark/reset-and-renew-yoga-retreat-2027/200031219487937
+- 2026-12-30 · Elsewhere Wednesdays: Doors of Possibility · Lake Ozark · skipped: event type unclear · https://allevents.in/lake-ozark/elsewhere-wednesdays-doors-of-possibility/200031375913749
 - 2027-01-14 · The Old Home Place presents HumbleTown · Buffalo · skipped: event type unclear · https://allevents.in/buffalo/the-old-home-place-presents-humbletown/200031077348431
-- 2027-02-13 · SCMO Area Worthy Derby · Eldon · skipped: event type unclear · https://allevents.in/eldon/scmo-area-worthy-derby/200031055482019
+- 2027-02-26 · Ignite SBU · Bolivar · skipped: event type unclear · https://allevents.in/bolivar/ignite-sbu/100002006326662055
 - 2027-01-08 · Mobile Food Pantry · Osage Beach · skipped: food pantry service · https://www.lakeexpo.com/calendar/upcoming_events/mobile-food-pantry/event_44411fc8-2d7e-11ea-9f30-db5881d0d62f.html
+- 2026-12-29 · Camdenton - London Calling FISH & CHIP Truck at Jacks Sporting goods · Camdenton · skipped: food truck at store · https://allevents.in/camdenton/camdenton-london-calling-fish-and-chip-truck-at-jacks-sporting-goods/200031376883143
+- 2026-12-30 · Chick-fil-A Branson Food Truck in Bolivar, Missouri · Bolivar · skipped: food truck promo · https://allevents.in/bolivar/chick-fil-a-branson-food-truck-in-bolivar-missouri/200031383544551
 - 2027-01-08 · Missouri Cattle Industry Convention · Osage Beach · skipped: industry convention · https://allevents.in/osage-beach/missouri-cattle-industry-convention/200030841683027
 - 2027-01-11 · Open House · Osage Beach · skipped: listing does not say what the event is · https://allevents.in/osage-beach/open-house/200031016371512
 - 2027-01-29 · Elks Lodge #2517 · Osage Beach · skipped: listing names no event · https://allevents.in/osage-beach/elks-lodge-2517/200031356892843
 - 2027-02-13 · Market Steer Weigh-In · Lebanon · skipped: livestock weigh-in, not a public outing · https://www.visitlebanonmo.org/events/2020/market-steer-weigh-in22
-- 2026-12-24 · Christmas Eve · Osage Beach · skipped: no event details · https://allevents.in/osage-beach/christmas-eve/200030966258211
+- 2026-12-31 · ⚔️ Iron Sharpens Iron — Men’s Bible Fellowship · Bolivar · skipped: ministry · https://allevents.in/bolivar/iron-sharpens-iron-mens-bible-fellowship/200031044814003
 - 2027-02-01 · Hermes and Herea · Lebanon · skipped: no event details listed · https://allevents.in/lebanon/hermes-and-herea/200031165871518
 - 2026-12-29 · Ozarks Unlocked- Recruitment · Osage Beach · skipped: recruitment · https://allevents.in/osage-beach/ozarks-unlocked-recruitment/200031324560405
 - 2027-01-11 · Spring Clubs Kickoff Week · Fort Leonard Wood · skipped: registered youth only · https://allevents.in/fort-leonard-wood/spring-clubs-kickoff-week/200031321160032
 - 2027-01-01 · Footsteps of Faith Rosary Walk · Lebanon · skipped: religious walk · https://allevents.in/lebanon/footsteps-of-faith-rosary-walk/200030995911153
-- 2026-12-25 · The Encore Lakeside Grill & Sky Bar's Christmas Buffet · Lake Ozark · skipped: restaurant holiday promotion · https://allevents.in/lake-ozark/the-encore-lakeside-grill-and-sky-bars-christmas-buffet/200031057895808
 - 2027-01-08 · New Beginnings Retreat · Osage Beach · skipped: retreat, not a drop-in public event · https://allevents.in/osage-beach/new-beginnings-retreat/200031009673756
 - 2027-01-08 · The Envision Retreat 2027 · Lake Ozark · skipped: retreat, not a drop-in public event · https://allevents.in/lake-ozark/the-envision-retreat-2027/200030817191403
 - 2027-01-16 · Shooting Sports Safety · Marshfield · skipped: safety training at a church · https://allevents.in/marshfield/shooting-sports-safety/200031100453037
 - 2027-01-09 · Whatnots first show · Osage Beach · skipped: sales show · https://allevents.in/osage-beach/whatnots-first-show/200031342519731
-- 2026-12-25 · 2026 Light Up Pulaski County · Saint Robert · skipped: same event listed again · https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1798156800&custom_date_end=1798243140
-- 2026-12-26 · 2026 Light Up Pulaski County · Saint Robert · skipped: same event listed again · https://visitpulaskicounty.org/calendar-of-events/?event=17786&custom_date_start=1798243200&custom_date_end=1798329540
 - 2027-01-01 · Bennett Spring First Day Hike 2027 · Lebanon · skipped: same event listed twice · https://allevents.in/lebanon/bennett-spring-first-day-hike-2027/200031287419039
 - 2027-01-12 · Buffalo High School Blood Drive · Buffalo · skipped: same event listed twice · https://allevents.in/buffalo/buffalo-high-school-blood-drive/200031347669424
 - 2027-02-20 · Events Calendar – Lake of the Ozarks Mardi Gras Pub Crawl @ The Encore · Lake Ozark · skipped: same event listed twice · https://www.lakeexpo.com/calendar/mardi-gras-pub-crawl-the-encore/event_3966e494-c655-4765-bb65-d30b99539b97.html
-- 2026-12-25 · Christmas Dinner Pickup · Marshfield · skipped: store sales · https://allevents.in/marshfield/christmas-dinner-pickup/200031327173901
 - 2027-01-09 · Swim Lessons for Adults - January · Fort Leonard Wood · skipped: swim lesson program · https://allevents.in/fort-leonard-wood/swim-lessons-for-adults-january/200031352611721
 - 2027-01-11 · Offseason Track Practice! · Lebanon · skipped: team practice · https://allevents.in/lebanon/offseason-track-practice/200031212291919
+- 2026-12-28 · Kids Half Price at Bridal Cave – All December! · Camdenton · skipped: ticket promotion · https://allevents.in/camdenton/kids-half-price-at-bridal-cave-all-december/200031181360407
+- 2027-01-16 · U.S. Combatives Seminar · Lebanon · skipped: training · https://allevents.in/lebanon/us-combatives-seminar/200031379954743

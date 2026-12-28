@@ -3988,6 +3988,112 @@
    "chance": false,
    "what": "",
    "line": ""
+  },
+  "https://allevents.in/lebanon/kenny-bates-live-at-sparrow-ridge-bar-and-grill/200031373905508": {
+   "kind": "commercial",
+   "host": "Sparrow Ridge Bar & Grill",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/camdenton/gundam-tcg-learn-and-play/200031383630124": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/osage-beach/one-more-shot-live-at-double-ds-roadhouse-come-join-us-while-we-ring-in-the-new-year/200031383464433": {
+   "kind": "commercial",
+   "host": "Double D's Roadhouse",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/waynesville/wrfpd-wash-in-•-push-in-ceremony/200031373924705": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/osage-beach/barre-sculpt-6-week-barre-pilates-fusion-at-relevé-dance-academy/200031376608650": {
+   "kind": "commercial",
+   "host": "Relevé Dance Academy",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/lake-ozark/the-encore-lakeside-grill-and-sky-bar-presents-piano-nights-with-krista-meadows/200031325117904": {
+   "kind": "commercial",
+   "host": "The Encore Lakeside Grill & Sky Bar",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=18038": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/marshfield/auditions-the-not-so-newlywed-murders/200031374069755": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/bolivar/bolivar-community-blood-drive/200031376689643": {
+   "kind": "501c3",
+   "host": "Blood bank (CBCO or Red Cross; both 501(c)(3))",
+   "chance": false,
+   "what": "Bolivar community blood drive",
+   "line": "One donation helps local patients.",
+   "say": "There's a community blood drive in Bolivar {when} at 1500 North Oakland Avenue. One donation helps local patients."
+  },
+  "https://allevents.in/eldon/the-power-of-saying-no-workshop/200031283295505": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/waynesville/roller-derby-orientation-waynesville/200031383631049": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/marshfield/2027-mct-award-show/200031374068938": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://www.lakeexpo.com/calendar/live_entertainment/the-encore---live-music-by-soulroot/event_ae87b4d4-9673-4641-89b1-0acdade3619f.html": {
+   "kind": "commercial",
+   "host": "The Encore Lakeside Grill & Sky Bar",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://www.lakeexpo.com/calendar/upcoming_events/2027-home-business-and-lake-living-expo/event_120ae021-9547-4600-9c4b-8d9fb91d8b22.html": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/marshfield/the-lion-the-witch-and-the-wardrobe/200031125609853": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
   }
  }
 }
