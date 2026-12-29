@@ -1,12 +1,9 @@
-# Held back — 2026-12-28T08:45
+# Held back — 2026-12-29T04:28
 
-55 events not on the board.
+53 events not on the board.
 
+- 2027-01-13 · January 2027 Luncheon · Waynesville · link failed: <HTTPError 403: 'Forbidden'> · https://waynesville-strobertchamber.glueup.com/event/203385
 - 2027-02-19 · Community Leadership Awards Gala · Waynesville · link failed: <HTTPError 403: 'Forbidden'> · https://waynesville-strobertchamber.glueup.com/event/203813
-- 2027-02-06 · Sweet Heat Competition · Waynesville · link failed: <HTTPError 429: 'Too Many Requests'> · https://allevents.in/waynesville/sweet-heat-competition/200031023696302
-- 2027-02-06 · Barks & Beads | A Mardi Gras Gala · Bolivar · link failed: <HTTPError 429: 'Too Many Requests'> · https://allevents.in/bolivar/barks-and-beads-a-mardi-gras-gala/200031296067709
-- 2027-02-07 · Evan Egerer - Waynesville, MO · Waynesville · link failed: <HTTPError 429: 'Too Many Requests'> · https://allevents.in/waynesville/evan-egerer-waynesville-mo/200031302753250
-- 2027-02-13 · SCMO Area Worthy Derby · Eldon · link failed: <HTTPError 429: 'Too Many Requests'> · https://allevents.in/eldon/scmo-area-worthy-derby/200031055482019
 - 2026-12-30 · Kids Half Price at Bridal Cave – All December! Closed on Christmas Day. · Camdenton · not a public event (meeting/closure/business) · https://allevents.in/camdenton/kids-half-price-at-bridal-cave-all-december-closed-on-christmas-day/200031375230315
 - 2027-01-05 · Falcon Floor Covering Ribbon Cutting · Lebanon · not a public event (meeting/closure/business) · https://allevents.in/lebanon/falcon-floor-covering-ribbon-cutting/200031252348402
 - 2027-01-06 · Board of Public Works · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4712
@@ -14,7 +11,6 @@
 - 2027-01-08 · Men’s Ministry Meeting · Waynesville · not a public event (meeting/closure/business) · https://allevents.in/waynesville/mens-ministry-meeting/200031331173233
 - 2027-01-08 · Ribbon Cutting and Grand Opening at Gallery 13 · Osage Beach · not a public event (meeting/closure/business) · https://allevents.in/osage-beach/ribbon-cutting-and-grand-opening-at-gallery-13/200031368205304
 - 2027-01-13 · Lebanon Park Board · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4000
-- 2027-01-13 · January 2027 Luncheon · Waynesville · not a public event (meeting/closure/business) · https://waynesville-strobertchamber.glueup.com/event/203385
 - 2027-01-14 · Zoning and Planning Commission · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=3948
 - 2027-01-14 · Board of Adjustment · Lebanon · not a public event (meeting/closure/business) · https://www.lebanonmissouri.org/calendar.aspx?EID=4544
 - 2027-01-16 · Lebanon-Laclede County Route 66 Society Annual Meeting & Wall of Fame Induction · Lebanon · not a public event (meeting/closure/business) · https://www.visitlebanonmo.org/events/2020/lebanon-laclede-county-route-66-society-annual-meeting22
@@ -33,6 +29,7 @@
 - 2027-01-15 · Reset & Renew Yoga Retreat 2027 · Lake Ozark · skipped: duplicate · https://allevents.in/lake-ozark/reset-and-renew-yoga-retreat-2027/200031219487937
 - 2026-12-30 · Elsewhere Wednesdays: Doors of Possibility · Lake Ozark · skipped: event type unclear · https://allevents.in/lake-ozark/elsewhere-wednesdays-doors-of-possibility/200031375913749
 - 2027-01-14 · The Old Home Place presents HumbleTown · Buffalo · skipped: event type unclear · https://allevents.in/buffalo/the-old-home-place-presents-humbletown/200031077348431
+- 2027-02-13 · SCMO Area Worthy Derby · Eldon · skipped: event type unclear · https://allevents.in/eldon/scmo-area-worthy-derby/200031055482019
 - 2027-02-26 · Ignite SBU · Bolivar · skipped: event type unclear · https://allevents.in/bolivar/ignite-sbu/100002006326662055
 - 2027-01-08 · Mobile Food Pantry · Osage Beach · skipped: food pantry service · https://www.lakeexpo.com/calendar/upcoming_events/mobile-food-pantry/event_44411fc8-2d7e-11ea-9f30-db5881d0d62f.html
 - 2026-12-29 · Camdenton - London Calling FISH & CHIP Truck at Jacks Sporting goods · Camdenton · skipped: food truck at store · https://allevents.in/camdenton/camdenton-london-calling-fish-and-chip-truck-at-jacks-sporting-goods/200031376883143
@@ -55,5 +52,6 @@
 - 2027-02-20 · Events Calendar – Lake of the Ozarks Mardi Gras Pub Crawl @ The Encore · Lake Ozark · skipped: same event listed twice · https://www.lakeexpo.com/calendar/mardi-gras-pub-crawl-the-encore/event_3966e494-c655-4765-bb65-d30b99539b97.html
 - 2027-01-09 · Swim Lessons for Adults - January · Fort Leonard Wood · skipped: swim lesson program · https://allevents.in/fort-leonard-wood/swim-lessons-for-adults-january/200031352611721
 - 2027-01-11 · Offseason Track Practice! · Lebanon · skipped: team practice · https://allevents.in/lebanon/offseason-track-practice/200031212291919
-- 2026-12-28 · Kids Half Price at Bridal Cave – All December! · Camdenton · skipped: ticket promotion · https://allevents.in/camdenton/kids-half-price-at-bridal-cave-all-december/200031181360407
+- 2026-12-29 · Kids Half Price at Bridal Cave – All December! · Camdenton · skipped: ticket promotion · https://allevents.in/camdenton/kids-half-price-at-bridal-cave-all-december/200031181360407
+- 2027-01-15 · CPR and First Aid · Fort Leonard Wood · skipped: training · https://allevents.in/fort-leonard-wood/cpr-and-first-aid/200031393516421
 - 2027-01-16 · U.S. Combatives Seminar · Lebanon · skipped: training · https://allevents.in/lebanon/us-combatives-seminar/200031379954743

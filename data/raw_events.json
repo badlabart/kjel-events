@@ -1,103 +1,18 @@
 {
- "collected": "2026-12-28T08:45",
+ "collected": "2026-12-29T04:28",
  "errors": {},
  "events": [
   {
-   "source": "Lake Expo",
-   "title": "Spa Kyoto Fitness @ The Lodge of Four Seasons: PiYo",
-   "date": "2026-12-28",
-   "time": "6:45 am \u2013 7:45 am",
-   "place": "Lodge of Four Seasons",
-   "town": "Lake Ozark",
-   "url": "https://www.lakeexpo.com/calendar/upcoming_events/spa-kyoto-fitness-the-lodge-of-four-seasons-piyo/event_c678fe52-9c27-4b30-8623-c7d9ee77951c.html",
-   "desc": "",
-   "verified": true,
-   "id": "lake-2026-12-28-spa-kyoto-fitness-the-lodge-of-four-se"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Adult Book Club: History for the Books",
-   "date": "2026-12-28",
-   "time": "",
-   "place": "915 S Jefferson Ave, Lebanon, MO, United States, Missouri 65536",
-   "town": "Lebanon",
-   "url": "https://allevents.in/lebanon/adult-book-club-history-for-the-books/200031266419230",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-28-adult-book-club-history-for-the-books"
-  },
-  {
    "source": "AllEvents",
    "title": "Kids Half Price at Bridal Cave \u2013 All December!",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "time": "",
    "place": "526 Bridal Cave Rd, Camdenton, MO, United States, Missouri 65020",
    "town": "Camdenton",
    "url": "https://allevents.in/camdenton/kids-half-price-at-bridal-cave-all-december/200031181360407",
    "desc": "",
    "verified": true,
-   "id": "alle-2026-12-28-kids-half-price-at-bridal-cave-all-dec"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Football Bingo",
-   "date": "2026-12-28",
-   "time": "",
-   "place": "8779 MO-5, Camdenton, MO, United States, Missouri 65020",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/football-bingo/200031355420146",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-28-football-bingo"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Magic the Gathering - Modern Monday",
-   "date": "2026-12-28",
-   "time": "",
-   "place": "173 South Business 5, Camdenton, MO, United States, Missouri 65020",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/magic-the-gathering-modern-monday/200030771647721",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-28-magic-the-gathering-modern-monday"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Holiday Lights at Osage Beach City Park",
-   "date": "2026-12-28",
-   "time": "",
-   "place": "Osage Beach City Park",
-   "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/holiday-lights-at-osage-beach-city-park/200030999434704",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-28-holiday-lights-at-osage-beach-city-park"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Ladies Run Group",
-   "date": "2026-12-28",
-   "time": "",
-   "place": "1018 Main St, Osage Beach, MO, United States, Missouri 65065",
-   "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/ladies-run-group/200031126862746",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-28-ladies-run-group"
-  },
-  {
-   "source": "MaxPreps",
-   "title": "Whitfield vs. Fair Grove boys soccer",
-   "date": "2026-12-28",
-   "time": "",
-   "place": "Fair Grove High School",
-   "town": "Fair Grove",
-   "url": "https://www.maxpreps.com/mo/soccer/match/fair-grove-vs-whitfield-st-louis/11-21-2026/?c=64b96ff7-52bb-4c13-8054-d3b9f1ab6e41",
-   "desc": "",
-   "why": "High school boys soccer. .",
-   "verified": true,
-   "id": "maxp-2026-12-28-whitfield-vs-fair-grove-boys-soccer"
+   "id": "alle-2026-12-29-kids-half-price-at-bridal-cave-all-dec"
   },
   {
    "source": "AllEvents",
@@ -125,6 +40,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Holiday Lights at Osage Beach City Park",
+   "date": "2026-12-29",
+   "time": "",
+   "place": "Osage Beach City Park",
+   "town": "Osage Beach",
+   "url": "https://allevents.in/osage-beach/holiday-lights-at-osage-beach-city-park/200030999434704",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-29-holiday-lights-at-osage-beach-city-park"
+  },
+  {
+   "source": "AllEvents",
    "title": "Ozarks Unlocked- Recruitment",
    "date": "2026-12-29",
    "time": "",
@@ -148,6 +75,19 @@
    "id": "alle-2026-12-29-marshfield-timeless-christmas-tree"
   },
   {
+   "source": "MaxPreps",
+   "title": "Whitfield vs. Fair Grove boys soccer",
+   "date": "2026-12-29",
+   "time": "",
+   "place": "Fair Grove High School",
+   "town": "Fair Grove",
+   "url": "https://www.maxpreps.com/mo/soccer/match/fair-grove-vs-whitfield-st-louis/11-21-2026/?c=64b96ff7-52bb-4c13-8054-d3b9f1ab6e41",
+   "desc": "",
+   "why": "High school boys soccer. .",
+   "verified": true,
+   "id": "maxp-2026-12-29-whitfield-vs-fair-grove-boys-soccer"
+  },
+  {
    "source": "Visit Pulaski County",
    "title": "Magic the Gathering Casual Commander night",
    "date": "2026-12-30",
@@ -158,6 +98,18 @@
    "desc": "",
    "verified": true,
    "id": "visi-2026-12-30-magic-the-gathering-casual-commander-nig"
+  },
+  {
+   "source": "Lake Expo",
+   "title": "Spa Kyoto Fitness @ The Lodge of Four Seasons: PiYo",
+   "date": "2026-12-30",
+   "time": "6:45 am \u2013 7:45 am",
+   "place": "Lodge of Four Seasons",
+   "town": "Lake Ozark",
+   "url": "https://www.lakeexpo.com/calendar/upcoming_events/spa-kyoto-fitness-the-lodge-of-four-seasons-piyo/event_c678fe52-9c27-4b30-8623-c7d9ee77951c.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2026-12-30-spa-kyoto-fitness-the-lodge-of-four-se"
   },
   {
    "source": "Lake Expo",
@@ -498,6 +450,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Boones New Years Party",
+   "date": "2026-12-31",
+   "time": "",
+   "place": "5260 S Scenic Ave, Bolivar, MO",
+   "town": "Bolivar",
+   "url": "https://allevents.in/bolivar/boones-new-years-party/200031393785445",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2026-12-31-boones-new-years-party"
+  },
+  {
+   "source": "AllEvents",
    "title": "NYE Black and White Ball",
    "date": "2026-12-31",
    "time": "",
@@ -810,6 +774,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Football Bingo",
+   "date": "2027-01-04",
+   "time": "",
+   "place": "8779 MO-5, Camdenton, MO, United States, Missouri 65020",
+   "town": "Camdenton",
+   "url": "https://allevents.in/camdenton/football-bingo/200031355420146",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2027-01-04-football-bingo"
+  },
+  {
+   "source": "AllEvents",
    "title": "Technique Layout Class- $15",
    "date": "2027-01-05",
    "time": "",
@@ -1043,6 +1019,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Amy Ritoch (Faith on Four Legs Horsemanship LLC) Groundwork/Horsemanship 1",
+   "date": "2027-01-09",
+   "time": "",
+   "place": "19341 Goldenwood Rd, Lebanon, MO",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/amy-ritoch-faith-on-four-legs-horsemanship-llc-groundwork-horsemanship-1/200031397409338",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2027-01-09-amy-ritoch-faith-on-four-legs-horsemans"
+  },
+  {
+   "source": "AllEvents",
    "title": "Swim Lessons for Adults - January",
    "date": "2027-01-09",
    "time": "",
@@ -1268,8 +1256,8 @@
    "url": "https://waynesville-strobertchamber.glueup.com/event/203385",
    "desc": "",
    "verified": false,
-   "id": "wayn-2027-01-13-january-2027-luncheon",
-   "why_held": "not a public event (meeting/closure/business)"
+   "why_held": "link failed: <HTTPError 403: 'Forbidden'>",
+   "id": "wayn-2027-01-13-january-2027-luncheon"
   },
   {
    "source": "Visit Lebanon",
@@ -1392,6 +1380,30 @@
    "desc": "",
    "verified": true,
    "id": "lake-2027-01-15-lake-of-the-ozarks-vacation-rental-summi"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Parents vs Kids Basketball",
+   "date": "2027-01-15",
+   "time": "",
+   "place": "Pippin Youth Center",
+   "town": "Fort Leonard Wood",
+   "url": "https://allevents.in/fort-leonard-wood/parents-vs-kids-basketball/200031393515613",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2027-01-15-parents-vs-kids-basketball"
+  },
+  {
+   "source": "AllEvents",
+   "title": "CPR and First Aid",
+   "date": "2027-01-15",
+   "time": "",
+   "place": "Rec Plex Mwr Fort Leonard Wood",
+   "town": "Fort Leonard Wood",
+   "url": "https://allevents.in/fort-leonard-wood/cpr-and-first-aid/200031393516421",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2027-01-15-cpr-and-first-aid"
   },
   {
    "source": "AllEvents",
@@ -1665,6 +1677,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Winter String Art Craft Event",
+   "date": "2027-01-30",
+   "time": "",
+   "place": "389 Ridge Rd, Lake Ozark, MO 65049-8913, United States",
+   "town": "Lake Ozark",
+   "url": "https://allevents.in/lake-ozark/winter-string-art-craft-event/200031393676323",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2027-01-30-winter-string-art-craft-event"
+  },
+  {
+   "source": "AllEvents",
    "title": "Allie & Grace @ Casablanca - Lake Ozark, MO",
    "date": "2027-01-30",
    "time": "",
@@ -1674,6 +1698,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2027-01-30-allie-grace-casablanca-lake-ozark"
+  },
+  {
+   "source": "AllEvents",
+   "title": "January Kinusaiga Craft",
+   "date": "2027-01-30",
+   "time": "",
+   "place": "389 Ridge Rd, Lake Ozark, MO 65049-8913, United States",
+   "town": "Lake Ozark",
+   "url": "https://allevents.in/lake-ozark/january-kinusaiga-craft/200031393676728",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2027-01-30-january-kinusaiga-craft"
   },
   {
    "source": "AllEvents",
@@ -1732,8 +1768,7 @@
    "town": "Waynesville",
    "url": "https://allevents.in/waynesville/sweet-heat-competition/200031023696302",
    "desc": "",
-   "verified": false,
-   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
+   "verified": true,
    "id": "alle-2027-02-06-sweet-heat-competition"
   },
   {
@@ -1745,8 +1780,7 @@
    "town": "Bolivar",
    "url": "https://allevents.in/bolivar/barks-and-beads-a-mardi-gras-gala/200031296067709",
    "desc": "",
-   "verified": false,
-   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
+   "verified": true,
    "id": "alle-2027-02-06-barks-beads-a-mardi-gras-gala"
   },
   {
@@ -1758,8 +1792,7 @@
    "town": "Waynesville",
    "url": "https://allevents.in/waynesville/evan-egerer-waynesville-mo/200031302753250",
    "desc": "",
-   "verified": false,
-   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
+   "verified": true,
    "id": "alle-2027-02-07-evan-egerer-waynesville-mo"
   },
   {
@@ -1880,8 +1913,7 @@
    "town": "Eldon",
    "url": "https://allevents.in/eldon/scmo-area-worthy-derby/200031055482019",
    "desc": "",
-   "verified": false,
-   "why_held": "link failed: <HTTPError 429: 'Too Many Requests'>",
+   "verified": true,
    "id": "alle-2027-02-13-scmo-area-worthy-derby"
   },
   {
@@ -2078,6 +2110,54 @@
    "desc": "",
    "verified": true,
    "id": "alle-2027-02-26-the-lion-the-witch-and-the-wardrobe"
+  },
+  {
+   "source": "Visit Pulaski County",
+   "title": "Salute to the Service Wrestling",
+   "date": "2027-02-27",
+   "time": "5:00pm - 7:00pm",
+   "place": "Davidson Fitness Center",
+   "town": "Fort Leonard Wood",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=18036",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2027-02-27-salute-to-the-service-wrestling"
+  },
+  {
+   "source": "Lake Expo",
+   "title": "2027 Lake of the Ozarks Polar Bear Plunge",
+   "date": "2027-02-27",
+   "time": "10:00 am",
+   "place": "Public Beach #2, Lake Of The Ozarks State Park (Grand Glaize Beach)",
+   "town": "Osage Beach",
+   "url": "https://www.lakeexpo.com/calendar/charity/2027-lake-of-the-ozarks-polar-bear-plunge/event_f91306e5-23d4-45e3-a34f-ae86cacfffba.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2027-02-27-2027-lake-of-the-ozarks-polar-bear-plung"
+  },
+  {
+   "source": "Lake Expo",
+   "title": "LOTO Shootout Event: 4th Annual Dam Putt Putt Tournament",
+   "date": "2027-02-27",
+   "time": "12:00 pm \u2013 6:00 pm",
+   "place": "Bagnell Dam Strip",
+   "town": "Lake Ozark",
+   "url": "https://www.lakeexpo.com/calendar/upcoming_events/loto-shootout-event-4th-annual-dam-putt-putt-tournament/event_a4e60938-cae4-42bd-868f-d5d1e5339558.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2027-02-27-loto-shootout-event-4th-annual-dam-putt"
+  },
+  {
+   "source": "Lake Expo",
+   "title": "2027 Lake of the Ozarks Polar Bear Strut",
+   "date": "2027-02-27",
+   "time": "2:00 pm",
+   "place": "",
+   "town": "Lake Area",
+   "url": "https://www.lakeexpo.com/calendar/charity/2027-lake-of-the-ozarks-polar-bear-strut/event_5a5cb9be-4016-4bbe-88fb-128b0fd24116.html",
+   "desc": "",
+   "verified": true,
+   "id": "lake-2027-02-27-2027-lake-of-the-ozarks-polar-bear-strut"
   }
  ]
 }
