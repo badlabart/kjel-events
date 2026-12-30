@@ -1,104 +1,7 @@
 {
- "collected": "2026-12-29T04:28",
+ "collected": "2026-12-30T11:56",
  "errors": {},
  "events": [
-  {
-   "source": "AllEvents",
-   "title": "Kids Half Price at Bridal Cave \u2013 All December!",
-   "date": "2026-12-29",
-   "time": "",
-   "place": "526 Bridal Cave Rd, Camdenton, MO, United States, Missouri 65020",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/kids-half-price-at-bridal-cave-all-december/200031181360407",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-29-kids-half-price-at-bridal-cave-all-dec"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Camdenton - London Calling FISH & CHIP Truck at Jacks Sporting goods",
-   "date": "2026-12-29",
-   "time": "",
-   "place": "Jack's Sporting Goods, 1289 E US-54, Camdenton, MO 65020, United States",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/camdenton-london-calling-fish-and-chip-truck-at-jacks-sporting-goods/200031376883143",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-29-camdenton-london-calling-fish-chip-t"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Pauper Tuesdays!!",
-   "date": "2026-12-29",
-   "time": "",
-   "place": "173 South Business 5, Camdenton, MO, United States, Missouri 65020",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/pauper-tuesdays/200030745228125",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-29-pauper-tuesdays"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Holiday Lights at Osage Beach City Park",
-   "date": "2026-12-29",
-   "time": "",
-   "place": "Osage Beach City Park",
-   "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/holiday-lights-at-osage-beach-city-park/200030999434704",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-29-holiday-lights-at-osage-beach-city-park"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Ozarks Unlocked- Recruitment",
-   "date": "2026-12-29",
-   "time": "",
-   "place": "Margaritaville Lake Resort Lake of the Ozarks",
-   "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/ozarks-unlocked-recruitment/200031324560405",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-29-ozarks-unlocked-recruitment"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Marshfield Timeless Christmas Tree",
-   "date": "2026-12-29",
-   "time": "",
-   "place": "Marshfield, Missouri",
-   "town": "Marshfield",
-   "url": "https://allevents.in/marshfield/marshfield-timeless-christmas-tree/200030992046400",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-29-marshfield-timeless-christmas-tree"
-  },
-  {
-   "source": "MaxPreps",
-   "title": "Whitfield vs. Fair Grove boys soccer",
-   "date": "2026-12-29",
-   "time": "",
-   "place": "Fair Grove High School",
-   "town": "Fair Grove",
-   "url": "https://www.maxpreps.com/mo/soccer/match/fair-grove-vs-whitfield-st-louis/11-21-2026/?c=64b96ff7-52bb-4c13-8054-d3b9f1ab6e41",
-   "desc": "",
-   "why": "High school boys soccer. .",
-   "verified": true,
-   "id": "maxp-2026-12-29-whitfield-vs-fair-grove-boys-soccer"
-  },
-  {
-   "source": "Visit Pulaski County",
-   "title": "Magic the Gathering Casual Commander night",
-   "date": "2026-12-30",
-   "time": "5:00pm - 11:00pm",
-   "place": "BK Games",
-   "town": "Saint Robert",
-   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=17799&custom_date_start=1798650000&custom_date_end=1798671600",
-   "desc": "",
-   "verified": true,
-   "id": "visi-2026-12-30-magic-the-gathering-casual-commander-nig"
-  },
   {
    "source": "Lake Expo",
    "title": "Spa Kyoto Fitness @ The Lodge of Four Seasons: PiYo",
@@ -162,15 +65,15 @@
   },
   {
    "source": "AllEvents",
-   "title": "Mat Pilates",
+   "title": "Holiday Lights at Osage Beach City Park",
    "date": "2026-12-30",
    "time": "",
-   "place": "Infinity Float Spa",
+   "place": "Osage Beach City Park",
    "town": "Osage Beach",
-   "url": "https://allevents.in/osage-beach/mat-pilates/200031226621847",
+   "url": "https://allevents.in/osage-beach/holiday-lights-at-osage-beach-city-park/200030999434704",
    "desc": "",
    "verified": true,
-   "id": "alle-2026-12-30-mat-pilates"
+   "id": "alle-2026-12-30-holiday-lights-at-osage-beach-city-park"
   },
   {
    "source": "AllEvents",
@@ -231,6 +134,32 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-30-chick-fil-a-branson-food-truck-in-boliva"
+  },
+  {
+   "source": "AllEvents",
+   "title": "December DIVAS Meeting",
+   "date": "2026-12-30",
+   "time": "",
+   "place": "Expresso Company No. 825, Buffalo, MO, United States, Missouri 65622",
+   "town": "Buffalo",
+   "url": "https://allevents.in/buffalo/december-divas-meeting/200031228091533",
+   "desc": "",
+   "verified": false,
+   "id": "alle-2026-12-30-december-divas-meeting",
+   "why_held": "not a public event (meeting/closure/business)"
+  },
+  {
+   "source": "MaxPreps",
+   "title": "Whitfield vs. Fair Grove boys soccer",
+   "date": "2026-12-30",
+   "time": "",
+   "place": "Fair Grove High School",
+   "town": "Fair Grove",
+   "url": "https://www.maxpreps.com/mo/soccer/match/fair-grove-vs-whitfield-st-louis/11-21-2026/?c=64b96ff7-52bb-4c13-8054-d3b9f1ab6e41",
+   "desc": "",
+   "why": "High school boys soccer. .",
+   "verified": true,
+   "id": "maxp-2026-12-30-whitfield-vs-fair-grove-boys-soccer"
   },
   {
    "source": "Visit Pulaski County",
@@ -354,18 +283,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "One Piece TCG Weekly Tournament",
-   "date": "2026-12-31",
-   "time": "",
-   "place": "173 South Business 5, Camdenton, MO",
-   "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/one-piece-tcg-weekly-tournament/200031288252326",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-31-one-piece-tcg-weekly-tournament"
-  },
-  {
-   "source": "AllEvents",
    "title": "One More Shot live at Double D\u2019s Roadhouse. Come join us while we ring in the New Year!",
    "date": "2026-12-31",
    "time": "",
@@ -414,18 +331,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "Jared Deck @ BrickHouse - Lake Ozark, MO",
-   "date": "2026-12-31",
-   "time": "",
-   "place": "Brick House",
-   "town": "Lake Ozark",
-   "url": "https://allevents.in/lake-ozark/jared-deck-brickhouse-lake-ozark-mo/200030467977753",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-31-jared-deck-brickhouse-lake-ozark-mo"
-  },
-  {
-   "source": "AllEvents",
    "title": "Noon Years Eve Party \ud83c\udf89\ud83c\udf88",
    "date": "2026-12-31",
    "time": "",
@@ -471,18 +376,6 @@
    "desc": "",
    "verified": true,
    "id": "alle-2026-12-31-nye-black-and-white-ball"
-  },
-  {
-   "source": "AllEvents",
-   "title": "\u2694\ufe0f Iron Sharpens Iron \u2014 Men\u2019s Bible Fellowship",
-   "date": "2026-12-31",
-   "time": "",
-   "place": "1300 East 466th Road, Bolivar, MO, United States, Missouri 65613",
-   "town": "Bolivar",
-   "url": "https://allevents.in/bolivar/iron-sharpens-iron-mens-bible-fellowship/200031044814003",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2026-12-31-iron-sharpens-iron-men-s-bible-fell"
   },
   {
    "source": "Visit Lebanon",
@@ -606,18 +499,6 @@
   },
   {
    "source": "AllEvents",
-   "title": "The Encore Lakeside Grill & Sky Bar Presents: Piano Nights with Krista Meadows",
-   "date": "2027-01-01",
-   "time": "",
-   "place": "3076 Bagnell Dam Blvd, 65049",
-   "town": "Lake Ozark",
-   "url": "https://allevents.in/lake-ozark/the-encore-lakeside-grill-and-sky-bar-presents-piano-nights-with-krista-meadows/200031325117904",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2027-01-01-the-encore-lakeside-grill-sky-bar-pres"
-  },
-  {
-   "source": "AllEvents",
    "title": "Oil Painting Classes",
    "date": "2027-01-01",
    "time": "",
@@ -699,6 +580,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2027-01-02-poke-saturdays-casual-play-and-learn"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Sip, Sculpt, & Shop",
+   "date": "2027-01-02",
+   "time": "",
+   "place": "Dance Complex LOZ",
+   "town": "Osage Beach",
+   "url": "https://allevents.in/osage-beach/sip-sculpt-and-shop/200031403875835",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2027-01-02-sip-sculpt-shop"
   },
   {
    "source": "AllEvents",
@@ -810,17 +703,28 @@
    "why_held": "not a public event (meeting/closure/business)"
   },
   {
-   "source": "City of Lebanon",
-   "title": "Board of Public Works",
-   "date": "2027-01-06",
-   "time": "6:00 PM",
-   "place": "",
-   "town": "Lebanon",
-   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=4712",
+   "source": "AllEvents",
+   "title": "1st Zumba Gold class",
+   "date": "2027-01-05",
+   "time": "",
+   "place": "Bolivar Parks & Recreation",
+   "town": "Bolivar",
+   "url": "https://allevents.in/bolivar/1st-zumba-gold-class/200031406877716",
    "desc": "",
-   "verified": false,
-   "id": "city-2027-01-06-board-of-public-works",
-   "why_held": "not a public event (meeting/closure/business)"
+   "verified": true,
+   "id": "alle-2027-01-05-1st-zumba-gold-class"
+  },
+  {
+   "source": "Visit Pulaski County",
+   "title": "Magic the Gathering Casual Commander Night",
+   "date": "2027-01-06",
+   "time": "5:00pm - 11:00pm",
+   "place": "BK Games",
+   "town": "St Robert",
+   "url": "https://visitpulaskicounty.org/calendar-of-events/?event=18060&custom_date_start=1799254800&custom_date_end=1799276400",
+   "desc": "",
+   "verified": true,
+   "id": "visi-2027-01-06-magic-the-gathering-casual-commander-nig"
   },
   {
    "source": "Visit Lebanon",
@@ -934,15 +838,15 @@
   },
   {
    "source": "AllEvents",
-   "title": "Mic Drop Friday!",
+   "title": "Sunset Palms Open Condo 10-1 pm",
    "date": "2027-01-08",
    "time": "",
-   "place": "8779 MO-5, Camdenton, MO, United States, Missouri 65020",
+   "place": "186 Sunset Palms Dr, Camdenton, MO 65020-6891, United States",
    "town": "Camdenton",
-   "url": "https://allevents.in/camdenton/mic-drop-friday/200031104252346",
+   "url": "https://allevents.in/camdenton/sunset-palms-open-condo-10-1-pm/200031399914247",
    "desc": "",
    "verified": true,
-   "id": "alle-2027-01-08-mic-drop-friday"
+   "id": "alle-2027-01-08-sunset-palms-open-condo-10-1-pm"
   },
   {
    "source": "AllEvents",
@@ -1285,19 +1189,6 @@
    "why_held": "not a public event (meeting/closure/business)"
   },
   {
-   "source": "City of Lebanon",
-   "title": "Board of Adjustment",
-   "date": "2027-01-14",
-   "time": "5:30 PM",
-   "place": "",
-   "town": "Lebanon",
-   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=4544",
-   "desc": "",
-   "verified": false,
-   "id": "city-2027-01-14-board-of-adjustment",
-   "why_held": "not a public event (meeting/closure/business)"
-  },
-  {
    "source": "Visit Pulaski County",
    "title": "Pride Takes Over O.B.S",
    "date": "2027-01-14",
@@ -1383,6 +1274,19 @@
   },
   {
    "source": "AllEvents",
+   "title": "Digital Silver Ribbon Cutting",
+   "date": "2027-01-15",
+   "time": "",
+   "place": "177 Brice St, Lebanon, MO 65536-2474, United States",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/digital-silver-ribbon-cutting/200031212293324",
+   "desc": "",
+   "verified": false,
+   "id": "alle-2027-01-15-digital-silver-ribbon-cutting",
+   "why_held": "not a public event (meeting/closure/business)"
+  },
+  {
+   "source": "AllEvents",
    "title": "Parents vs Kids Basketball",
    "date": "2027-01-15",
    "time": "",
@@ -1456,6 +1360,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Little Golden Book- build a book",
+   "date": "2027-01-16",
+   "time": "",
+   "place": "301 W. Commercial, Lebanon, MO",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/little-golden-book-build-a-book/200031309417219",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2027-01-16-little-golden-book-build-a-book"
+  },
+  {
+   "source": "AllEvents",
    "title": "Annual Meeting & Wall of Fame Induction",
    "date": "2027-01-16",
    "time": "",
@@ -1466,18 +1382,6 @@
    "verified": false,
    "id": "alle-2027-01-16-annual-meeting-wall-of-fame-induction",
    "why_held": "not a public event (meeting/closure/business)"
-  },
-  {
-   "source": "AllEvents",
-   "title": "Little Golden Book- build a book",
-   "date": "2027-01-16",
-   "time": "",
-   "place": "301 W. Commercial, Lebanon, MO",
-   "town": "Lebanon",
-   "url": "https://allevents.in/lebanon/little-golden-book-build-a-book/200031309417219",
-   "desc": "",
-   "verified": true,
-   "id": "alle-2027-01-16-little-golden-book-build-a-book"
   },
   {
    "source": "AllEvents",
@@ -1526,6 +1430,19 @@
    "desc": "",
    "verified": false,
    "id": "city-2027-01-19-lebanon-laclede-county-library-board-mee",
+   "why_held": "not a public event (meeting/closure/business)"
+  },
+  {
+   "source": "City of Lebanon",
+   "title": "Board of Public Works",
+   "date": "2027-01-20",
+   "time": "12:00 PM",
+   "place": "",
+   "town": "Lebanon",
+   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=4714",
+   "desc": "",
+   "verified": false,
+   "id": "city-2027-01-20-board-of-public-works",
    "why_held": "not a public event (meeting/closure/business)"
   },
   {
@@ -1612,6 +1529,18 @@
    "desc": "",
    "verified": true,
    "id": "alle-2027-01-23-happy-fit-years"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Galentine\u2019s Glam Boudoir Day",
+   "date": "2027-01-23",
+   "time": "",
+   "place": "Lake Ozark, Missouri",
+   "town": "Lake Ozark",
+   "url": "https://allevents.in/lake-ozark/galentines-glam-boudoir-day/200031406722915",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2027-01-23-galentine-s-glam-boudoir-day"
   },
   {
    "source": "AllEvents",
@@ -1785,6 +1714,18 @@
   },
   {
    "source": "AllEvents",
+   "title": "Outbreak Pre Release Event",
+   "date": "2027-02-07",
+   "time": "",
+   "place": "1536 W elm St Lebanon, MO 65536-3242, United States, Lebanon, MO",
+   "town": "Lebanon",
+   "url": "https://allevents.in/lebanon/outbreak-pre-release-event/200031401741629",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2027-02-07-outbreak-pre-release-event"
+  },
+  {
+   "source": "AllEvents",
    "title": "Evan Egerer - Waynesville, MO",
    "date": "2027-02-07",
    "time": "",
@@ -1817,7 +1758,32 @@
    "url": "https://waynesville-strobertchamber.glueup.com/event/203407",
    "desc": "",
    "verified": false,
-   "id": "wayn-2027-02-10-february-2027-luncheon",
+   "why_held": "link failed: <HTTPError 403: 'Forbidden'>",
+   "id": "wayn-2027-02-10-february-2027-luncheon"
+  },
+  {
+   "source": "AllEvents",
+   "title": "Sweetheart Social Valentine\u2019s Day Party at Pop + Play",
+   "date": "2027-02-10",
+   "time": "",
+   "place": "404 E 4th St, Suite C, Eldon, MO",
+   "town": "Eldon",
+   "url": "https://allevents.in/eldon/sweetheart-social-valentines-day-party-at-pop-play/200031406723838",
+   "desc": "",
+   "verified": true,
+   "id": "alle-2027-02-10-sweetheart-social-valentine-s-day-party"
+  },
+  {
+   "source": "City of Lebanon",
+   "title": "Board of Adjustment",
+   "date": "2027-02-11",
+   "time": "5:30 PM",
+   "place": "",
+   "town": "Lebanon",
+   "url": "https://www.lebanonmissouri.org/calendar.aspx?EID=4551",
+   "desc": "",
+   "verified": false,
+   "id": "city-2027-02-11-board-of-adjustment",
    "why_held": "not a public event (meeting/closure/business)"
   },
   {

@@ -4157,6 +4157,41 @@
    "chance": false,
    "what": "",
    "line": ""
+  },
+  "https://allevents.in/osage-beach/sip-sculpt-and-shop/200031403875835": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/bolivar/1st-zumba-gold-class/200031406877716": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://visitpulaskicounty.org/calendar-of-events/?event=18060&custom_date_start=1799254800&custom_date_end=1799276400": {
+   "kind": "commercial",
+   "host": "BK Games",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/lebanon/outbreak-pre-release-event/200031401741629": {
+   "kind": "unknown",
+   "host": "",
+   "chance": false,
+   "what": "",
+   "line": ""
+  },
+  "https://allevents.in/eldon/sweetheart-social-valentines-day-party-at-pop-play/200031406723838": {
+   "kind": "commercial",
+   "host": "Pop + Play",
+   "chance": false,
+   "what": "",
+   "line": ""
   }
  }
 }
